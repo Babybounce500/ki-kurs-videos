@@ -1,0 +1,403 @@
+1
+00:00:00,400 --> 00:00:01,166
+Willkommen.
+
+2
+00:00:01,166 --> 00:00:07,638
+Dieses Handbuch zeigt dir Replit: Apps in normaler Sprache bauen, testen und veröffentlichen.
+
+3
+00:00:07,638 --> 00:00:16,060
+Weil das so schnell geht, gehören Kostenlimit, Zugriffsschutz, Schlüsselverwaltung und eigene Prüfung von Anfang an dazu.
+
+4
+00:00:17,267 --> 00:00:22,571
+Replit baut in wenigen Minuten etwas Funktionierendes und stellt es ins Internet.
+
+5
+00:00:22,571 --> 00:00:27,548
+Genau deshalb gehören Limit, Zugriffsschutz und Prüfung nicht in den Anhang.
+
+6
+00:00:27,548 --> 00:00:29,447
+Übe mit erfundenen Testdaten.
+
+7
+00:00:30,667 --> 00:00:33,098
+Replit ist eine Arbeitsumgebung in der Cloud.
+
+8
+00:00:33,098 --> 00:00:37,637
+Du beschreibst, was entstehen soll, die KI schreibt den Code und richtet vieles ein.
+
+9
+00:00:37,637 --> 00:00:39,907
+Du kannst den Code auch selbst bearbeiten.
+
+10
+00:00:41,133 --> 00:00:43,768
+Diese Begriffe brauchst du ab der ersten Minute.
+
+11
+00:00:43,768 --> 00:00:46,513
+Vor allem Preview und Publish sind nicht dasselbe.
+
+12
+00:00:47,733 --> 00:00:49,023
+Vier weitere Begriffe.
+
+13
+00:00:49,023 --> 00:00:52,893
+Secrets und Credits begegnen dir bei Sicherheit und Kosten wieder.
+
+14
+00:00:54,100 --> 00:00:56,363
+Replit ist stark beim schnellen Prototyp.
+
+15
+00:00:56,363 --> 00:01:01,110
+Sobald sensible Daten im Spiel sind, braucht der erzeugte Code eine fachliche Prüfung.
+
+16
+00:01:02,333 --> 00:01:04,079
+Acht Gründe aus dem Handbuch.
+
+17
+00:01:04,079 --> 00:01:05,703
+Einige hängen vom Tarif ab.
+
+18
+00:01:06,933 --> 00:01:09,203
+Das ist der Weg durch dieses Handbuch.
+
+19
+00:01:09,203 --> 00:01:11,173
+Der Rückweg gilt an jeder Stelle.
+
+20
+00:01:12,400 --> 00:01:16,650
+Sieben Fälle zeigen Möglichkeiten, keine erzielten Ergebnisse.
+
+21
+00:01:17,867 --> 00:01:22,357
+Beide Fälle enden mit der gleichen Frage: Wer darf was sehen?
+
+22
+00:01:23,567 --> 00:01:25,661
+Der Prototyp ist kein Produkt.
+
+23
+00:01:25,661 --> 00:01:31,387
+Bei Bezahlung gehören Steuer und Recht zur Fachberatung, bevor echtes Geld fließt.
+
+24
+00:01:32,600 --> 00:01:37,307
+Routinen laufen nicht im Free Mode und brauchen ein Budget pro Lauf.
+
+25
+00:01:37,307 --> 00:01:41,460
+Beim Repository prüfst du die Zugriffsrechte beim Verbinden.
+
+26
+00:01:42,667 --> 00:01:48,587
+Dein erster Durchlauf, Schritt für Schritt: ein Prompt, eine Preview, eine Verbesserung.
+
+27
+00:01:49,800 --> 00:01:54,910
+Berechtigte neue Nutzer können laut Doku Core drei Tage kostenlos testen.
+
+28
+00:01:54,910 --> 00:01:58,060
+Fordere pro Runde genau eine Verbesserung an.
+
+29
+00:01:59,267 --> 00:02:04,255
+Drei sichtbare Erfolgskriterien und eine Liste, was noch nicht gebaut wird.
+
+30
+00:02:04,255 --> 00:02:06,117
+Und nur erfundene Testdaten.
+
+31
+00:02:07,333 --> 00:02:12,506
+Die Moduswahl gilt für dich, nicht für Mitarbeitende im selben Projekt.
+
+32
+00:02:12,506 --> 00:02:16,003
+Unter Windows wechselt Strg+Umschalt+I die Modi.
+
+33
+00:02:17,233 --> 00:02:21,560
+Ein guter Auftrag nennt die Fehlermeldung, den Ort und das Ziel.
+
+34
+00:02:21,560 --> 00:02:23,993
+Ein schlechter nennt nur das Gefühl.
+
+35
+00:02:25,200 --> 00:02:27,603
+Du kannst jederzeit um einen Plan bitten.
+
+36
+00:02:27,603 --> 00:02:30,652
+Sage ausdrücklich, dass nichts geändert werden soll.
+
+37
+00:02:30,652 --> 00:02:34,110
+Auch Planen ist in Power und Max eine abgerechnete Anfrage.
+
+38
+00:02:35,333 --> 00:02:38,836
+Hintergrundaufgaben arbeiten in einer Kopie des Projekts.
+
+39
+00:02:38,836 --> 00:02:43,383
+Übernimm erst, wenn du in Ready Protokoll, Test und Vorschau geprüft hast.
+
+40
+00:02:44,600 --> 00:02:49,794
+Die Datei liegt im Wurzelverzeichnis, wird automatisch angelegt und bei jeder Anfrage berücksichtigt.
+
+41
+00:02:49,794 --> 00:02:51,080
+Du kannst sie bearbeiten.
+
+42
+00:02:52,300 --> 00:02:56,790
+Plane zuerst, prüfe in der Preview und gehe in kleinen Schritten.
+
+43
+00:02:58,000 --> 00:03:04,040
+Hier liegt der Kern der Sicherheit: Wo liegen Daten, wer darf rein, wo liegen Schlüssel?
+
+44
+00:03:05,267 --> 00:03:10,280
+Beim Veröffentlichen werden Änderungen an der Struktur auf die Produktion übertragen.
+
+45
+00:03:10,280 --> 00:03:13,347
+Lies Rückfragen genau, etwa bei umbenannten Spalten.
+
+46
+00:03:14,567 --> 00:03:18,271
+Wer die Wiederherstellung deaktiviert, löscht die bisherige Historie.
+
+47
+00:03:18,271 --> 00:03:19,077
+Lass sie aktiv.
+
+48
+00:03:20,300 --> 00:03:22,449
+Anmelden heißt noch nicht dürfen.
+
+49
+00:03:22,449 --> 00:03:26,290
+Lass prüfen, dass jede Person nur ihre eigenen Daten sieht.
+
+50
+00:03:27,500 --> 00:03:30,584
+Nicht geheime Werte gehören unter Configurations.
+
+51
+00:03:30,584 --> 00:03:32,786
+Dort dürfen keine Schlüssel stehen.
+
+52
+00:03:32,786 --> 00:03:36,310
+Bei statischen Veröffentlichungen gibt es keine Secrets.
+
+53
+00:03:37,533 --> 00:03:40,564
+Den Wert eines Schlüssels niemals ausgeben.
+
+54
+00:03:40,564 --> 00:03:47,823
+Die veröffentlichte App läuft mit REPLIT_DEPLOYMENT=1, so unterscheidest du Entwicklung und Produktion.
+
+55
+00:03:49,033 --> 00:03:51,910
+Verbinde nur, was die Aufgabe braucht.
+
+56
+00:03:51,910 --> 00:03:56,377
+Selbst hinzugefügte MCP-Server prüfst und verantwortest du.
+
+57
+00:03:56,377 --> 00:03:59,783
+Die Stripe-Sandbox ist nicht produktionsreif.
+
+58
+00:04:01,000 --> 00:04:04,660
+Echte Zahlungen erst nach Prüfung durch Steuer- und Rechtsberatung.
+
+59
+00:04:05,867 --> 00:04:08,397
+Arbeite nur mit erfundenen Testdaten.
+
+60
+00:04:09,600 --> 00:04:13,109
+Aus der Preview wird eine stabile App unter einer Adresse.
+
+61
+00:04:13,109 --> 00:04:15,590
+Das ist der Moment, in dem es ernst wird.
+
+62
+00:04:16,800 --> 00:04:20,353
+Im persönlichen Workspace ist Public voreingestellt.
+
+63
+00:04:20,353 --> 00:04:22,130
+Wähle den Zugriff bewusst.
+
+64
+00:04:23,333 --> 00:04:25,936
+Wähle nach Zugriffsmuster und Preis.
+
+65
+00:04:25,936 --> 00:04:30,563
+Autoscale geht nach 15 Minuten ohne Anfragen in den Ruhezustand.
+
+66
+00:04:31,767 --> 00:04:35,873
+Die Wahl lässt sich für das veröffentlichte Projekt später nicht ändern.
+
+67
+00:04:35,873 --> 00:04:39,467
+Eine EU-Region allein macht deine App nicht datenschutzkonform.
+
+68
+00:04:40,700 --> 00:04:43,049
+Fünf Prüfungen in dieser Reihenfolge.
+
+69
+00:04:43,049 --> 00:04:47,240
+Die meisten Fälle lösen sich beim Port oder bei fehlenden Secrets.
+
+70
+00:04:48,467 --> 00:04:51,887
+Teste die Live-Adresse in einem privaten Fenster selbst.
+
+71
+00:04:53,100 --> 00:04:55,683
+Setzt das Paket Flask voraus.
+
+72
+00:04:55,683 --> 00:05:00,937
+Wichtig sind die Adresse 0.0.0.0 und eine schnelle Antwort.
+
+73
+00:05:00,937 --> 00:05:04,500
+Die Eingabe wird auf dem Server geprüft.
+
+74
+00:05:05,733 --> 00:05:12,833
+VS Code per SSH, Replit aus Claude Code oder Codex steuern, Git und Desktop-App.
+
+75
+00:05:14,067 --> 00:05:19,182
+SSH gibt es laut Doku in Core, Pro und anderen bezahlten Tarifen.
+
+76
+00:05:19,182 --> 00:05:23,275
+Du bearbeitest direkt das Projekt, nicht eine Kopie.
+
+77
+00:05:23,275 --> 00:05:26,817
+Eintragen darfst du nur die Datei replit.pub.
+
+78
+00:05:28,033 --> 00:05:30,654
+Replit stellt einen MCP-Server bereit.
+
+79
+00:05:30,654 --> 00:05:35,138
+Die fremde KI kann dann Apps anlegen, ändern und veröffentlichen.
+
+80
+00:05:35,138 --> 00:05:38,793
+Gib Veröffentlichungen nur nach eigener Prüfung frei.
+
+81
+00:05:40,000 --> 00:05:43,616
+Der Beispielbefehl der Doku erzeugt den Schlüssel ohne Kennwort.
+
+82
+00:05:43,616 --> 00:05:45,820
+Schütze die private Datei entsprechend.
+
+83
+00:05:47,033 --> 00:05:49,426
+Nutze diesen Prompt vor jeder Veröffentlichung.
+
+84
+00:05:49,426 --> 00:05:52,073
+Er ändert nichts, sondern listet Funde nach Schwere.
+
+85
+00:05:53,300 --> 00:05:56,710
+Gib das Protokoll ohne Schlüssel und Kundendaten weiter.
+
+86
+00:05:56,710 --> 00:05:58,780
+Frag nach der kleinsten Korrektur.
+
+87
+00:06:00,000 --> 00:06:04,670
+Zum Schluss: was schiefgehen kann, was es kostet, wie du es im Griff behältst.
+
+88
+00:06:05,900 --> 00:06:10,070
+Verantwortung für Inhalte, Zugriff und Prüfung des Codes liegt bei dir.
+
+89
+00:06:11,300 --> 00:06:15,219
+Für Core nennt die Doku keinen Schalter gegen die Trainingsnutzung.
+
+90
+00:06:15,219 --> 00:06:18,320
+Enterprise-Inhalte werden nicht zum Training genutzt.
+
+91
+00:06:19,533 --> 00:06:26,268
+Die Preise der Tarife nennt das Handbuch nicht: Sie stehen laut Doku nur auf der Preisseite von Replit.
+
+92
+00:06:26,268 --> 00:06:29,603
+Core enthält 20 $ monatliche Credits ohne Übertrag.
+
+93
+00:06:30,833 --> 00:06:33,507
+Stand der Preisumstellung August 2026.
+
+94
+00:06:33,507 --> 00:06:40,473
+Bei der Autoscale-Grundgebühr nennt eine andere Doku-Seite 2 $: Prüfe vor dem Start die Preisseite.
+
+95
+00:06:41,700 --> 00:06:43,924
+Zwei Beispiele aus dem Handbuch.
+
+96
+00:06:43,924 --> 00:06:48,440
+Datenbank, Datenverkehr und KI-Arbeit sind darin nicht enthalten.
+
+97
+00:06:49,667 --> 00:06:56,375
+Beim Erreichen der Grenze werden nutzungsabhängige Dienste blockiert, auch deine veröffentlichte App kann betroffen sein.
+
+98
+00:06:56,375 --> 00:06:58,427
+Top-ups verfallen nach sechs Monaten.
+
+99
+00:06:59,633 --> 00:07:02,753
+Sieben der wichtigsten Gewohnheiten aus dem Handbuch.
+
+100
+00:07:03,967 --> 00:07:08,067
+Arbeite nur mit Testdaten und nimm die Veröffentlichung danach zurück.
+
+101
+00:07:09,300 --> 00:07:13,090
+Mit diesem Prompt machst du die KI zu deinem Prüfer für jeden Abschnitt.

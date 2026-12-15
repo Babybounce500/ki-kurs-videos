@@ -1,0 +1,345 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.301
+Willkommen.
+
+2
+00:00:01.301 --> 00:00:11.864
+Dieses Handbuch zeigt dir Mistral: günstige Modelle, Dokumente auslesen, Verarbeitung in der EU und den Coding-Agenten Vibe Code.
+
+3
+00:00:11.864 --> 00:00:17.760
+Zu jedem Thema findest du Nutzen, Anwendungen, Risiken und ein Beispiel.
+
+4
+00:00:18.967 --> 00:00:21.047
+Lies nicht nur, sondern mach mit.
+
+5
+00:00:21.047 --> 00:00:26.217
+Kopiere die Prompts, ersetze die eckigen Klammern und prüfe jedes Ergebnis selbst.
+
+6
+00:00:27.433 --> 00:00:30.018
+Mistral AI ist ein Anbieter aus Frankreich.
+
+7
+00:00:30.018 --> 00:00:37.893
+Ob der Standort für deine Datenschutz-Anforderungen reicht, klärst du mit Vertrag und Einstellungen, nicht mit der Herkunft allein.
+
+8
+00:00:39.100 --> 00:00:40.066
+Drei Einstiege.
+
+9
+00:00:40.066 --> 00:00:45.540
+Der erste ist für Büroaufgaben, der zweite für Code, der dritte für eigene Programme.
+
+10
+00:00:46.767 --> 00:00:49.967
+Prüfe, ob du dich in einem dieser Fälle wiederfindest.
+
+11
+00:00:51.200 --> 00:00:55.370
+Drei Fälle, in denen Mistral nicht oder nicht ohne Weiteres passt.
+
+12
+00:00:56.600 --> 00:00:57.483
+Sechs Gründe.
+
+13
+00:00:57.483 --> 00:01:02.850
+Zu den Preisen: Sie stammen aus der Preisliste und sind auch in Euro angegeben.
+
+14
+00:01:04.067 --> 00:01:07.997
+Sieben Fälle zeigen Möglichkeiten, keine erzielten Ergebnisse.
+
+15
+00:01:09.200 --> 00:01:14.670
+Bei jedem Fall prüft ein Mensch die Ergebnisse: Zahlen, Namen, Fundstellen.
+
+16
+00:01:15.900 --> 00:01:18.687
+Eine kleine Funktion mit klarem Test.
+
+17
+00:01:18.687 --> 00:01:24.260
+Du prüfst den Vergleich, die ausgeführten Befehle und neue Abhängigkeiten.
+
+18
+00:01:25.467 --> 00:01:27.836
+Beide Fälle brauchen eine Kontrolle.
+
+19
+00:01:27.836 --> 00:01:31.127
+Die Moderation ersetzt keine rechtliche Bewertung.
+
+20
+00:01:32.333 --> 00:01:35.463
+Die Verantwortung für das Ergebnis bleibt bei dir.
+
+21
+00:01:36.667 --> 00:01:41.967
+Welche Modelle gibt es, was dürfen sie im Betrieb, und wie richtest du dein Konto ein?
+
+22
+00:01:43.200 --> 00:01:47.742
+Starte mit dem kleinsten Modell, das deine Testfälle besteht.
+
+23
+00:01:47.742 --> 00:01:51.390
+Large 4 hat eine eigene Lizenz, nicht Apache 2.0.
+
+24
+00:01:52.600 --> 00:01:57.163
+Beim Chat kostet die Ausgabe das Drei- bis Vierfache der Eingabe.
+
+25
+00:01:57.163 --> 00:01:59.690
+Large 4 liegt deutlich über Small 4.
+
+26
+00:02:00.900 --> 00:02:04.010
+Diese Modelle werden nicht pro Chat-Token abgerechnet.
+
+27
+00:02:05.233 --> 00:02:08.417
+Für den Betrieb brauchst du General Availability.
+
+28
+00:02:08.417 --> 00:02:15.563
+Namen mit -latest zeigen auf die jeweils neueste Version, im Produktivbetrieb daher eine feste Version wählen.
+
+29
+00:02:16.767 --> 00:02:21.234
+Neue Konten starten im Free mode, der nur Vibe-Kontingent enthält.
+
+30
+00:02:21.234 --> 00:02:25.567
+Für die API brauchst du pay-as-you-go oder einen bezahlten Plan.
+
+31
+00:02:26.800 --> 00:02:31.592
+Viele Beispiele im Netz stammen noch aus Version 1 und zeigen den alten Import.
+
+32
+00:02:31.592 --> 00:02:33.230
+Ab Version 2 gilt der neue.
+
+33
+00:02:34.433 --> 00:02:36.293
+Alle Beispiele in Python.
+
+34
+00:02:37.500 --> 00:02:39.559
+Die Chat-Anfrage merkt sich nichts.
+
+35
+00:02:39.559 --> 00:02:45.560
+Für ein Gespräch schickst du den Verlauf mit: deine Nachrichten als user, die Antworten als assistant.
+
+36
+00:02:46.767 --> 00:02:49.414
+Ohne Angabe gilt der globale Endpunkt.
+
+37
+00:02:49.414 --> 00:02:53.247
+Der EU-Endpunkt kostet das 1,1-Fache des Listenpreises.
+
+38
+00:02:54.467 --> 00:02:57.777
+Beim Schema gilt: temperature=0 für Auswertungen.
+
+39
+00:02:57.777 --> 00:03:01.967
+Die Form ist vorgegeben, der Inhalt kann trotzdem falsch sein.
+
+40
+00:03:03.200 --> 00:03:05.260
+Du führst die Funktion aus.
+
+41
+00:03:05.260 --> 00:03:07.472
+Die tool_call_id ist Pflicht.
+
+42
+00:03:07.472 --> 00:03:10.143
+Werte prüfen, bevor etwas passiert.
+
+43
+00:03:10.143 --> 00:03:14.720
+Bezahlen, Senden und Löschen nur nach menschlicher Freigabe.
+
+44
+00:03:15.933 --> 00:03:19.330
+Lade nur Dokumente hoch, die du verarbeiten darfst.
+
+45
+00:03:19.330 --> 00:03:22.993
+Prüfe Stichproben gegen das Original, besonders Zahlen.
+
+46
+00:03:24.200 --> 00:03:26.710
+Ähnliche Texte haben ähnliche Vektoren.
+
+47
+00:03:26.710 --> 00:03:32.310
+So findest du passende Stellen und gibst sie dem Chat-Modell als Grundlage (Retrieval).
+
+48
+00:03:33.533 --> 00:03:37.036
+Mit dem Moderationsmodell ordnest du Nutzereingaben ein.
+
+49
+00:03:37.036 --> 00:03:39.413
+Es ersetzt keine rechtliche Bewertung.
+
+50
+00:03:40.633 --> 00:03:43.038
+Jede Zeile hat eine eigene custom_id.
+
+51
+00:03:43.038 --> 00:03:45.898
+Batch zählt nicht gegen die Echtzeit-Limits.
+
+52
+00:03:45.898 --> 00:03:49.863
+Hochgeladene Dateien bleiben gespeichert, bis du sie löschst.
+
+53
+00:03:51.067 --> 00:03:53.187
+Arbeite mit erfundenen Daten.
+
+54
+00:03:54.400 --> 00:03:56.842
+Vibe Code ist Mistrals Coding-Agent.
+
+55
+00:03:56.842 --> 00:04:00.370
+Er liest Dateien, ändert Code und führt Befehle aus.
+
+56
+00:04:01.600 --> 00:04:03.737
+Die Erweiterung bringt den Agenten mit.
+
+57
+00:04:03.737 --> 00:04:06.640
+Eine getrennte Terminal-Installation ist nicht nötig.
+
+58
+00:04:07.867 --> 00:04:12.147
+Diese Tasten und Befehle brauchst du am häufigsten (Windows).
+
+59
+00:04:13.367 --> 00:04:20.537
+Vibe fragt zusätzlich, bevor es außerhalb des Arbeitsordners arbeitet und bevor es .env-Dateien liest.
+
+60
+00:04:20.537 --> 00:04:25.247
+Konfiguration aus einem Ordner lädt es erst, wenn du ihm vertraust.
+
+61
+00:04:26.467 --> 00:04:29.353
+Die Datei näher am Arbeitsordner gewinnt.
+
+62
+00:04:29.353 --> 00:04:31.887
+Unter Windows brauchst du zuerst uv.
+
+63
+00:04:33.100 --> 00:04:40.666
+In Versionen vor 2.25.4 der Vibe-Kommandozeile gab es Lücken in der Prüfung von Shell-Befehlen.
+
+64
+00:04:40.666 --> 00:04:44.170
+Freigaben sind nicht dein alleiniger Schutz.
+
+65
+00:04:45.400 --> 00:04:48.320
+Behandle Freigaben nie als alleinigen Schutz.
+
+66
+00:04:49.533 --> 00:04:51.844
+Zuerst lesen lassen, dann bauen.
+
+67
+00:04:51.844 --> 00:04:55.093
+Beim Bauen gehört die Prüfung in den Auftrag.
+
+68
+00:04:56.300 --> 00:05:00.122
+Frage, passendster Abschnitt, Antwort nur aus dem Text.
+
+69
+00:05:00.122 --> 00:05:04.640
+Stelle auch eine Frage, die in keinem Abschnitt beantwortet wird.
+
+70
+00:05:05.867 --> 00:05:08.557
+Arbeite mit einem neuen Ordner und Git.
+
+71
+00:05:09.767 --> 00:05:15.187
+Zum Schluss, was schiefgehen kann, was es kostet und wie du es im Griff behältst.
+
+72
+00:05:16.400 --> 00:05:19.650
+Training, Speicherung und Ort musst du selbst einstellen.
+
+73
+00:05:20.867 --> 00:05:24.377
+Rechtliches klärst du mit Fachberatung, nicht mit der KI.
+
+74
+00:05:25.600 --> 00:05:30.118
+Zero Data Retention ist nicht dasselbe wie der Trainings-Widerspruch.
+
+75
+00:05:30.118 --> 00:05:35.880
+Personenbezogene Daten brauchen vorher Rechtsgrundlage und Auftragsverarbeitungsvertrag.
+
+76
+00:05:37.100 --> 00:05:41.550
+Bei 402 hilft Wiederholen nicht: Limit oder Guthaben prüfen.
+
+77
+00:05:41.550 --> 00:05:44.740
+Bei 429 mit wachsendem Abstand wiederholen.
+
+78
+00:05:45.967 --> 00:05:49.023
+Je 2.000 Token Eingabe und 500 Ausgabe.
+
+79
+00:05:49.023 --> 00:05:53.177
+Batch halbiert, der EU-Endpunkt kostet das 1,1-Fache.
+
+80
+00:05:54.400 --> 00:05:56.810
+Zwei Rechenbeispiele aus den Listenpreisen.
+
+81
+00:05:58.033 --> 00:06:01.607
+Im Admin Panel unter Billing, Limits, Add limit.
+
+82
+00:06:01.607 --> 00:06:04.957
+Bei Erreichen schlagen Anfragen mit 402 fehl.
+
+83
+00:06:04.957 --> 00:06:11.433
+Die Monthly overage spending cap begrenzt nur den Verbrauch über das Kontingent hinaus.
+
+84
+00:06:12.667 --> 00:06:15.647
+Sechs Gewohnheiten, die dir am meisten Ärger ersparen.
+
+85
+00:06:16.867 --> 00:06:18.297
+Jetzt verbindest du die Teile.
+
+86
+00:06:19.500 --> 00:06:23.450
+Mit diesem Prompt machst du die KI zu deinem Prüfer für jedes Kapitel.
