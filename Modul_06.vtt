@@ -1,0 +1,1573 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.762
+Schön, dass du da bist.
+
+2
+00:00:01.762 --> 00:00:06.202
+Bisher hast du gelernt, was die Werkzeuge können und wie du sie ansprichst.
+
+3
+00:00:06.202 --> 00:00:11.531
+Jetzt kommt die Frage, an der sich alles entscheidet: Wo lohnt sich das in deinem Betrieb?
+
+4
+00:00:11.531 --> 00:00:17.097
+Nicht irgendwo in einem Konzern, sondern bei dir, am Montagmorgen, mit deinem vollen Postfach.
+
+5
+00:00:17.097 --> 00:00:21.537
+In diesem Modul gehen wir durch viele Beispiele aus verschiedenen Branchen.
+
+6
+00:00:21.537 --> 00:00:23.372
+Du musst dir nicht alle merken.
+
+7
+00:00:23.372 --> 00:00:31.010
+Deine Aufgabe ist eine andere: Halt Ausschau nach dem einen Vorgang, bei dem du innerlich sagst, genau das nervt mich jede Woche.
+
+8
+00:00:31.010 --> 00:00:33.615
+Nimm dir jetzt einen Zettel und einen Stift.
+
+9
+00:00:33.615 --> 00:00:37.168
+Am Ende hast du darauf deinen ersten eigenen Anwendungsfall.
+
+10
+00:00:37.168 --> 00:00:40.839
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+11
+00:00:40.839 --> 00:00:48.003
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 6 hinein, oder nimm die Übungen einzeln.
+
+12
+00:00:48.003 --> 00:00:51.200
+Bei jeder Übung hältst du das Video an und machst mit.
+
+13
+00:00:54.600 --> 00:01:02.086
+So gehen wir vor: Zuerst steigen wir tiefer ein und schauen uns an, wie unterschiedliche Branchen KI heute schon nutzen.
+
+14
+00:01:02.086 --> 00:01:11.567
+Danach betrachten wir handfeste Einsatzbeispiele – so kannst du direkt prüfen, welche davon in deinem Betriebsalltag tatsächlich Zeit und Arbeit sparen.
+
+15
+00:01:11.567 --> 00:01:20.238
+Im dritten Schritt geht es an die Strategie: Du entwickelst aus diesen Erkenntnissen einen konkreten Fahrplan für dein eigenes Unternehmen.
+
+16
+00:01:20.238 --> 00:01:26.040
+Ein Tipp für unterwegs: Wenn ein Beispiel aus einer fremden Branche stammt, schalte nicht ab.
+
+17
+00:01:26.040 --> 00:01:31.030
+Frag dich einfach, wie sich der Grundablauf auf deinen Betrieb übertragen lässt.
+
+18
+00:01:32.233 --> 00:01:34.993
+Lass uns die großen Worte auf den Boden holen.
+
+19
+00:01:34.993 --> 00:01:40.811
+Wenn jemand sagt, KI verändere das Geschäft, stecken dahinter meistens drei ganz schlichte Dinge.
+
+20
+00:01:40.811 --> 00:01:44.590
+Erstens: Etwas, das du zehnmal gleich tippst, wird vorbereitet.
+
+21
+00:01:44.590 --> 00:01:50.408
+Zweitens: Ein Berg an Informationen wird zusammengefasst, sodass du schneller entscheiden kannst.
+
+22
+00:01:50.408 --> 00:01:55.567
+Drittens: Deine Kunden bekommen eher eine Antwort, weil ein Entwurf schon bereitliegt.
+
+23
+00:01:55.567 --> 00:01:59.346
+Mehr ist es im Alltag oft nicht, und das ist völlig in Ordnung.
+
+24
+00:01:59.346 --> 00:02:01.625
+Denk an den letzten Arbeitstag zurück.
+
+25
+00:02:01.625 --> 00:02:08.224
+Welche Aufgabe hast du da erledigt, bei der du dachtest: Das habe ich doch gestern schon fast genauso gemacht?
+
+26
+00:02:08.224 --> 00:02:09.183
+Schreib sie auf.
+
+27
+00:02:10.400 --> 00:02:14.839
+Hier siehst du, welche Modellfamilien zum Stand dieser Aufnahme unterwegs sind.
+
+28
+00:02:14.839 --> 00:02:20.513
+Bitte lern diese Namen nicht auswendig, sie ändern sich schneller, als du einen Kurs zu Ende schaust.
+
+29
+00:02:20.513 --> 00:02:27.761
+Wichtig ist das Muster: Jeder Anbieter hat ein starkes, langsameres Modell für knifflige Aufgaben und ein flinkes für den Alltag.
+
+30
+00:02:27.761 --> 00:02:30.963
+Für eine freundliche Terminbestätigung reicht das flinke.
+
+31
+00:02:30.963 --> 00:02:35.233
+Für die Prüfung eines langen Leistungsverzeichnisses nimmst du das stärkere.
+
+32
+00:02:35.233 --> 00:02:41.807
+Und für dich zählt am Ende weniger, welcher Anbieter gerade vorn liegt, als ob du ihm deine Daten anvertrauen darfst.
+
+33
+00:02:41.807 --> 00:02:44.560
+Darauf kommen wir bei der Werkzeugauswahl zurück.
+
+34
+00:02:45.767 --> 00:02:47.354
+Das ist deine Landkarte.
+
+35
+00:02:47.354 --> 00:02:56.351
+Fünf Bereiche, und du stehst wahrscheinlich in mindestens zweien davon, denn auch ein Handwerksbetrieb verkauft, plant und kommuniziert.
+
+36
+00:02:56.351 --> 00:02:58.204
+Mach jetzt eine kurze Übung.
+
+37
+00:02:58.204 --> 00:03:03.827
+Zeichne auf deinen Zettel drei Spalten: „kommt rein“, „wird bearbeitet“, „geht raus“.
+
+38
+00:03:03.827 --> 00:03:09.582
+Trag ein, was bei dir reinkommt: Anrufe, Mails, Lieferscheine, Fotos von der Baustelle.
+
+39
+00:03:09.582 --> 00:03:15.734
+Dann, was damit passiert, und zum Schluss, was rausgeht: Angebot, Rechnung, Antwort, Bericht.
+
+40
+00:03:15.734 --> 00:03:21.093
+Genau an den Übergängen zwischen diesen Spalten sitzt meistens die Zeitfresserei.
+
+41
+00:03:21.093 --> 00:03:23.607
+Dort suchen wir nach Anwendungsfällen.
+
+42
+00:03:27.033 --> 00:03:29.369
+Wir starten mit der Dienstleistung.
+
+43
+00:03:29.369 --> 00:03:33.574
+Stell dir eine kleine Praxis, eine Kanzlei oder ein Studio vor.
+
+44
+00:03:33.574 --> 00:03:42.985
+Drei Dinge wiederholen sich dort ständig: dieselben Fragen, das Hin und Her um Termine und die Rückmeldungen, die niemand systematisch liest.
+
+45
+00:03:42.985 --> 00:03:46.522
+Für jedes davon gibt es eine einfache Einstiegsstufe.
+
+46
+00:03:46.522 --> 00:03:52.062
+Bei den Fragen: Sammle die zwanzig häufigsten samt guter Antwort in einem Dokument.
+
+47
+00:03:52.062 --> 00:03:56.267
+Bei den Terminen: ein Buchungswerkzeug mit festen Zeitfenstern.
+
+48
+00:03:56.267 --> 00:04:02.674
+Bei den Rückmeldungen: einmal im Monat alle Kommentare bündeln und nach Themen sortieren lassen.
+
+49
+00:04:02.674 --> 00:04:03.608
+Merkst du was?
+
+50
+00:04:03.608 --> 00:04:08.013
+Der erste Schritt ist jedes Mal Ordnung, erst danach kommt die KI.
+
+51
+00:04:09.233 --> 00:04:12.237
+Kundenbetreuung rund um die Uhr klingt verlockend.
+
+52
+00:04:12.237 --> 00:04:14.099
+So baust du sie vernünftig auf.
+
+53
+00:04:14.099 --> 00:04:25.453
+Du beginnst nicht mit einem Chatbot, der alles beantworten soll, sondern mit den Fragen, deren Antwort sich nie ändert: Öffnungszeiten, Anfahrt, Ablauf, Unterlagen, die man mitbringen muss.
+
+54
+00:04:25.453 --> 00:04:28.758
+Alles andere geht an einen Menschen, und zwar sichtbar.
+
+55
+00:04:28.758 --> 00:04:36.027
+Sag deinen Kunden ehrlich, dass zuerst ein Assistent antwortet, und gib immer einen einfachen Weg zu einer echten Person.
+
+56
+00:04:36.027 --> 00:04:39.571
+Teste vorher mit unfreundlichen und verwirrten Nachrichten.
+
+57
+00:04:39.571 --> 00:04:43.296
+Frag zum Beispiel etwas, das nicht in deinen Unterlagen steht.
+
+58
+00:04:43.296 --> 00:04:47.140
+Gut ist der Assistent, wenn er dann sagt, dass er es nicht weiß.
+
+59
+00:04:47.140 --> 00:04:49.543
+Schlecht ist er, wenn er etwas erfindet.
+
+60
+00:04:50.767 --> 00:04:55.325
+Termine sind oft der dankbarste Einstieg, weil der Nutzen sofort spürbar ist.
+
+61
+00:04:55.325 --> 00:05:01.304
+Rechne einmal ehrlich nach: Wie viele Telefonate und Nachrichten braucht ein einziger Termin bei dir?
+
+62
+00:05:01.304 --> 00:05:05.921
+Wenn es drei oder vier sind, lohnt sich ein Online-Kalender mit freien Zeiten.
+
+63
+00:05:05.921 --> 00:05:08.585
+Dafür brauchst du übrigens nicht zwingend KI.
+
+64
+00:05:08.585 --> 00:05:17.228
+Die KI hilft an den Rändern: Sie liest aus einer formlosen Mail heraus, worum es geht, schlägt passende Zeiten vor und formuliert die Bestätigung.
+
+65
+00:05:17.228 --> 00:05:23.681
+Denk auch an die Erinnerung am Vortag, das ist eine kleine Sache mit spürbarem Effekt auf vergessene Termine.
+
+66
+00:05:23.681 --> 00:05:28.417
+Wie groß der bei dir ist, siehst du, wenn du Ausfälle vorher und nachher zählst.
+
+67
+00:05:29.633 --> 00:05:33.020
+Rückmeldungen sind ein Schatz, den viele liegen lassen.
+
+68
+00:05:33.020 --> 00:05:35.113
+So hebst du ihn in vier Schritten.
+
+69
+00:05:35.113 --> 00:05:42.378
+Du kopierst Bewertungen, Mails und Notizen aus den letzten drei Monaten in ein Dokument und entfernst dabei die Namen.
+
+70
+00:05:42.378 --> 00:05:54.076
+Dann bittest du den Assistenten: „Sortiere diese Rückmeldungen nach Themen, zähle je Thema und zitiere je ein typisches Beispiel.“ Anschließend suchst du dir genau ein Thema aus, nicht fünf.
+
+71
+00:05:54.076 --> 00:05:56.723
+Und du legst fest, wer bis wann was ändert.
+
+72
+00:05:56.723 --> 00:06:02.449
+Kontrolliere die Zählung stichprobenartig, beim Zählen irren sich Sprachmodelle gelegentlich.
+
+73
+00:06:02.449 --> 00:06:08.913
+Der eigentliche Gewinn ist, dass aus einem Bauchgefühl eine Liste wird, über die dein Team sprechen kann.
+
+74
+00:06:10.133 --> 00:06:11.607
+Was bringt dir das also?
+
+75
+00:06:11.607 --> 00:06:16.763
+Vorbereitete Routine, kürzere Antwortzeiten und Erreichbarkeit auch nach Feierabend.
+
+76
+00:06:16.763 --> 00:06:21.489
+Schau bei „ohne zusätzliche Personalkosten“ genau hin: Umsonst ist das nicht.
+
+77
+00:06:21.489 --> 00:06:26.277
+Jemand muss die Antworten pflegen, Fehler korrigieren und die Lizenz bezahlen.
+
+78
+00:06:26.277 --> 00:06:28.917
+Es kostet nur anders als eine Nachtschicht.
+
+79
+00:06:28.917 --> 00:06:31.127
+Der menschliche Teil bleibt wichtig.
+
+80
+00:06:31.127 --> 00:06:35.546
+Der Entwurf liegt bereit, du liest ihn, passt ihn an und gibst ihn frei.
+
+81
+00:06:35.546 --> 00:06:40.395
+Viele erleben genau das als Entlastung: nicht mehr vor dem leeren Blatt sitzen.
+
+82
+00:06:40.395 --> 00:06:45.183
+Probier es diese Woche mit einer einzigen Art von Mail aus und stopp die Zeit.
+
+83
+00:06:48.600 --> 00:06:51.833
+Spielen wir ein Beispiel durch, es ist frei erfunden.
+
+84
+00:06:51.833 --> 00:06:57.810
+Ein kleines Hotel, die Rezeption ist oft allein, das Telefon klingelt, während ein Gast eincheckt.
+
+85
+00:06:57.810 --> 00:06:58.969
+Was würdest du tun?
+
+86
+00:06:58.969 --> 00:07:04.947
+Schritt eins: Die häufigsten Anfragen aufschreiben, etwa Frühstückszeiten, Parkplatz, Stornierung.
+
+87
+00:07:04.947 --> 00:07:10.924
+Schritt zwei: Für diese Antworten Vorlagen bauen, die ein Assistent an die jeweilige Mail anpasst.
+
+88
+00:07:10.924 --> 00:07:14.706
+Schritt drei: Gästefeedback wöchentlich zusammenfassen lassen.
+
+89
+00:07:14.706 --> 00:07:21.110
+Gemessen wird dann, wie lange eine Reservierung dauert, wie oft Fehler passieren und was die Gäste sagen.
+
+90
+00:07:21.110 --> 00:07:25.990
+Diese drei Zahlen erhebst du vor dem Start, sonst kannst du hinterher nur raten.
+
+91
+00:07:27.200 --> 00:07:28.324
+Jetzt zum Handwerk.
+
+92
+00:07:28.324 --> 00:07:32.112
+Vielleicht denkst du: Bei uns wird geschraubt und nicht getippt.
+
+93
+00:07:32.112 --> 00:07:38.325
+Schau dir aber an, was abends am Küchentisch liegen bleibt: Angebote, Bestellungen, Berichte, Rückfragen.
+
+94
+00:07:38.325 --> 00:07:41.047
+Genau dort setzt du an, nicht an der Werkbank.
+
+95
+00:07:41.047 --> 00:07:43.710
+Ein praktischer Einstieg ist die Sprachnotiz.
+
+96
+00:07:43.710 --> 00:07:48.385
+Du sprichst nach dem Kundentermin zwei Minuten ins Handy, was besprochen wurde.
+
+97
+00:07:48.385 --> 00:07:52.173
+Daraus entsteht eine saubere Gesprächsnotiz mit offenen Punkten.
+
+98
+00:07:52.173 --> 00:08:00.990
+Am Abend hast du keine Zettelwirtschaft mehr, sondern Text, den du weiterverwenden kannst, für das Angebot, die Bestellung und die Baustellenplanung.
+
+99
+00:08:02.200 --> 00:08:06.973
+Projektplanung heißt im Kleinen: Wer ist wann wo, und ist das Material da?
+
+100
+00:08:06.973 --> 00:08:13.745
+Lass dir aus deiner Gesprächsnotiz eine erste Aufgabenliste erzeugen, mit Reihenfolge und Abhängigkeiten.
+
+101
+00:08:13.745 --> 00:08:22.387
+Frag ausdrücklich: „Was könnte ich vergessen haben?“ Oft kommen dann Dinge wie Zugang zur Baustelle, Entsorgung oder Trocknungszeiten.
+
+102
+00:08:22.387 --> 00:08:24.000
+Bei Mengen gilt Vorsicht.
+
+103
+00:08:24.000 --> 00:08:31.030
+Ein Sprachmodell rechnet dir etwas vor, das sehr überzeugend klingt, aber auf falschen Annahmen beruhen kann.
+
+104
+00:08:31.030 --> 00:08:35.996
+Die Mengenermittlung prüfst du selbst oder überlässt sie deiner Fachsoftware.
+
+105
+00:08:35.996 --> 00:08:40.640
+Die KI ist hier dein Notizgehilfe und Gegenleser, nicht dein Kalkulator.
+
+106
+00:08:41.867 --> 00:08:48.137
+Fehlerdiagnose mit Sensoren ist die große Ausbaustufe, das lohnt vor allem bei vielen gleichen Anlagen.
+
+107
+00:08:48.137 --> 00:08:50.633
+Die kleine Stufe kannst du sofort nutzen.
+
+108
+00:08:50.633 --> 00:08:59.035
+Beschreib dem Assistenten einen Fehler so genau wie einem Kollegen: Gerät, Alter, was passiert, wann es passiert, was schon geprüft wurde.
+
+109
+00:08:59.035 --> 00:09:07.619
+Dann frag: „Nenne mögliche Ursachen, die wahrscheinlichste zuerst, und wie ich jede ausschließe.“ Du bekommst eine Prüfliste, keine Diagnose.
+
+110
+00:09:07.619 --> 00:09:11.576
+Die Entscheidung triffst du vor Ort mit Messgerät und Fachwissen.
+
+111
+00:09:11.576 --> 00:09:19.247
+Bei allem, was mit Strom, Gas oder Sicherheit zu tun hat, gelten die Herstellerunterlagen und die Vorschriften, ohne Ausnahme.
+
+112
+00:09:20.467 --> 00:09:25.189
+Das Angebot ist für viele Betriebe der wichtigste Anwendungsfall, weil hier Geld hängt.
+
+113
+00:09:25.189 --> 00:09:26.492
+So sieht der Ablauf aus.
+
+114
+00:09:26.492 --> 00:09:30.291
+Nach dem Termin sprichst du deine Notiz ein und machst ein paar Fotos.
+
+115
+00:09:30.291 --> 00:09:37.674
+Der Assistent erstellt daraus einen Entwurf mit Anschreiben und Positionsliste, und zwar nach deiner Vorlage, die du einmal hinterlegst.
+
+116
+00:09:37.674 --> 00:09:40.116
+Du prüfst Aufmaß, Mengen, Preise und Fristen.
+
+117
+00:09:40.116 --> 00:09:41.365
+Erst dann geht es raus.
+
+118
+00:09:41.365 --> 00:09:44.187
+Der Vorteil ist nicht, dass die Maschine kalkuliert.
+
+119
+00:09:44.187 --> 00:09:50.647
+Der Vorteil ist, dass das Angebot noch am selben Tag beim Kunden sein kann, solange er das Gespräch frisch im Kopf hat.
+
+120
+00:09:51.867 --> 00:09:55.573
+Auch dieses Beispiel ist erfunden, damit du den Denkweg siehst.
+
+121
+00:09:55.573 --> 00:10:01.456
+Ein Elektrobetrieb mit fünfzehn Leuten verliert Zeit, weil Material fehlt und Nacharbeiten anfallen.
+
+122
+00:10:01.456 --> 00:10:04.632
+Die naheliegende Versuchung: ein großes System kaufen.
+
+123
+00:10:04.632 --> 00:10:09.045
+Der klügere Weg: erst eine Woche lang jede Nacharbeit mit Ursache notieren.
+
+124
+00:10:09.045 --> 00:10:13.986
+Vielleicht zeigt sich, dass meistens eine Angabe aus dem Kundengespräch gefehlt hat.
+
+125
+00:10:13.986 --> 00:10:19.928
+Dann hilft zuerst eine Checkliste, die der Assistent aus der Notiz ausfüllt und bei Lücken nachfragt.
+
+126
+00:10:19.928 --> 00:10:23.222
+Gemessen wird nach sechs Monaten gegen den Ausgangswert.
+
+127
+00:10:23.222 --> 00:10:26.517
+Ohne diesen Wert ist jede Erfolgsmeldung nur ein Gefühl.
+
+128
+00:10:27.733 --> 00:10:31.130
+In der Industrie geht es um Maschinen, Takt und Ausschuss.
+
+129
+00:10:31.130 --> 00:10:42.490
+Falls du nicht in der Fertigung arbeitest, kannst du hier entspannt zuhören, denn die Grundidee nimmst du mit: Daten, die ohnehin anfallen, werden beobachtet, und Abweichungen fallen früher auf.
+
+130
+00:10:42.490 --> 00:10:46.531
+Falls du doch in der Fertigung bist: Fang nicht bei allen Anlagen an.
+
+131
+00:10:46.531 --> 00:10:52.621
+Such die eine Maschine, deren Stillstand richtig wehtut, und frag, welche Daten sie heute schon liefert.
+
+132
+00:10:52.621 --> 00:10:56.076
+Oft ist mehr vorhanden als gedacht, nur schaut niemand hin.
+
+133
+00:10:56.076 --> 00:10:58.360
+Und sprich früh mit der Instandhaltung.
+
+134
+00:10:58.360 --> 00:11:03.513
+Die Kolleginnen und Kollegen hören oft lange vor jedem Sensor, dass etwas anders klingt.
+
+135
+00:11:04.733 --> 00:11:11.238
+Vorausschauende Wartung bedeutet: Du reparierst nicht erst, wenn es knallt, und tauschst auch nicht stur nach Kalender.
+
+136
+00:11:11.238 --> 00:11:12.714
+Du schaust auf den Zustand.
+
+137
+00:11:12.714 --> 00:11:21.295
+Damit das funktioniert, braucht es drei Dinge: Messwerte über längere Zeit, Aufzeichnungen über frühere Ausfälle und jemanden, der auf eine Warnung reagiert.
+
+138
+00:11:21.295 --> 00:11:23.318
+Der dritte Punkt wird gern vergessen.
+
+139
+00:11:23.318 --> 00:11:25.777
+Eine Warnung, die niemand liest, ist wertlos.
+
+140
+00:11:25.777 --> 00:11:29.877
+Und zu viele Fehlalarme führen dazu, dass auch die echten ignoriert werden.
+
+141
+00:11:29.877 --> 00:11:36.053
+Leg deshalb vorher fest, wer die Meldung bekommt, was er dann tut und wie er zurückmeldet, ob sie berechtigt war.
+
+142
+00:11:37.267 --> 00:11:43.457
+Prozessoptimierung klingt technisch, beginnt aber mit einer schlichten Frage: Wo stapelt sich die Arbeit?
+
+143
+00:11:43.457 --> 00:11:47.524
+Geh durch die Halle und schau, vor welcher Station die Kisten warten.
+
+144
+00:11:47.524 --> 00:11:48.762
+Das ist dein Engpass.
+
+145
+00:11:48.762 --> 00:11:56.072
+Erst dann lohnt die Datenanalyse, zum Beispiel um herauszufinden, bei welchen Aufträgen die Station besonders lange braucht.
+
+146
+00:11:56.072 --> 00:12:03.736
+Dafür reicht für den Anfang eine Tabelle mit Auftrag, Start, Ende und Besonderheit, die du einem Assistenten zur Auswertung gibst.
+
+147
+00:12:03.736 --> 00:12:08.452
+Eine automatische Verstellung von Maschinenparametern ist eine ganz andere Liga.
+
+148
+00:12:08.452 --> 00:12:13.227
+Die gehört in die Hände von Fachleuten, mit Tests, Grenzwerten und einem Not-Aus.
+
+149
+00:12:14.433 --> 00:12:17.567
+Lager: zu viel kostet Geld, zu wenig kostet Aufträge.
+
+150
+00:12:17.567 --> 00:12:22.475
+Prognosen können helfen, wenn du saubere Verkaufsdaten über eine längere Zeit hast.
+
+151
+00:12:22.475 --> 00:12:23.481
+Prüf das ehrlich.
+
+152
+00:12:23.481 --> 00:12:30.281
+Wenn Artikel doppelt angelegt sind oder Abgänge nicht gebucht werden, rechnet auch die klügste Software mit Unsinn.
+
+153
+00:12:30.281 --> 00:12:41.871
+Dein Einstieg ohne Spezialsystem: Exportiere die Abgänge der letzten zwölf Monate, lass dir die zwanzig wichtigsten Artikel und deren Schwankung zeigen und leg für diese einen Mindestbestand fest.
+
+154
+00:12:41.871 --> 00:12:45.596
+Das ist wenig spektakulär, aber du verstehst danach dein Lager.
+
+155
+00:12:45.596 --> 00:12:49.203
+Roboter und Förderanlagen kannst du später immer noch prüfen.
+
+156
+00:12:50.433 --> 00:12:55.769
+Qualitätskontrolle mit Kamera: Das System lernt, wie ein gutes Teil aussieht, und meldet Abweichungen.
+
+157
+00:12:55.769 --> 00:13:01.000
+Überlege vorher, was schlimmer ist, ein schlechtes Teil durchzulassen oder ein gutes auszusortieren.
+
+158
+00:13:01.000 --> 00:13:03.145
+Davon hängt ab, wie streng du einstellst.
+
+159
+00:13:03.145 --> 00:13:08.167
+Sammle Beispielbilder von guten und fehlerhaften Teilen, bei gleichem Licht und gleichem Winkel.
+
+160
+00:13:08.167 --> 00:13:10.573
+Das Licht entscheidet oft mehr als das Modell.
+
+161
+00:13:10.573 --> 00:13:13.817
+Und lass in der ersten Zeit Mensch und Kamera parallel prüfen.
+
+162
+00:13:13.817 --> 00:13:16.432
+Wo beide sich widersprechen, lernst du am meisten.
+
+163
+00:13:16.432 --> 00:13:22.343
+Automatische Eingriffe in die Produktion würde ich erst zulassen, wenn diese Vergleichsphase sauber gelaufen ist.
+
+164
+00:13:23.567 --> 00:13:29.616
+Fassen wir die Industrie zusammen: weniger ungeplante Stillstände, weniger Ausschuss, gezielteres Planen.
+
+165
+00:13:29.616 --> 00:13:32.611
+Das Wort „können“ solltest du dabei immer mitdenken.
+
+166
+00:13:32.611 --> 00:13:37.969
+Ob es sich bei dir rechnet, hängt davon ab, was ein Stillstand oder ein Ausschussteil kostet.
+
+167
+00:13:37.969 --> 00:13:42.232
+Rechne das einmal aus, auch grob: Stunden Stillstand mal Kosten je Stunde.
+
+168
+00:13:42.232 --> 00:13:48.224
+Liegt die Summe im Jahr deutlich über dem, was Sensorik, Einrichtung und Pflege kosten, lohnt ein Pilot.
+
+169
+00:13:48.224 --> 00:13:51.565
+Liegt sie darunter, such dir einen anderen Anwendungsfall.
+
+170
+00:13:51.565 --> 00:13:54.907
+Diese kleine Rechnung schützt dich vor teuren Spielereien.
+
+171
+00:13:56.133 --> 00:14:04.090
+Noch ein Übungsfall aus der Fantasie: Ein Maschinenbauer ärgert sich über Ausfälle beim Kunden und teure Serviceeinsätze.
+
+172
+00:14:04.090 --> 00:14:05.800
+Achte auf die Reihenfolge.
+
+173
+00:14:05.800 --> 00:14:13.099
+Zuerst werden die Einsätze der letzten zwei Jahre ausgewertet: Welches Bauteil, welche Ursache, welche Anfahrt?
+
+174
+00:14:13.099 --> 00:14:18.952
+Oft zeigt sich dabei, dass ein kleiner Teil der Fehler den größten Teil der Kosten macht.
+
+175
+00:14:18.952 --> 00:14:21.779
+Für genau diese Fehler wird dann überwacht.
+
+176
+00:14:21.779 --> 00:14:27.369
+Nach einem Jahr vergleicht man ungeplante Ausfälle, Wartungskosten und Produktivität.
+
+177
+00:14:27.369 --> 00:14:35.983
+Und noch ein Punkt: Sobald Daten beim Kunden erfasst werden, muss vertraglich geklärt sein, wem sie gehören und wer sie sehen darf.
+
+178
+00:14:39.400 --> 00:14:43.028
+Im Handel hast du zwei Bühnen, den Laden und den Online-Shop.
+
+179
+00:14:43.028 --> 00:14:47.965
+Beide sammeln Hinweise, was Kunden wollen: Kassenbons, Suchbegriffe, Rücksendungen.
+
+180
+00:14:47.965 --> 00:14:50.165
+Fang dort an, wo du schon Daten hast.
+
+181
+00:14:50.165 --> 00:14:55.697
+Schau dir zum Beispiel an, wonach in deinem Shop gesucht wird, ohne dass etwas gefunden wird.
+
+182
+00:14:55.697 --> 00:14:57.719
+Das ist kostenlose Marktforschung.
+
+183
+00:14:57.719 --> 00:15:00.633
+Oder lass die Gründe für Rücksendungen sortieren.
+
+184
+00:15:00.633 --> 00:15:06.164
+Wenn bei einem Artikel häufig „fällt klein aus“ steht, gehört das in die Produktbeschreibung.
+
+185
+00:15:06.164 --> 00:15:12.350
+Solche Korrekturen sind schnell gemacht und helfen Kunden sofort, ganz ohne aufwendige Personalisierung.
+
+186
+00:15:13.567 --> 00:15:20.090
+Empfehlungen kennst du: „Passt gut dazu.“ Der Gedanke ist richtig, die Umsetzung kann klein beginnen.
+
+187
+00:15:20.090 --> 00:15:25.903
+Leg für deine zwanzig meistverkauften Artikel von Hand je zwei sinnvolle Ergänzungen fest.
+
+188
+00:15:25.903 --> 00:15:31.264
+Das ist in einer Stunde erledigt und oft treffender als ein System mit wenig Daten.
+
+189
+00:15:31.264 --> 00:15:36.754
+Automatische Empfehlungen lohnen sich erst bei großem Sortiment und vielen Besuchern.
+
+190
+00:15:36.754 --> 00:15:45.667
+Denk an den Datenschutz: Sobald du Verhalten und Personendaten auswertest, brauchst du eine Rechtsgrundlage und musst darüber informieren.
+
+191
+00:15:45.667 --> 00:15:53.547
+Und ob die Empfehlungen wirklich mehr verkaufen, zeigt nur der Vergleich: Ein Teil der Besucher sieht sie, ein Teil nicht.
+
+192
+00:15:54.767 --> 00:15:57.203
+Nicht jeder Kunde will dasselbe hören.
+
+193
+00:15:57.203 --> 00:16:00.025
+Segmentieren heißt schlicht: Gruppen bilden.
+
+194
+00:16:00.025 --> 00:16:02.141
+Du brauchst dafür keine Zauberei.
+
+195
+00:16:02.141 --> 00:16:08.489
+Drei Gruppen reichen für den Anfang: neue Kunden, Stammkunden und solche, die lange nicht da waren.
+
+196
+00:16:08.489 --> 00:16:13.876
+Jede bekommt eine eigene Nachricht, und der Assistent hilft dir, den Ton zu treffen.
+
+197
+00:16:13.876 --> 00:16:23.366
+Wichtig: Werbliche Mails nur an Menschen, die eingewilligt haben oder bei denen eine gesetzliche Ausnahme greift, und immer mit einfacher Abmeldung.
+
+198
+00:16:23.366 --> 00:16:27.727
+Bevor du Kundenlisten in ein Werkzeug lädst, prüf, ob du das darfst.
+
+199
+00:16:27.727 --> 00:16:32.857
+Für die Texte selbst brauchst du übrigens gar keine echten Namen im Assistenten.
+
+200
+00:16:34.067 --> 00:16:36.141
+Was kann im Handel herauskommen?
+
+201
+00:16:36.141 --> 00:16:39.967
+Mehr passende Verkäufe, weniger Ladenhüter, treuere Kunden.
+
+202
+00:16:39.967 --> 00:16:41.523
+Ich sage bewusst „kann“.
+
+203
+00:16:41.523 --> 00:16:45.802
+Keine dieser Wirkungen ist garantiert, und jede lässt sich messen.
+
+204
+00:16:45.802 --> 00:16:51.248
+Such dir eine Zahl aus: durchschnittlicher Warenkorb, Wiederkäufe oder Lagerbestand.
+
+205
+00:16:51.248 --> 00:16:52.869
+Notier den heutigen Wert.
+
+206
+00:16:52.869 --> 00:16:57.797
+Ändere dann genau eine Sache und schau nach vier bis acht Wochen wieder hin.
+
+207
+00:16:57.797 --> 00:17:03.178
+Wenn du drei Dinge gleichzeitig änderst, weißt du hinterher nicht, was gewirkt hat.
+
+208
+00:17:03.178 --> 00:17:09.597
+Und vergiss das Weihnachtsgeschäft nicht: Vergleiche nur Zeiträume, die wirklich vergleichbar sind.
+
+209
+00:17:10.800 --> 00:17:15.938
+Unser erfundener Modehändler hat volle Regale und einen Shop, der zu wenig verkauft.
+
+210
+00:17:15.938 --> 00:17:17.711
+Was wäre dein erster Schritt?
+
+211
+00:17:17.711 --> 00:17:25.173
+Ich würde nicht mit Empfehlungen anfangen, sondern mit den Produkttexten und Größenangaben, weil die jeder Besucher sieht.
+
+212
+00:17:25.173 --> 00:17:29.821
+Der Assistent hilft, aus Stichworten verständliche Beschreibungen zu machen.
+
+213
+00:17:29.821 --> 00:17:34.775
+Du prüfst Material, Maße und Pflegehinweise, denn hier darf nichts erfunden sein.
+
+214
+00:17:34.775 --> 00:17:37.772
+Danach kommt der Bestand: Was liegt seit Monaten?
+
+215
+00:17:37.772 --> 00:17:40.463
+Erst im dritten Schritt wird personalisiert.
+
+216
+00:17:40.463 --> 00:17:45.050
+Gemessen wird gegen den Stand vorher, am besten mit einer Vergleichsgruppe.
+
+217
+00:17:46.267 --> 00:17:50.283
+Im Vertrieb unterstützt KI heute entlang des gesamten Trichters.
+
+218
+00:17:50.283 --> 00:17:58.190
+Bei der Lead-Generierung filtert sie aus großen Datenmengen genau die Kontakte heraus, bei denen echtes Kaufinteresse besteht.
+
+219
+00:17:58.190 --> 00:18:07.478
+Beim Sales Forecasting hilft sie dir, künftige Umsätze realistisch vorherzusagen, weil Algorithmen frühere Verkaufszyklen und Trends zusammenführen.
+
+220
+00:18:07.478 --> 00:18:14.067
+Im direkten Kontakt ermöglicht smarte Automation eine passgenaue Ansprache – schnell und rund um die Uhr.
+
+221
+00:18:14.067 --> 00:18:22.037
+Und bei bestehenden Kunden erkennt KI, welche Ergänzungen wirklich relevant sind, und unterstützt beim gezielten Cross-Selling.
+
+222
+00:18:23.267 --> 00:18:26.645
+Ein Chatbot auf deiner Seite kann Anfragen vorsortieren.
+
+223
+00:18:26.645 --> 00:18:32.254
+Dafür braucht er wenige gute Fragen: Worum geht es, bis wann, wo, und wie erreichen wir dich?
+
+224
+00:18:32.254 --> 00:18:35.753
+Mehr als vier oder fünf Fragen, und die Leute springen ab.
+
+225
+00:18:35.753 --> 00:18:39.613
+Die Antworten landen übersichtlich bei dir, und du rufst zurück.
+
+226
+00:18:39.613 --> 00:18:50.048
+Sag am Anfang klar, dass hier ein Assistent schreibt, das verlangt seit August 2026 auch die KI-Verordnung bei solchen Kontakten, sofern es nicht ohnehin offensichtlich ist.
+
+227
+00:18:50.048 --> 00:18:53.486
+Und erhebe nur, was du für die Anfrage wirklich brauchst.
+
+228
+00:18:53.486 --> 00:18:57.347
+Teste das Ganze selbst auf dem Handy, bevor du es freischaltest.
+
+229
+00:18:58.567 --> 00:19:03.662
+Verkaufsprognosen sind Wetterberichte fürs Geschäft: nützlich, aber nie sicher.
+
+230
+00:19:03.662 --> 00:19:05.790
+Fang mit der einfachsten Form an.
+
+231
+00:19:05.790 --> 00:19:14.626
+Nimm die Umsätze der letzten zwei bis drei Jahre je Monat in eine Tabelle und lass dir das Muster erklären: Wann ist es ruhig, wann voll?
+
+232
+00:19:14.626 --> 00:19:17.399
+Frag nach, welche Annahmen dahinterstecken.
+
+233
+00:19:17.399 --> 00:19:22.881
+Eine Prognose kennt keine neue Baustelle vor deiner Tür und keinen neuen Mitbewerber.
+
+234
+00:19:22.881 --> 00:19:24.300
+Das musst du ergänzen.
+
+235
+00:19:24.300 --> 00:19:28.621
+Der Nutzen liegt darin, früher zu planen: Urlaub, Einkauf, Werbung.
+
+236
+00:19:28.621 --> 00:19:34.877
+Vergleich jeden Monat Vorhersage und Wirklichkeit, dann lernst du, wie weit du ihr trauen kannst.
+
+237
+00:19:36.100 --> 00:19:40.110
+Persönliche Ansprache heißt: Der Kunde merkt, dass du zugehört hast.
+
+238
+00:19:40.110 --> 00:19:45.947
+Die KI kann aus deinen Notizen ein Angebot formulieren, das genau seine genannten Punkte aufgreift.
+
+239
+00:19:45.947 --> 00:19:53.141
+Probier diese Anweisung: „Schreib das Anschreiben so, dass die drei Anliegen aus meiner Notiz in eigenen Worten vorkommen.
+
+240
+00:19:53.141 --> 00:19:56.090
+Erfinde nichts dazu.“ Der letzte Satz ist wichtig.
+
+241
+00:19:56.090 --> 00:20:00.335
+Bei Zusatzvorschlägen gilt: Empfiehl nur, was dem Kunden wirklich nützt.
+
+242
+00:20:00.335 --> 00:20:04.168
+Und Vorsicht mit ausgeklügelten Profilen aus vielen Datenquellen.
+
+243
+00:20:04.168 --> 00:20:10.890
+Was technisch geht, ist rechtlich nicht automatisch erlaubt und fühlt sich für Kunden schnell nach Überwachung an.
+
+244
+00:20:12.100 --> 00:20:16.509
+Im Vertrieb gewinnst du vor allem eines: Aufmerksamkeit für die richtigen Menschen.
+
+245
+00:20:16.509 --> 00:20:22.671
+Wenn Anfragen vorsortiert sind, rufst du zuerst die an, bei denen Bedarf, Zeitpunkt und dein Angebot zusammenpassen.
+
+246
+00:20:22.671 --> 00:20:28.249
+Leg die Kriterien selbst fest und schreib sie auf, zum Beispiel Entfernung, Auftragsart und Wunschtermin.
+
+247
+00:20:28.249 --> 00:20:30.427
+So bleibt die Sortierung nachvollziehbar.
+
+248
+00:20:30.427 --> 00:20:35.314
+Sortiere nicht nach Merkmalen, die mit dem Auftrag nichts zu tun haben, etwa nach dem Namen.
+
+249
+00:20:35.314 --> 00:20:41.370
+Und schau ab und zu in den Stapel mit niedriger Priorität, damit dir nicht systematisch gute Kunden durchrutschen.
+
+250
+00:20:42.600 --> 00:20:46.472
+Der erfundene Technologieanbieter hat zu lange Verkaufszyklen.
+
+251
+00:20:46.472 --> 00:20:50.033
+Die Folie nennt eine Bewertung mit sehr vielen Kriterien.
+
+252
+00:20:50.033 --> 00:20:51.719
+Mein Rat: Fang mit fünf an.
+
+253
+00:20:51.719 --> 00:20:59.027
+Setz dich mit dem Vertrieb zusammen und schau euch die letzten zwanzig gewonnenen und zwanzig verlorenen Anfragen an.
+
+254
+00:20:59.027 --> 00:21:00.401
+Was unterscheidet sie?
+
+255
+00:21:00.401 --> 00:21:04.024
+Daraus entsteht eure erste Regel, ganz ohne Spezialsystem.
+
+256
+00:21:04.024 --> 00:21:07.646
+Erst wenn diese Regel im Alltag trägt, lohnt mehr Technik.
+
+257
+00:21:07.646 --> 00:21:12.268
+Verglichen werden Abschlussrate, Dauer bis zum Abschluss und Auftragswert.
+
+258
+00:21:12.268 --> 00:21:17.390
+Und gib dem Ganzen Zeit, bei langen Zyklen siehst du Ergebnisse erst nach Monaten.
+
+259
+00:21:18.600 --> 00:21:22.239
+Im Marketing entfaltet KI auf drei zentralen Ebenen ihre Wirkung.
+
+260
+00:21:22.239 --> 00:21:29.070
+Bei der Content-Erstellung unterstützt sie dich dabei, passende Texte, Grafiken oder Videos für deine Kanäle zu entwerfen.
+
+261
+00:21:29.070 --> 00:21:39.428
+Gleichzeitig hilft sie bei laufenden Kampagnen: Algorithmen werten Leistungsdaten aus und passen Budgets oder Zielgruppen automatisch an, damit dein Werbegeld effizient eingesetzt wird.
+
+262
+00:21:39.428 --> 00:21:41.723
+Schließlich behält KI den Markt im Blick.
+
+263
+00:21:41.723 --> 00:21:48.610
+Über Analysen von Stimmungen und Trends erkennst du frühzeitig neue Themen und kannst proaktiv auf Veränderungen reagieren.
+
+264
+00:21:49.833 --> 00:21:52.569
+„Viral“ ist ein schönes Wort, aber kein Plan.
+
+265
+00:21:52.569 --> 00:21:56.702
+Niemand kann dir versprechen, dass ein Beitrag durch die Decke geht.
+
+266
+00:21:56.702 --> 00:22:02.902
+Was du steuern kannst: regelmäßig erscheinen, auswerten, was Reaktionen bringt, und davon mehr machen.
+
+267
+00:22:02.902 --> 00:22:10.743
+Lass dir zu einem Thema drei verschiedene Einstiege schreiben, etwa eine Frage, ein Fehler aus der Praxis und ein Vorher-Nachher.
+
+268
+00:22:10.743 --> 00:22:12.567
+Teste sie über mehrere Wochen.
+
+269
+00:22:12.567 --> 00:22:15.667
+Und frag dich, was dir die Reichweite bringen soll.
+
+270
+00:22:15.667 --> 00:22:23.933
+Für einen örtlichen Betrieb sind zwanzig Anfragen aus der Nachbarschaft mehr wert als hunderttausend Aufrufe am anderen Ende des Landes.
+
+271
+00:22:25.167 --> 00:22:28.268
+Inhalte erstellen lassen, ja, aber mit Regeln.
+
+272
+00:22:28.268 --> 00:22:32.584
+Erstens: Du lieferst die Fakten, der Assistent liefert die Form.
+
+273
+00:22:32.584 --> 00:22:39.394
+Zweitens: Jede Zahl, jede Zusage und jeder Vergleich wird geprüft, denn für deine Werbung haftest du.
+
+274
+00:22:39.394 --> 00:22:47.216
+Drittens: Nutze nur Bilder, für die du die Rechte hast, und zeig keine erfundenen Menschen oder Referenzen als echt.
+
+275
+00:22:47.216 --> 00:22:53.959
+Viertens: Kennzeichne KI-Inhalte dort, wo das vorgeschrieben ist, und im Zweifel lieber einmal mehr.
+
+276
+00:22:53.959 --> 00:23:02.792
+Zur Suchmaschine: Stichwörter helfen beim Gefundenwerden, aber Texte, die eine echte Frage gut beantworten, sind die bessere Basis.
+
+277
+00:23:02.792 --> 00:23:05.287
+Ein Ranking kann niemand garantieren.
+
+278
+00:23:06.500 --> 00:23:08.824
+Was nimmst du aus dem Marketing mit?
+
+279
+00:23:08.824 --> 00:23:17.924
+Du kommst schneller zu Entwürfen, kannst für verschiedene Gruppen anders schreiben und entscheidest auf Grundlage von Zahlen statt Geschmack.
+
+280
+00:23:17.924 --> 00:23:24.378
+Ob die Conversion steigt, also ob mehr Leute anfragen oder kaufen, weißt du erst nach dem Vergleich.
+
+281
+00:23:24.378 --> 00:23:29.348
+Richte dir dafür eine winzige Tabelle ein: Beitrag, Datum, Aufrufe, Anfragen.
+
+282
+00:23:29.348 --> 00:23:31.736
+Vier Spalten, fünf Minuten pro Woche.
+
+283
+00:23:31.736 --> 00:23:38.900
+Nach zwei Monaten erkennst du Muster, die dir kein Ratgeber liefern kann, weil sie nur für deine Kunden gelten.
+
+284
+00:23:40.100 --> 00:23:43.270
+Zum Schluss der Branchenrunde eine gedachte Kampagne.
+
+285
+00:23:43.270 --> 00:23:48.772
+Eine Marke lässt Texte und Bilder mit KI erstellen und prüft alles vor der Veröffentlichung.
+
+286
+00:23:48.772 --> 00:23:55.052
+Lass dich von Formulierungen wie „beeindruckende Ergebnisse“ nicht blenden, ohne Zahlen sagen sie nichts.
+
+287
+00:23:55.052 --> 00:24:00.853
+Gemessen werden hier vier Dinge: Beteiligung, Abschlüsse, Kosten je Ergebnis und Produktionszeit.
+
+288
+00:24:00.853 --> 00:24:03.485
+Gerade die letzte zählt für kleine Betriebe.
+
+289
+00:24:03.485 --> 00:24:10.004
+Selbst wenn die Kampagne nur gleich gut läuft wie vorher, aber halb so viel Arbeit macht, ist das ein Gewinn.
+
+290
+00:24:10.004 --> 00:24:14.190
+Und wenn sie schlechter läuft, weißt du das früh und kannst umsteuern.
+
+291
+00:24:15.400 --> 00:24:19.945
+Richtig interessant wird es, wenn die Bereiche sich die Arbeit zureichen.
+
+292
+00:24:19.945 --> 00:24:29.908
+Ein Beispiel: Die Anfrage vom Chatbot wird zur Notiz, die Notiz zum Angebot, das angenommene Angebot zur Aufgabenliste, die fertige Arbeit zum Beitrag mit Foto.
+
+293
+00:24:29.908 --> 00:24:33.520
+Jede Information wird einmal erfasst und mehrfach genutzt.
+
+294
+00:24:33.520 --> 00:24:36.820
+Versuch bitte nicht, diese Kette auf einmal zu bauen.
+
+295
+00:24:36.820 --> 00:24:41.116
+Fang mit einem Übergang an, dem, an dem du heute am meisten abtippst.
+
+296
+00:24:41.116 --> 00:24:44.603
+Läuft der vier Wochen stabil, hängst du den nächsten an.
+
+297
+00:24:44.603 --> 00:24:49.460
+So bleibt jeder Schritt überschaubar, und du kannst Fehler eindeutig zuordnen.
+
+298
+00:24:50.667 --> 00:24:53.569
+Bei Werkzeugen zählt der Zweck, nicht der Trend.
+
+299
+00:24:53.569 --> 00:25:02.094
+Für Texte ein Sprachassistent, für Visuals ein Bild- oder Videomodell, für mehrere Schritte nacheinander ein Agent oder eine Automatisierung.
+
+300
+00:25:02.094 --> 00:25:05.842
+Stell vor dem Kauf vier Fragen: Was passiert mit meinen Daten?
+
+301
+00:25:05.842 --> 00:25:08.805
+Was kostet es im Monat, auch wenn alle es nutzen?
+
+302
+00:25:08.805 --> 00:25:11.646
+Kommt mein Team damit ohne Schulungswoche klar?
+
+303
+00:25:11.646 --> 00:25:14.851
+Und spricht es mit der Software, die wir schon haben?
+
+304
+00:25:14.851 --> 00:25:19.809
+Oft stellst du fest, dass dein vorhandenes Büropaket bereits Funktionen mitbringt.
+
+305
+00:25:19.809 --> 00:25:23.497
+Schau dort zuerst nach, bevor du ein weiteres Abo abschließt.
+
+306
+00:25:24.700 --> 00:25:27.608
+Hier ist das Vorgehen, das du dir merken darfst.
+
+307
+00:25:27.608 --> 00:25:31.061
+Erst den heutigen Ablauf aufschreiben, mit allen Umwegen.
+
+308
+00:25:31.061 --> 00:25:34.453
+Dann klein testen, mit wenigen Leuten und echten Fällen.
+
+309
+00:25:34.453 --> 00:25:38.270
+Danach regelmäßig nachfragen: Was hat gespart, was hat genervt?
+
+310
+00:25:38.270 --> 00:25:40.390
+Und erst wenn das trägt, ausweiten.
+
+311
+00:25:40.390 --> 00:25:44.085
+Der häufigste Fehler ist, den ersten Schritt zu überspringen.
+
+312
+00:25:44.085 --> 00:25:48.326
+Wer einen chaotischen Ablauf automatisiert, bekommt schnelleres Chaos.
+
+313
+00:25:48.326 --> 00:25:55.050
+Nimm dir für die Beschreibung eine halbe Stunde und bitte jemanden, der den Vorgang selten macht, sie zu lesen.
+
+314
+00:25:55.050 --> 00:25:57.170
+Versteht er sie, ist sie gut genug.
+
+315
+00:25:58.400 --> 00:26:00.370
+Drei Hürden begegnen fast allen.
+
+316
+00:26:00.370 --> 00:26:05.541
+Datenschutz: Klär vorher, welche Daten hineindürfen, und halte das schriftlich fest.
+
+317
+00:26:05.541 --> 00:26:09.850
+Akzeptanz: Sag deinem Team offen, wofür die KI da ist und wofür nicht.
+
+318
+00:26:09.850 --> 00:26:12.435
+Wer mitgestalten darf, sorgt sich weniger.
+
+319
+00:26:12.435 --> 00:26:20.746
+Frag zum Beispiel: „Welche Aufgabe würdest du am liebsten loswerden?“ Das ist ein viel besserer Einstieg als eine Ankündigung von oben.
+
+320
+00:26:20.746 --> 00:26:26.778
+Und die Technik: Wenn zwei Programme nicht miteinander reden, muss man nicht gleich alles umbauen.
+
+321
+00:26:26.778 --> 00:26:30.102
+Manchmal reicht für den Anfang ein Export als Tabelle.
+
+322
+00:26:30.102 --> 00:26:34.350
+Unschön, aber es liefert die Erkenntnis, ob sich die Anbindung lohnt.
+
+323
+00:26:35.567 --> 00:26:36.875
+Wohin geht die Reise?
+
+324
+00:26:36.875 --> 00:26:41.857
+Die Werkzeuge werden fähiger, persönlicher und erledigen mehr Schritte am Stück.
+
+325
+00:26:41.857 --> 00:26:45.220
+Bei eigenständigen Entscheidungen bleib bitte wachsam.
+
+326
+00:26:45.220 --> 00:26:53.691
+Dass ein System etwas entscheiden kann, heißt nicht, dass du es lassen solltest, vor allem wenn es um Geld, Verträge oder Menschen geht.
+
+327
+00:26:53.691 --> 00:26:56.431
+Du musst die Zukunft auch nicht vorhersagen.
+
+328
+00:26:56.431 --> 00:27:04.777
+Was dir in jeder Entwicklung hilft: sauber dokumentierte Abläufe, geordnete Daten und ein Team, das gelernt hat, Ergebnisse zu prüfen.
+
+329
+00:27:04.777 --> 00:27:10.507
+Wer das hat, kann ein neues Modell in Ruhe ausprobieren, statt jedem Hype hinterherzulaufen.
+
+330
+00:27:11.733 --> 00:27:14.234
+Jetzt wirst du vom Zuschauer zum Prüfer.
+
+331
+00:27:14.234 --> 00:27:15.922
+Nimm deine Idee vom Zettel.
+
+332
+00:27:15.922 --> 00:27:17.547
+Kommt der Vorgang oft vor?
+
+333
+00:27:17.547 --> 00:27:19.610
+Schreib die Anzahl pro Woche auf.
+
+334
+00:27:19.610 --> 00:27:21.423
+Läuft er meistens ähnlich ab?
+
+335
+00:27:21.423 --> 00:27:24.361
+Und hast du Beispiele, die du verwenden darfst?
+
+336
+00:27:24.361 --> 00:27:27.300
+Gib dir für jede Frage ein Ja, Teils oder Nein.
+
+337
+00:27:27.300 --> 00:27:33.239
+Ein Vorgang, der zweimal im Jahr vorkommt, ist fast nie der richtige Start, auch wenn er nervt.
+
+338
+00:27:33.239 --> 00:27:39.740
+Ein Vorgang, der täglich vorkommt, immer ähnlich ist und für den du gute Muster hast, ist dein Kandidat.
+
+339
+00:27:39.740 --> 00:27:41.803
+Selbst wenn er langweilig klingt.
+
+340
+00:27:41.803 --> 00:27:42.553
+Gerade dann.
+
+341
+00:27:43.767 --> 00:27:47.399
+Zwei Antworten waren noch offen, sie drehen sich um Risiko.
+
+342
+00:27:47.399 --> 00:27:51.278
+Was passiert, wenn das Ergebnis falsch ist und keiner es merkt?
+
+343
+00:27:51.278 --> 00:27:57.312
+Bei einem Tippfehler im Newsletter wenig, bei einem falschen Preis oder einer falschen Frist viel.
+
+344
+00:27:57.312 --> 00:27:57.928
+Wer prüft?
+
+345
+00:27:57.928 --> 00:28:00.267
+Trag einen Namen ein, keine Abteilung.
+
+346
+00:28:00.267 --> 00:28:05.932
+Und sind Menschen betroffen, etwa weil Bewerbungen, Kredite oder Leistungen bewertet werden?
+
+347
+00:28:05.932 --> 00:28:06.732
+Dann halt an.
+
+348
+00:28:06.732 --> 00:28:14.490
+Hier gelten strenge Regeln aus Datenschutzrecht und KI-Verordnung, und du brauchst fachlichen Rat, bevor du irgendetwas baust.
+
+349
+00:28:14.490 --> 00:28:18.677
+Für deinen ersten Anwendungsfall such dir lieber etwas Unkritisches.
+
+350
+00:28:22.100 --> 00:28:23.874
+Bevor du startest, misst du.
+
+351
+00:28:23.874 --> 00:28:27.547
+Nimm zehn echte Vorgänge und stopp die Zeit mit dem Handy.
+
+352
+00:28:27.547 --> 00:28:31.348
+Zähl, wie oft nachgearbeitet oder zurückgefragt werden muss.
+
+353
+00:28:31.348 --> 00:28:35.591
+Und frag zwei Kunden oder Kollegen, was sie an diesem Ablauf stört.
+
+354
+00:28:35.591 --> 00:28:40.405
+Das dauert keinen halben Tag und ist die wertvollste Vorbereitung überhaupt.
+
+355
+00:28:40.405 --> 00:28:44.396
+Ohne diese Zahlen diskutierst du in vier Wochen über Eindrücke.
+
+356
+00:28:44.396 --> 00:28:50.540
+Mit ihnen sagst du: Vorher zwölf Minuten, jetzt sieben, und die Fehlerquote ist gleich geblieben.
+
+357
+00:28:50.540 --> 00:28:54.910
+Solche Sätze überzeugen dein Team, deine Chefin und auch dich selbst.
+
+358
+00:28:56.133 --> 00:28:57.944
+Dein Pilot hat drei Grenzen.
+
+359
+00:28:57.944 --> 00:28:59.496
+Ein Vorgang, nicht drei.
+
+360
+00:28:59.496 --> 00:29:02.083
+Ein kleines Team, nicht die ganze Firma.
+
+361
+00:29:02.083 --> 00:29:04.994
+Vier Wochen, mit festem Enddatum im Kalender.
+
+362
+00:29:04.994 --> 00:29:09.909
+Dazu eine eiserne Regel: Nichts verlässt das Haus ohne menschliche Freigabe.
+
+363
+00:29:09.909 --> 00:29:14.177
+Am Ende gibt es nur drei Antworten: ausbauen, ändern oder beenden.
+
+364
+00:29:14.177 --> 00:29:16.053
+Beenden ist keine Niederlage.
+
+365
+00:29:16.053 --> 00:29:20.257
+Du hast dann für wenig Geld gelernt, dass dieser Weg nicht trägt.
+
+366
+00:29:20.257 --> 00:29:26.983
+Schlimmer ist der Pilot ohne Ende, der irgendwie weiterläuft, Geld kostet und den niemand mehr anschaut.
+
+367
+00:29:26.983 --> 00:29:29.893
+Trag den Entscheidungstermin jetzt schon ein.
+
+368
+00:29:31.100 --> 00:29:33.147
+Das Werkzeug kommt bewusst so spät.
+
+369
+00:29:33.147 --> 00:29:35.194
+Du weißt jetzt, was es können muss.
+
+370
+00:29:35.194 --> 00:29:38.060
+Reicht ein Assistent, in den du Text hineingibst?
+
+371
+00:29:38.060 --> 00:29:39.464
+Dann starte genau damit.
+
+372
+00:29:39.464 --> 00:29:42.563
+Müssen Daten automatisch zwischen Programmen wandern?
+
+373
+00:29:42.563 --> 00:29:46.131
+Dann brauchst du eine Anbindung und jemanden, der sie pflegt.
+
+374
+00:29:46.131 --> 00:29:54.144
+Lies vor dem Abschluss, wo gespeichert wird, ob deine Eingaben zum Training dienen und ob es einen Vertrag zur Auftragsverarbeitung gibt.
+
+375
+00:29:54.144 --> 00:29:59.057
+Und denk an den Abschied: Bewahre Vorlagen und Anweisungen als eigene Dokumente auf.
+
+376
+00:29:59.057 --> 00:30:02.800
+Dann kannst du den Anbieter wechseln, ohne von vorn zu beginnen.
+
+377
+00:30:04.033 --> 00:30:08.205
+Ein guter Berater sagt auch Nein, und du darfst das jetzt selbst.
+
+378
+00:30:08.205 --> 00:30:13.403
+Wenn keiner im Team erklären kann, wie der Ablauf funktioniert, ordne ihn zuerst.
+
+379
+00:30:13.403 --> 00:30:20.656
+Wenn eine einfache Regel reicht, etwa „ab diesem Betrag zwei Unterschriften“, nimm eine Formel oder ein Formular.
+
+380
+00:30:20.656 --> 00:30:23.351
+Das ist billiger und macht immer dasselbe.
+
+381
+00:30:23.351 --> 00:30:28.614
+Und wenn ein Fehler schwer wiegt, aber niemand prüfen kann, lass die Finger davon.
+
+382
+00:30:28.614 --> 00:30:32.080
+Es ist kein Rückschritt, KI bewusst nicht einzusetzen.
+
+383
+00:30:32.080 --> 00:30:34.583
+Das zeigt, dass du sie verstanden hast.
+
+384
+00:30:34.583 --> 00:30:38.433
+Gibt es auf deinem Zettel eine Idee, die du jetzt streichst?
+
+385
+00:30:39.633 --> 00:30:42.397
+Jetzt füllst du deine Anwendungskarte aus.
+
+386
+00:30:42.397 --> 00:30:45.754
+Halte das Video an und nimm dir eine Viertelstunde.
+
+387
+00:30:45.754 --> 00:30:47.530
+Oben der Name des Vorgangs.
+
+388
+00:30:47.530 --> 00:30:53.585
+Darunter in fünf Sätzen: Was löst ihn aus, welche Schritte folgen, was kommt am Ende heraus?
+
+389
+00:30:53.585 --> 00:30:56.809
+Dann die fünf Prüffragen mit Ja, Teils oder Nein.
+
+390
+00:30:56.809 --> 00:31:01.350
+Darunter der Name der Person, die prüft, und dein Messwert von heute.
+
+391
+00:31:01.350 --> 00:31:05.167
+Ganz unten das Startdatum und der Termin der Entscheidung.
+
+392
+00:31:05.167 --> 00:31:10.234
+Wenn du magst, zeig deine Karte jemandem und lass dir eine Rückfrage stellen.
+
+393
+00:31:10.234 --> 00:31:17.473
+Im nächsten Modul machen wir aus genau solchen Vorgängen wiederverwendbare Anleitungen für deinen Assistenten.

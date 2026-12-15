@@ -1,0 +1,971 @@
+1
+00:00:00,400 --> 00:00:02,098
+Willkommen im Zusatzmodul.
+
+2
+00:00:02,098 --> 00:00:06,276
+Du kannst jetzt gut fragen, Ergebnisse prüfen und Abläufe bauen.
+
+3
+00:00:06,276 --> 00:00:12,153
+Hier wendest du das auf ein Feld an, in dem Fehler schnell teuer werden: den Finanzsektor.
+
+4
+00:00:12,153 --> 00:00:17,768
+Es geht um Banken, FinTechs, automatisierte Anlageberatung und Handel mit Algorithmen.
+
+5
+00:00:17,768 --> 00:00:24,820
+Öffne dein Arbeitsheft und deinen KI-Assistenten, denn auch dieses Modul bearbeitest du zusammen mit der KI.
+
+6
+00:00:26,033 --> 00:00:27,822
+Drei Ziele hat dieses Modul.
+
+7
+00:00:27,822 --> 00:00:30,823
+Du verstehst, wo KI den Finanzsektor verändert.
+
+8
+00:00:30,823 --> 00:00:36,891
+Du kennst die wichtigsten Anwendungsfälle aus Banking, FinTech, Robo-Advisory und Algo Trading.
+
+9
+00:00:36,891 --> 00:00:40,659
+Und du lernst, Chancen und Risiken gegeneinander abzuwägen.
+
+10
+00:00:40,659 --> 00:00:42,575
+Das letzte ist das wichtigste.
+
+11
+00:00:42,575 --> 00:00:47,173
+Begeisterung entsteht hier schnell, ein nüchternes Urteil braucht Übung.
+
+12
+00:00:50,600 --> 00:00:53,082
+Bevor wir starten, drei klare Ansagen.
+
+13
+00:00:53,082 --> 00:00:55,564
+Dieses Modul ist keine Anlageberatung.
+
+14
+00:00:55,564 --> 00:01:00,005
+Nichts davon ist eine Empfehlung, etwas zu kaufen oder zu verkaufen.
+
+15
+00:01:00,005 --> 00:01:05,818
+Es ist auch keine Rechtsberatung: Fragen zu Zulassung und Aufsicht gehören zu Fachleuten.
+
+16
+00:01:05,818 --> 00:01:08,234
+Und du übst nur mit erfundenen Daten.
+
+17
+00:01:08,234 --> 00:01:13,590
+Echte Kunden, Konten und Zugangsdaten haben in deinem Assistenten nichts verloren.
+
+18
+00:01:14,800 --> 00:01:17,945
+Der Finanzsektor verändert sich an drei Stellen.
+
+19
+00:01:17,945 --> 00:01:22,925
+Abläufe werden digital, und damit geraten alte Geschäftsmodelle unter Druck.
+
+20
+00:01:22,925 --> 00:01:25,939
+Entscheidungen stützen sich stärker auf Daten.
+
+21
+00:01:25,939 --> 00:01:31,508
+Und wer neue Werkzeuge früh sinnvoll einsetzt, kann sich einen Vorsprung verschaffen.
+
+22
+00:01:31,508 --> 00:01:33,605
+Die Betonung liegt auf sinnvoll.
+
+23
+00:01:33,605 --> 00:01:36,160
+Ein Werkzeug allein ändert noch nichts.
+
+24
+00:01:37,367 --> 00:01:39,500
+Die Ausgangslage ist anspruchsvoll.
+
+25
+00:01:39,500 --> 00:01:42,243
+Märkte bewegen sich schnell und teils heftig.
+
+26
+00:01:42,243 --> 00:01:47,362
+Banken und Vermittler müssen strenge Regeln einhalten und Risiken im Blick behalten.
+
+27
+00:01:47,362 --> 00:01:51,202
+Und die Datenmenge wächst schneller, als Menschen lesen können.
+
+28
+00:01:51,202 --> 00:01:56,261
+Genau hier soll KI helfen: sortieren, verdichten und auf Auffälligkeiten hinweisen.
+
+29
+00:01:56,261 --> 00:01:59,857
+Die Verantwortung für die Entscheidung bleibt bei Menschen.
+
+30
+00:02:01,067 --> 00:02:04,689
+Drei Felder werden oft als große Veränderung genannt.
+
+31
+00:02:04,689 --> 00:02:09,542
+Erstens Automatisierung: Berichte und Auswertungen entstehen schneller.
+
+32
+00:02:09,542 --> 00:02:13,575
+Zweitens Vorhersagen: Modelle suchen Muster in Finanzdaten.
+
+33
+00:02:13,575 --> 00:02:17,608
+Vergiss dabei nie, dass eine Vorhersage eine Schätzung ist.
+
+34
+00:02:17,608 --> 00:02:25,127
+Drittens persönliche Beratung: Sogenannte Robo-Advisor machen einfache Anlagehilfe rund um die Uhr zugänglich.
+
+35
+00:02:26,333 --> 00:02:28,277
+Drei Techniken stecken dahinter.
+
+36
+00:02:28,277 --> 00:02:31,739
+Maschinelles Lernen erkennt Muster in großen Datenmengen.
+
+37
+00:02:31,739 --> 00:02:37,570
+Sprachverarbeitung liest Nachrichten, Geschäftsberichte und Beiträge und schätzt Stimmungen ein.
+
+38
+00:02:37,570 --> 00:02:40,972
+Und algorithmischer Handel führt Regeln automatisch aus.
+
+39
+00:02:40,972 --> 00:02:45,163
+Ein Sprachassistent wie in deinem Kurs ist nur eine dieser Techniken.
+
+40
+00:02:45,163 --> 00:02:48,503
+Verwechsle ihn nicht mit einem geprüften Handelssystem.
+
+41
+00:02:49,733 --> 00:02:51,625
+Erster Anwendungsfall: Kredite.
+
+42
+00:02:51,625 --> 00:02:58,336
+Systeme werten Bonitätsdaten und Verhaltensmuster aus, bewerten das Risiko und beschleunigen die Entscheidung.
+
+43
+00:02:58,336 --> 00:03:02,058
+Für die Bank klingt das gut, für Antragsteller ist es heikel.
+
+44
+00:03:02,058 --> 00:03:06,512
+Ein Modell kann Gruppen benachteiligen, ohne dass es jemand beabsichtigt.
+
+45
+00:03:06,512 --> 00:03:09,258
+Darum ist gerade dieser Fall streng geregelt.
+
+46
+00:03:09,258 --> 00:03:10,783
+Wir kommen darauf zurück.
+
+47
+00:03:12,000 --> 00:03:15,473
+Betrugserkennung ist einer der greifbarsten Einsätze.
+
+48
+00:03:15,473 --> 00:03:24,517
+Das System beobachtet Zahlungen laufend, erkennt ungewöhnliche Muster und reagiert: Es sperrt eine Zahlung oder benachrichtigt den Kunden.
+
+49
+00:03:24,517 --> 00:03:26,156
+Zwei Fehler sind möglich.
+
+50
+00:03:26,156 --> 00:03:30,350
+Es übersieht einen Betrug, oder es sperrt eine ehrliche Zahlung.
+
+51
+00:03:30,350 --> 00:03:31,267
+Beides kostet.
+
+52
+00:03:31,267 --> 00:03:33,430
+Gute Teams messen deshalb beides.
+
+53
+00:03:34,633 --> 00:03:35,229
+Jetzt du.
+
+54
+00:03:35,229 --> 00:03:41,713
+Lass dir von deinem Assistenten fünfzehn erfundene Kontobewegungen erzeugen, drei davon auffällig.
+
+55
+00:03:41,713 --> 00:03:44,293
+Er soll die Lösung noch nicht verraten.
+
+56
+00:03:44,293 --> 00:03:50,050
+Markiere selbst, welche drei dir verdächtig vorkommen, und begründe jede in einem Satz.
+
+57
+00:03:50,050 --> 00:03:51,373
+Dann vergleichst du.
+
+58
+00:03:51,373 --> 00:03:57,791
+Frag zum Schluss: Welche einfache Regel hätte jeden Fall gemeldet, und wo wäre sie ein Fehlalarm?
+
+59
+00:03:57,791 --> 00:03:59,643
+Halte an und mach das jetzt.
+
+60
+00:04:03,067 --> 00:04:08,044
+Im Kundenservice beantworten Chatbots Standardfragen zu jeder Uhrzeit.
+
+61
+00:04:08,044 --> 00:04:12,382
+Sie erklären Buchungen und geben Hinweise passend zum Kunden.
+
+62
+00:04:12,382 --> 00:04:16,151
+Die Grenze liegt dort, wo aus Auskunft Beratung wird.
+
+63
+00:04:16,151 --> 00:04:23,618
+Ein Bot, der erklärt, was eine Gebühr bedeutet, ist etwas anderes als ein Bot, der eine Anlage empfiehlt.
+
+64
+00:04:23,618 --> 00:04:26,747
+Lege vorher fest, wann ein Mensch übernimmt.
+
+65
+00:04:27,967 --> 00:04:30,340
+Marktanalysen laufen in vier Schritten.
+
+66
+00:04:30,340 --> 00:04:37,154
+Nachrichten einlesen, die Stimmung bewerten, Trends erkennen und das Ergebnis für eine Entscheidung aufbereiten.
+
+67
+00:04:37,154 --> 00:04:39,101
+Die KI spart vor allem Lesezeit.
+
+68
+00:04:39,101 --> 00:04:44,516
+Prüfe aber die Quellen: Ein falsches Gerücht wird durch schnelle Verarbeitung nicht wahr.
+
+69
+00:04:44,516 --> 00:04:47,437
+Lass dir zu jeder Aussage die Fundstelle nennen.
+
+70
+00:04:48,667 --> 00:04:51,770
+Im Fondsmanagement baut alles aufeinander auf.
+
+71
+00:04:51,770 --> 00:05:02,766
+Unten stehen Vorhersagemodelle, darüber die Verteilung des Geldes auf verschiedene Anlagen, darüber das Risikomanagement, und an der Spitze die gewünschte Rendite.
+
+72
+00:05:02,766 --> 00:05:05,599
+Die Spitze ist ein Ziel, kein Versprechen.
+
+73
+00:05:05,599 --> 00:05:10,457
+Modelle schlagen vor, Menschen prüfen und verantworten die Entscheidung.
+
+74
+00:05:11,667 --> 00:05:15,816
+Ein Robo-Advisor für Privatanleger arbeitet in vier Schritten.
+
+75
+00:05:15,816 --> 00:05:23,513
+Er erfragt die Ziele, schätzt die Risikobereitschaft ein, stellt ein Portfolio zusammen und passt es regelmäßig an.
+
+76
+00:05:23,513 --> 00:05:26,658
+Das ist oft günstiger als persönliche Beratung.
+
+77
+00:05:26,658 --> 00:05:31,946
+Die Qualität hängt aber davon ab, wie ehrlich und verständlich die Fragen sind.
+
+78
+00:05:31,946 --> 00:05:33,887
+Und Verluste bleiben möglich.
+
+79
+00:05:35,100 --> 00:05:35,703
+Jetzt du.
+
+80
+00:05:35,703 --> 00:05:40,724
+Lass dir sechs Fragen für ein Risikoprofil entwerfen, in einfacher Sprache.
+
+81
+00:05:40,724 --> 00:05:49,295
+Erfinde dann eine Person, zum Beispiel jemanden, der in drei Jahren eine Küche bezahlen will, und beantworte die Fragen für sie.
+
+82
+00:05:49,295 --> 00:05:51,839
+Lass die KI nach Widersprüchen suchen.
+
+83
+00:05:51,839 --> 00:05:54,785
+Das Ergebnis ist eine Übung, keine Beratung.
+
+84
+00:05:54,785 --> 00:05:56,660
+Halte an und probier es aus.
+
+85
+00:06:00,067 --> 00:06:06,799
+Algorithmischer Handel läuft rund um die Uhr, wo die Märkte es zulassen, und reagiert in Millisekunden.
+
+86
+00:06:06,799 --> 00:06:11,048
+Die dritte Zahl auf der Folie ist die wichtigste: null Garantien.
+
+87
+00:06:11,048 --> 00:06:16,997
+Ein Algorithmus kennt keine Angst, aber ein Fehler in Daten oder Code wirkt sofort und oft.
+
+88
+00:06:16,997 --> 00:06:22,357
+Deshalb brauchst du Tests, feste Verlustgrenzen und jemanden, der abschalten kann.
+
+89
+00:06:23,567 --> 00:06:32,229
+Plattformen wie QuantConnect, Alpaca oder MetaTrader erlauben es, Handelsregeln zu programmieren und an alten Daten zu testen.
+
+90
+00:06:32,229 --> 00:06:35,185
+Die Namen sind Beispiele, keine Empfehlung.
+
+91
+00:06:35,185 --> 00:06:39,859
+Funktionen und Bedingungen ändern sich, lies sie beim Anbieter nach.
+
+92
+00:06:39,859 --> 00:06:43,847
+Und verbinde zum Lernen niemals ein Konto mit echtem Geld.
+
+93
+00:06:45,067 --> 00:06:57,860
+In der Finanzberatung hilft KI an vier Stellen: Daten auswerten, Berichte entwerfen, Risikoprofile vorbereiten und Empfehlungen strukturieren.
+
+94
+00:06:57,860 --> 00:07:06,329
+Für dich als Beraterin oder Berater heißt das: weniger Schreibarbeit, mehr Zeit fürs Gespräch.
+
+95
+00:07:06,329 --> 00:07:13,267
+Was du dem Kunden sagst, musst du aber selbst verstehen und begründen können.
+
+96
+00:07:14,500 --> 00:07:17,990
+Ein Backtest prüft eine Strategie an alten Daten.
+
+97
+00:07:17,990 --> 00:07:20,840
+Er ist nützlich und trügerisch zugleich.
+
+98
+00:07:20,840 --> 00:07:28,248
+Passt du die Regel so lange an, bis die Vergangenheit perfekt aussieht, versagt sie oft bei neuen Daten.
+
+99
+00:07:28,248 --> 00:07:33,661
+Rechnest du Gebühren und Verzögerungen nicht ein, ist das Ergebnis geschönt.
+
+100
+00:07:33,661 --> 00:07:38,790
+Und nutzt der Test Wissen, das es damals noch nicht gab, ist er wertlos.
+
+101
+00:07:40,000 --> 00:07:40,660
+Jetzt du.
+
+102
+00:07:40,660 --> 00:07:45,351
+Beschreibe in zwei Sätzen eine einfache, erfundene Handelsregel.
+
+103
+00:07:45,351 --> 00:07:50,775
+Bitte deinen Assistenten, fünf Gründe zu nennen, warum sie scheitern kann.
+
+104
+00:07:50,775 --> 00:07:55,979
+Entscheide dann, bei welchem Verlust abgeschaltet wird und wer das tut.
+
+105
+00:07:55,979 --> 00:07:59,718
+Es fließt kein echtes Geld, es geht nur ums Denken.
+
+106
+00:07:59,718 --> 00:08:01,770
+Halte an und mach das jetzt.
+
+107
+00:08:05,200 --> 00:08:10,761
+Woran misst du, ob eine KI-Anwendung im Finanzbereich etwas bringt?
+
+108
+00:08:10,761 --> 00:08:21,303
+Am Verhältnis von Nutzen zu Kosten, an den Schwankungen und Risiken, und bei Anlagestrategien zum Beispiel an der Sharpe Ratio.
+
+109
+00:08:21,303 --> 00:08:26,367
+Sie setzt den Ertrag ins Verhältnis zum eingegangenen Risiko.
+
+110
+00:08:26,367 --> 00:08:30,600
+Vereinbare die Kennzahl vor dem Test, nicht danach.
+
+111
+00:08:31,800 --> 00:08:40,252
+Vorhersagen gibt es in drei Richtungen: Markttrends, Verhalten von Kunden und mögliche Anlagechancen.
+
+112
+00:08:40,252 --> 00:08:43,766
+Die Folie spricht von höherer Genauigkeit.
+
+113
+00:08:43,766 --> 00:08:47,448
+Frag immer: höher als was, und wie gemessen?
+
+114
+00:08:47,448 --> 00:08:50,711
+Ohne Vergleich ist das eine Behauptung.
+
+115
+00:08:50,711 --> 00:08:56,820
+Und bei Kundendaten brauchst du für jede Auswertung eine Rechtsgrundlage.
+
+116
+00:08:58,033 --> 00:09:00,357
+Drei Lernarten solltest du unterscheiden.
+
+117
+00:09:00,357 --> 00:09:06,023
+Beim überwachten Lernen bekommt das Modell Beispiele mit richtiger Antwort, etwa zu Kreditausfällen.
+
+118
+00:09:06,023 --> 00:09:09,650
+Beim unüberwachten Lernen sucht es selbst Gruppen und Ausreißer.
+
+119
+00:09:09,650 --> 00:09:13,787
+Beim bestärkenden Lernen probiert es aus und wird für Ergebnisse belohnt.
+
+120
+00:09:13,787 --> 00:09:16,053
+Jede Art erbt die Schwächen ihrer Daten.
+
+121
+00:09:17,267 --> 00:09:26,828
+Vier Datenquellen tauchen immer wieder auf: Börsendaten, Wirtschaftsdaten, Kundendaten und alternative Daten, etwa aus sozialen Medien oder von Sensoren.
+
+122
+00:09:26,828 --> 00:09:29,390
+Mehr Daten sind nicht automatisch besser.
+
+123
+00:09:29,390 --> 00:09:35,327
+Frag bei jeder Quelle: Ist sie aktuell, ist sie korrekt, und darfst du sie überhaupt verwenden?
+
+124
+00:09:36,533 --> 00:09:41,867
+Automatisieren lassen sich vor allem Berichte, große Auswertungen und wiederkehrende Abläufe.
+
+125
+00:09:41,867 --> 00:09:44,276
+Das spart Zeit und kann Fehler verringern.
+
+126
+00:09:44,276 --> 00:09:45,251
+Kann, nicht muss.
+
+127
+00:09:45,251 --> 00:09:48,922
+Ein falsch gebauter Ablauf wiederholt seinen Fehler zuverlässig.
+
+128
+00:09:48,922 --> 00:09:53,223
+Deshalb gehört an jede wichtige Stelle eine Kontrolle durch einen Menschen.
+
+129
+00:09:54,433 --> 00:09:57,020
+Viele Banken arbeiten mit älteren Systemen.
+
+130
+00:09:57,020 --> 00:09:59,487
+KI lässt sich selten einfach draufsetzen.
+
+131
+00:09:59,487 --> 00:10:03,759
+Schnittstellen helfen, neue Werkzeuge anzubinden, ohne alles umzubauen.
+
+132
+00:10:03,759 --> 00:10:08,933
+Am sichersten gehst du Schritt für Schritt vor: ein Modul, ein Test, dann das nächste.
+
+133
+00:10:08,933 --> 00:10:12,783
+So bleibt der laufende Betrieb unberührt, wenn etwas schiefgeht.
+
+134
+00:10:14,000 --> 00:10:18,392
+Noch einmal digitale Vermögensverwaltung, jetzt aus Sicht des Anbieters.
+
+135
+00:10:18,392 --> 00:10:26,139
+Er erstellt ein Risikoprofil, verteilt das Geld breit auf verschiedene Anlagen und stellt die Gewichtung regelmäßig wieder her.
+
+136
+00:10:26,139 --> 00:10:29,433
+Breite Streuung senkt manche Risiken, aber nicht alle.
+
+137
+00:10:29,433 --> 00:10:33,520
+Ein fallender Gesamtmarkt trifft auch ein gut gemischtes Portfolio.
+
+138
+00:10:34,733 --> 00:10:45,010
+In der Praxis läuft Algo Trading in vier Schritten: Strategie entwickeln, an alten Daten testen, Marktdaten laufend auswerten und Aufträge automatisch ausführen.
+
+139
+00:10:45,010 --> 00:10:53,053
+Zwischen Schritt zwei und drei gehört eine Phase, die auf der Folie fehlt: der Testlauf ohne echtes Geld, mit aktuellen Daten.
+
+140
+00:10:54,267 --> 00:11:01,822
+Im laufenden Fondsmanagement helfen Systeme, Portfolios zu überwachen, Szenarien durchzuspielen und Anlageklassen zu bewerten.
+
+141
+00:11:01,822 --> 00:11:04,880
+Ein Szenario ist eine Frage nach dem Was-wäre-wenn.
+
+142
+00:11:04,880 --> 00:11:06,979
+Es zeigt nicht, was passieren wird.
+
+143
+00:11:06,979 --> 00:11:10,937
+Sein Wert liegt darin, dass du vorher überlegst, was du dann tust.
+
+144
+00:11:12,167 --> 00:11:20,449
+Persönliche Beratung mit KI ist ein Kreislauf: Daten analysieren, Plan erstellen, Vorschläge machen und an neue Lebenslagen anpassen.
+
+145
+00:11:20,449 --> 00:11:24,434
+Heirat, Jobwechsel oder ein Hauskauf ändern mehr als jede Kurve.
+
+146
+00:11:24,434 --> 00:11:26,426
+Danach muss jemand aktiv fragen.
+
+147
+00:11:26,426 --> 00:11:31,097
+Und wer berät, braucht die nötige Erlaubnis, egal wie gut das Werkzeug ist.
+
+148
+00:11:32,300 --> 00:11:34,584
+Auch auf der Kontrollseite hilft KI.
+
+149
+00:11:34,584 --> 00:11:41,373
+Sie überwacht Vorgänge, bewertet Risiken und schlägt Alarm, bevor aus einer Auffälligkeit ein Problem wird.
+
+150
+00:11:41,373 --> 00:11:43,657
+Ein Alarm ist aber noch kein Beweis.
+
+151
+00:11:43,657 --> 00:11:47,337
+Jemand muss ihn prüfen, entscheiden und festhalten, warum.
+
+152
+00:11:47,337 --> 00:11:51,080
+Diese Dokumentation schützt dich, wenn später gefragt wird.
+
+153
+00:11:52,300 --> 00:11:55,025
+Ein Beispielszenario, keine echte Firma.
+
+154
+00:11:55,025 --> 00:11:59,520
+Eine Investmentbank nutzt KI für Marktanalyse und Risikobewertung.
+
+155
+00:11:59,520 --> 00:12:03,948
+Ob das hilft, zeigt erst der Vergleich mit den Werten von vorher.
+
+156
+00:12:03,948 --> 00:12:13,620
+Entscheidend sind drei Dinge: gute Daten, die Anbindung an bestehende Systeme und Menschen, die gelernt haben, die Ergebnisse zu hinterfragen.
+
+157
+00:12:14,833 --> 00:12:15,850
+Rechne ehrlich.
+
+158
+00:12:15,850 --> 00:12:20,661
+Miss zuerst den Ausgangswert an echten Vorgängen: Zeit, Fehler, Kosten.
+
+159
+00:12:20,661 --> 00:12:26,963
+Dann die Gesamtkosten, also nicht nur die Lizenz, sondern auch Anbindung, Prüfung und Pflege.
+
+160
+00:12:26,963 --> 00:12:29,673
+Erst ein Testlauf zeigt den Unterschied.
+
+161
+00:12:29,673 --> 00:12:34,213
+Fertige Prozentzahlen aus Werbefolien ersetzen diese Messung nicht.
+
+162
+00:12:35,433 --> 00:12:38,434
+Banken und FinTechs arbeiten häufig zusammen.
+
+163
+00:12:38,434 --> 00:12:43,568
+Die eine Seite bringt Kunden und Zulassung mit, die andere Technik und Tempo.
+
+164
+00:12:43,568 --> 00:12:47,169
+Erlöse werden geteilt, Netzwerke reichen über Grenzen.
+
+165
+00:12:47,169 --> 00:12:53,503
+Klär vor jeder Partnerschaft, wem die Daten gehören, wer haftet und wie ihr sie wieder beendet.
+
+166
+00:12:54,733 --> 00:12:57,577
+KI und Blockchain werden oft zusammen genannt.
+
+167
+00:12:57,577 --> 00:13:05,427
+Die Blockchain kann Aufzeichnungen schwer veränderbar machen, sogenannte Smart Contracts führen Vereinbarungen automatisch aus.
+
+168
+00:13:05,427 --> 00:13:13,092
+Sieh das nüchtern: Was falsch eingetragen wurde, bleibt falsch, und ein Programmfehler im Vertrag wird ebenfalls ausgeführt.
+
+169
+00:13:13,092 --> 00:13:15,873
+Prüfe, ob du diese Technik wirklich brauchst.
+
+170
+00:13:17,100 --> 00:13:28,849
+Digitales Banking zeigt sich an vier Stellen: Konten werden online eröffnet, Kredite auf breiterer Datenbasis geprüft, Angebote persönlicher und Dienste miteinander verbunden.
+
+171
+00:13:28,849 --> 00:13:30,998
+Für Kunden kann das bequem sein.
+
+172
+00:13:30,998 --> 00:13:37,510
+Je mehr verbunden ist, desto wichtiger sind klare Einwilligungen und ein Weg, sie zurückzunehmen.
+
+173
+00:13:38,733 --> 00:13:41,842
+Die entscheidende Frage lautet: Wer entscheidet?
+
+174
+00:13:41,842 --> 00:13:46,830
+Automatisch heißt, die Maschine führt aus und ein Mensch kontrolliert später.
+
+175
+00:13:46,830 --> 00:13:50,976
+Hybrid heißt, die Maschine schlägt vor und ein Mensch gibt frei.
+
+176
+00:13:50,976 --> 00:13:53,955
+Menschlich heißt, die KI liefert nur Material.
+
+177
+00:13:53,955 --> 00:13:58,813
+Je größer der mögliche Schaden, desto weiter gehörst du in Richtung Mensch.
+
+178
+00:14:00,033 --> 00:14:09,559
+Fortgeschrittene Analyse bedeutet: sehr große Datenmengen verarbeiten, Modelle für Vorhersagen bauen und Ergebnisse sichtbar machen.
+
+179
+00:14:09,559 --> 00:14:15,333
+Ein gutes Diagramm überzeugt schnell, auch wenn die Daten dahinter schwach sind.
+
+180
+00:14:15,333 --> 00:14:20,023
+Frag deshalb bei jeder Grafik nach Quelle, Zeitraum und Annahmen.
+
+181
+00:14:21,233 --> 00:14:30,261
+Die Stimmungsanalyse sammelt Meldungen und Beiträge, bewertet den Ton, sucht Zusammenhänge mit Kursbewegungen und leitet Signale ab.
+
+182
+00:14:30,261 --> 00:14:32,997
+Ein Zusammenhang ist noch keine Ursache.
+
+183
+00:14:32,997 --> 00:14:39,357
+Außerdem lassen sich Stimmungen gezielt beeinflussen, etwa durch massenhaft gleiche Beiträge.
+
+184
+00:14:39,357 --> 00:14:42,913
+Ein Signal ist ein Hinweis zum Prüfen, kein Auftrag.
+
+185
+00:14:44,133 --> 00:14:51,907
+Für Analysten ist das der schnellste Gewinn: Berichte entwerfen, lange Unterlagen verdichten und Zahlen anschaulich darstellen.
+
+186
+00:14:51,907 --> 00:14:54,906
+Das kannst du sofort mit deinem Assistenten üben.
+
+187
+00:14:54,906 --> 00:14:59,497
+Gib ihm ein erfundenes Zahlenblatt und lass dir eine halbe Seite schreiben.
+
+188
+00:14:59,497 --> 00:15:02,373
+Dann prüfe jede Zahl einzeln gegen die Vorlage.
+
+189
+00:15:03,600 --> 00:15:06,658
+Dir werden viele Erfolgsgeschichten begegnen.
+
+190
+00:15:06,658 --> 00:15:07,881
+Stell drei Fragen.
+
+191
+00:15:07,881 --> 00:15:11,550
+Wer hat die Zahl erhoben, und kannst du sie nachlesen?
+
+192
+00:15:11,550 --> 00:15:14,948
+Womit wurde verglichen, und über welchen Zeitraum?
+
+193
+00:15:14,948 --> 00:15:18,549
+Und verdient der Erzähler daran, dass du ihm glaubst?
+
+194
+00:15:18,549 --> 00:15:22,830
+Wenn die Antworten fehlen, streich die Zahl aus deinem Angebot.
+
+195
+00:15:24,033 --> 00:15:33,617
+Ein Blick nach vorn: KI in immer mehr Abläufen, persönlichere Angebote, schnellere Reaktionen und Systeme, die mehr selbst tun.
+
+196
+00:15:33,617 --> 00:15:37,239
+Das ist eine Richtung, keine sichere Vorhersage.
+
+197
+00:15:37,239 --> 00:15:42,068
+Regeln, Vertrauen und Fehlschläge werden das Tempo mitbestimmen.
+
+198
+00:15:42,068 --> 00:15:46,143
+Plane in kleinen Schritten, dann musst du nicht raten.
+
+199
+00:15:47,367 --> 00:15:50,259
+Die Risiken gehören auf den Tisch.
+
+200
+00:15:50,259 --> 00:15:56,468
+Finanzdaten sind besonders schützenswert, und es gelten strenge Vorgaben.
+
+201
+00:15:56,468 --> 00:16:02,762
+Alte Systeme, schlechte Daten und Ausfälle sind echte technische Gefahren.
+
+202
+00:16:02,762 --> 00:16:12,374
+Dagegen helfen klare Zuständigkeiten, regelmäßige Sicherheitsprüfungen und Entscheidungen, die man erklären kann.
+
+203
+00:16:12,374 --> 00:16:16,457
+Plane das von Anfang an ein, nicht nachträglich.
+
+204
+00:16:17,667 --> 00:16:20,905
+Drei Regelwerke solltest du zumindest kennen.
+
+205
+00:16:20,905 --> 00:16:28,677
+Nach der europäischen KI-Verordnung gilt die Prüfung der Kreditwürdigkeit von Privatpersonen als Hochrisiko.
+
+206
+00:16:28,677 --> 00:16:36,449
+Die Datenschutz-Grundverordnung erlaubt rein automatische Entscheidungen über Menschen nur in engen Grenzen.
+
+207
+00:16:36,449 --> 00:16:41,990
+Und für Beratung und algorithmischen Handel gelten eigene Aufsichtspflichten.
+
+208
+00:16:41,990 --> 00:16:45,157
+Das ist ein Überblick, keine Rechtsauskunft.
+
+209
+00:16:46,367 --> 00:16:47,050
+Jetzt du.
+
+210
+00:16:47,050 --> 00:16:54,642
+Wähle eine Idee aus diesem Modul, zum Beispiel einen Chatbot, der Fragen zu Geldanlagen beantwortet.
+
+211
+00:16:54,642 --> 00:17:00,336
+Lass dir die offenen Fragen zu Datenschutz, Aufsicht und Haftung auflisten.
+
+212
+00:17:00,336 --> 00:17:05,270
+Markiere dann, welche davon nur eine Fachperson beantworten darf.
+
+213
+00:17:05,270 --> 00:17:08,231
+Diese Liste nimmst du ins Gespräch mit.
+
+214
+00:17:08,231 --> 00:17:10,357
+Halte an und mach das jetzt.
+
+215
+00:17:13,767 --> 00:17:15,716
+So gehst du eine Einführung an.
+
+216
+00:17:15,716 --> 00:17:18,420
+Kläre zuerst Ziel, Daten und Anforderungen.
+
+217
+00:17:18,420 --> 00:17:21,628
+Entwickle in kleinen Schritten und prüfe jedes Mal.
+
+218
+00:17:21,628 --> 00:17:26,156
+Hol Menschen dazu, die das Finanzgeschäft kennen, nicht nur die Technik.
+
+219
+00:17:26,156 --> 00:17:31,187
+Und überwache im Betrieb weiter, denn Märkte ändern sich, und ein Modell altert.
+
+220
+00:17:32,400 --> 00:17:41,098
+Große Datenanbieter wie Bloomberg, Reuters oder FactSet bauen KI in ihre Angebote ein, daneben gibt es spezialisierte Handelsplattformen.
+
+221
+00:17:41,098 --> 00:17:43,764
+Auch das sind Beispiele, keine Empfehlung.
+
+222
+00:17:43,764 --> 00:17:50,430
+Achte bei der Auswahl auf Datenqualität, Anbindung, Kosten und darauf, was mit deinen Eingaben geschieht.
+
+223
+00:17:51,633 --> 00:17:55,653
+Wenn ein Pilot funktioniert, stellt sich die Frage nach dem Ausbau.
+
+224
+00:17:55,653 --> 00:18:02,193
+Rechenleistung aus der Cloud, saubere Schnittstellen, einheitliche Abläufe und passende Partner helfen dabei.
+
+225
+00:18:02,193 --> 00:18:03,993
+Skaliere nur, was geprüft ist.
+
+226
+00:18:03,993 --> 00:18:08,013
+Ein kleiner Fehler im Pilot wird im großen Betrieb zu einem großen.
+
+227
+00:18:09,233 --> 00:18:17,574
+Geld verdienen lässt sich direkt, etwa mit Abos, Lizenzen oder nutzungsabhängigen Gebühren, oder indirekt durch geringere Kosten im Betrieb.
+
+228
+00:18:17,574 --> 00:18:19,301
+Beides muss sich erst zeigen.
+
+229
+00:18:19,301 --> 00:18:25,140
+Denk auch an die Zulassung: Manche Leistungen darfst du nur anbieten, wenn du eine Erlaubnis hast.
+
+230
+00:18:25,140 --> 00:18:27,403
+Klär das, bevor du einen Preis nennst.
+
+231
+00:18:28,633 --> 00:18:36,394
+Beim Vertrieb gilt, was du schon kennst: Zielgruppe verstehen, Angebot anpassen, Interessenten finden und den Ablauf verbessern.
+
+232
+00:18:36,394 --> 00:18:38,697
+KI kann dabei sortieren und entwerfen.
+
+233
+00:18:38,697 --> 00:18:42,699
+Bei Finanzprodukten sind Werbung und Ansprache besonders geregelt.
+
+234
+00:18:42,699 --> 00:18:47,003
+Versprich keine Erträge und kontaktiere niemanden ohne Rechtsgrundlage.
+
+235
+00:18:48,233 --> 00:18:51,383
+Kurzfristig werden bestehende Abläufe um KI ergänzt.
+
+236
+00:18:51,383 --> 00:18:54,956
+Mittelfristig sind stärker automatisierte Angebote denkbar.
+
+237
+00:18:54,956 --> 00:18:59,378
+Was in fünf bis zehn Jahren kommt, weiß niemand sicher, auch keine Folie.
+
+238
+00:18:59,378 --> 00:19:03,193
+Für dich zählt der nächste Schritt, den du heute prüfen kannst.
+
+239
+00:19:04,400 --> 00:19:07,466
+Zum Abschluss drei Dinge für dein Arbeitsheft.
+
+240
+00:19:07,466 --> 00:19:14,130
+Ein kleiner Anwendungsfall, den du mit Übungsdaten prüfen kannst und bei dem kein Kundengeld fließt.
+
+241
+00:19:14,130 --> 00:19:17,596
+Eine Grenze: Was darf die KI nie allein entscheiden?
+
+242
+00:19:17,596 --> 00:19:21,661
+Und ein Termin, an dem du mit echten Messwerten entscheidest.
+
+243
+00:19:21,661 --> 00:19:24,060
+Damit ist das Zusatzmodul geschafft.

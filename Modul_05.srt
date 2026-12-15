@@ -1,0 +1,1407 @@
+1
+00:00:00,400 --> 00:00:02,225
+Schön, dass du wieder da bist.
+
+2
+00:00:02,225 --> 00:00:04,232
+Heute geht es ums Sichtbarwerden.
+
+3
+00:00:04,232 --> 00:00:12,445
+Vielleicht kennst du das: Du weißt, du müsstest mal wieder etwas posten, starrst auf das leere Feld und machst dann doch etwas anderes.
+
+4
+00:00:12,445 --> 00:00:13,722
+Damit räumen wir auf.
+
+5
+00:00:13,722 --> 00:00:16,581
+Die gute Nachricht: Du hast längst genug Stoff.
+
+6
+00:00:16,581 --> 00:00:21,752
+Jede Kundenfrage, jeder gelöste Fall, jeder Blick in deine Werkstatt ist ein Beitrag.
+
+7
+00:00:21,752 --> 00:00:23,516
+Die KI hilft dir beim Formen.
+
+8
+00:00:23,516 --> 00:00:27,288
+Die Erfahrung bringst du mit, und die kann sie nicht erfinden.
+
+9
+00:00:27,288 --> 00:00:30,086
+Leg dir eine Notiz im Handy an, Titel „Ideen“.
+
+10
+00:00:30,086 --> 00:00:31,303
+Die wird heute voll.
+
+11
+00:00:31,303 --> 00:00:35,074
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+12
+00:00:35,074 --> 00:00:42,435
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 5 hinein, oder nimm die Übungen einzeln.
+
+13
+00:00:42,435 --> 00:00:45,720
+Bei jeder Übung hältst du das Video an und machst mit.
+
+14
+00:00:49,133 --> 00:00:50,936
+Vier Dinge nehmen wir uns vor.
+
+15
+00:00:50,936 --> 00:00:54,661
+Was Menschen dazu bringt, etwas anzuschauen und weiterzugeben.
+
+16
+00:00:54,661 --> 00:00:56,884
+Welche Werkzeuge dir Arbeit abnehmen.
+
+17
+00:00:56,884 --> 00:01:00,669
+Wie du Text, Bild und Texterkennung zu einem Ablauf verbindest.
+
+18
+00:01:00,669 --> 00:01:03,974
+Und bewährte Vorgehensweisen, die du übernehmen kannst.
+
+19
+00:01:03,974 --> 00:01:11,124
+Mein Ziel für dich ist bescheiden und wirksam: Am Ende hast du einen Plan für zwei Wochen und die ersten drei Entwürfe.
+
+20
+00:01:11,124 --> 00:01:12,866
+Nicht den perfekten Auftritt.
+
+21
+00:01:12,866 --> 00:01:18,213
+Regelmäßig und brauchbar schlägt glänzend und selten, das wirst du schnell selbst merken.
+
+22
+00:01:19,433 --> 00:01:28,650
+Die Plattformen ändern sich ständig, ein paar Linien bleiben: kurze Videos, Geschichten, die nur kurz sichtbar sind, und Inhalte, die Nutzer selbst erzeugen.
+
+23
+00:01:28,650 --> 00:01:30,293
+Du musst nicht überall sein.
+
+24
+00:01:30,293 --> 00:01:34,461
+Das ist der häufigste Anfängerfehler, und er führt direkt zum Aufgeben.
+
+25
+00:01:34,461 --> 00:01:37,749
+Frag deine letzten zehn Kunden, wo sie sich informieren.
+
+26
+00:01:37,749 --> 00:01:40,977
+Dann wähl einen Hauptkanal und höchstens einen zweiten.
+
+27
+00:01:40,977 --> 00:01:50,252
+Für Geschäftskunden ist das oft ein berufliches Netzwerk, für örtliche Privatkunden eher eine Bilderplattform und dein Unternehmenseintrag in der Kartensuche.
+
+28
+00:01:50,252 --> 00:01:52,013
+Letzterer wird gern vergessen.
+
+29
+00:01:53,233 --> 00:01:56,125
+„Viral“ will jeder, planen kann es niemand.
+
+30
+00:01:56,125 --> 00:01:58,748
+Was du planen kannst, sind die Zutaten.
+
+31
+00:01:58,748 --> 00:02:02,178
+Ein Gefühl: Erleichterung, Staunen, ein Schmunzeln.
+
+32
+00:02:02,178 --> 00:02:07,088
+Eine Überraschung, etwa was beim Öffnen der alten Wand zum Vorschein kam.
+
+33
+00:02:07,088 --> 00:02:10,316
+Ein Nutzen: etwas, das man morgen anwenden kann.
+
+34
+00:02:10,316 --> 00:02:15,225
+Und der richtige Moment, zum Beispiel Heizungstipps vor dem ersten Frost.
+
+35
+00:02:15,225 --> 00:02:17,714
+Jetzt du: Denk an deine letzte Woche.
+
+36
+00:02:17,714 --> 00:02:21,346
+Wann hat ein Kunde gestaunt oder erleichtert reagiert?
+
+37
+00:02:21,346 --> 00:02:24,170
+Schreib diesen Moment in deine Ideenliste.
+
+38
+00:02:24,170 --> 00:02:26,053
+Das ist dein erster Beitrag.
+
+39
+00:02:29,467 --> 00:02:33,189
+Kurzvideos, Mitmachformate und Echtheit, darum dreht sich viel.
+
+40
+00:02:33,189 --> 00:02:37,207
+Gerade beim letzten Punkt hast du als kleiner Betrieb die Nase vorn.
+
+41
+00:02:37,207 --> 00:02:46,484
+Ein leicht verwackeltes Handyvideo, in dem du in dreißig Sekunden erklärst, warum eine Dichtung tropft, wirkt oft glaubwürdiger als eine Hochglanzproduktion.
+
+42
+00:02:46,484 --> 00:02:51,506
+Du brauchst gutes Licht am Fenster und einen verständlichen Ton, mehr zunächst nicht.
+
+43
+00:02:51,506 --> 00:02:55,642
+Und wenn du nicht ins Bild willst: Zeig deine Hände und das Werkstück.
+
+44
+00:02:55,642 --> 00:03:01,197
+Frag vorher alle, die erkennbar sind, ob sie einverstanden sind, auch die eigenen Mitarbeiter.
+
+45
+00:03:02,400 --> 00:03:08,426
+Inhalte entstehen aus drei Bausteinen: dem Wort, dem Bild und der Geschichte, die beides verbindet.
+
+46
+00:03:08,426 --> 00:03:12,505
+Die KI kann bei allen dreien helfen, aber in unterschiedlichem Maß.
+
+47
+00:03:12,505 --> 00:03:15,061
+Beim Ordnen und Formulieren ist sie stark.
+
+48
+00:03:15,061 --> 00:03:18,348
+Bei Bildern liefert sie Stimmungen und Illustrationen.
+
+49
+00:03:18,348 --> 00:03:22,123
+Bei der Geschichte braucht sie dich, denn sie war nicht dabei.
+
+50
+00:03:22,123 --> 00:03:32,836
+Mein Arbeitsablauf sieht so aus: Ich spreche zwei Minuten ins Handy, was passiert ist, lasse daraus einen Entwurf machen und streiche dann alles, was nach Werbeprospekt klingt.
+
+51
+00:03:32,836 --> 00:03:35,210
+Probier das mit deinem Moment von eben.
+
+52
+00:03:36,433 --> 00:03:39,422
+Der erste Satz entscheidet, ob jemand weiterliest.
+
+53
+00:03:39,422 --> 00:03:44,144
+Bitte den Assistenten nicht um „einen Post“, sondern so: „Hier ist meine Notiz.
+
+54
+00:03:44,144 --> 00:03:52,393
+Schreib drei verschiedene erste Sätze: eine Frage, eine überraschende Tatsache aus meiner Notiz und ein typischer Fehler.“ Dann wählst du.
+
+55
+00:03:52,393 --> 00:03:59,506
+Gib auch den Ton vor, am besten mit einem Beispiel aus deiner Feder: „So schreibe ich sonst.“ Und Vorsicht mit Zitaten.
+
+56
+00:03:59,506 --> 00:04:04,646
+Sprachmodelle legen berühmten Leuten gern Sätze in den Mund, die sie nie gesagt haben.
+
+57
+00:04:04,646 --> 00:04:07,993
+Ohne geprüfte Quelle kommt kein Zitat in deinen Beitrag.
+
+58
+00:04:09,200 --> 00:04:11,036
+Jetzt du, halte das Video an.
+
+59
+00:04:11,036 --> 00:04:13,253
+Ein Beitrag braucht nur drei Dinge.
+
+60
+00:04:13,253 --> 00:04:14,963
+Eine Botschaft, nicht drei.
+
+61
+00:04:14,963 --> 00:04:18,952
+Ein paar passende Stichwörter, die deine Leute wirklich suchen.
+
+62
+00:04:18,952 --> 00:04:24,968
+Und eine klare Einladung: „Schick mir ein Foto deiner Heizung“, „Frag mich in den Kommentaren“.
+
+63
+00:04:24,968 --> 00:04:30,731
+Schreib deinen Beitrag nach dem Muster: erster Satz, zwei bis drei Sätze Nutzen, Einladung.
+
+64
+00:04:30,731 --> 00:04:31,618
+Lies ihn laut.
+
+65
+00:04:31,618 --> 00:04:32,884
+Stolperst du, kürze.
+
+66
+00:04:32,884 --> 00:04:38,204
+Und dann der Test, der alles verrät: Würdest du selbst beim Scrollen hängen bleiben?
+
+67
+00:04:38,204 --> 00:04:40,420
+Wenn nicht, ändere den ersten Satz.
+
+68
+00:04:43,833 --> 00:04:49,571
+Bild-KI erzeugt dir Illustrationen, Hintergründe und Grafiken aus einer Beschreibung.
+
+69
+00:04:49,571 --> 00:04:52,406
+Das ist praktisch, wenn du kein Foto hast.
+
+70
+00:04:52,406 --> 00:04:54,027
+Setz es mit Bedacht ein.
+
+71
+00:04:54,027 --> 00:04:59,157
+Für allgemeine Themen, etwa „Wintercheck“, ist eine Illustration in Ordnung.
+
+72
+00:04:59,157 --> 00:05:06,853
+Für deine Arbeit, dein Team und deine Referenzen nimm immer echte Fotos, sonst zeigst du etwas, das es nicht gibt.
+
+73
+00:05:06,853 --> 00:05:13,266
+Achte bei erzeugten Bildern auf Hände, Schrift und Logos, dort passieren die peinlichen Fehler.
+
+74
+00:05:13,266 --> 00:05:16,843
+Und wenn ein Bild echt wirken könnte, kennzeichne es.
+
+75
+00:05:18,067 --> 00:05:22,301
+Ein guter Bildauftrag beschreibt, was ein Fotograf wissen müsste.
+
+76
+00:05:22,301 --> 00:05:23,408
+Was ist zu sehen?
+
+77
+00:05:23,408 --> 00:05:26,210
+In welchem Stil, Foto, Aquarell, Zeichnung?
+
+78
+00:05:26,210 --> 00:05:29,402
+Welches Licht, welche Stimmung, aus welcher Höhe?
+
+79
+00:05:29,402 --> 00:05:36,111
+Und wofür, denn ein Hochformat für eine Story braucht einen anderen Aufbau als ein breiter Kopfbereich.
+
+80
+00:05:36,111 --> 00:05:39,759
+Jetzt du: Schreib einen Auftrag mit diesen vier Angaben.
+
+81
+00:05:39,759 --> 00:05:44,515
+Erzeug das Bild und ändere danach nur eine Sache, zum Beispiel das Licht.
+
+82
+00:05:44,515 --> 00:05:49,857
+Wenn du alles gleichzeitig änderst, weißt du nie, was den Unterschied gemacht hat.
+
+83
+00:05:53,267 --> 00:05:55,326
+Planungswerkzeuge gibt es viele.
+
+84
+00:05:55,326 --> 00:05:59,894
+Manche gestalten, manche planen und veröffentlichen, manche werten aus.
+
+85
+00:05:59,894 --> 00:06:09,930
+Bevor du ein Abo abschließt, probier zwei Wochen lang die einfache Variante: eine Tabelle und die Planungsfunktion, die viele Plattformen selbst mitbringen.
+
+86
+00:06:09,930 --> 00:06:17,651
+Erst wenn dich das wirklich bremst, etwa weil mehrere Leute an mehreren Kanälen arbeiten, lohnt ein Verwaltungswerkzeug.
+
+87
+00:06:17,651 --> 00:06:24,407
+Prüf dann, was es monatlich kostet, wo deine Daten liegen und ob du deine Entwürfe wieder herausbekommst.
+
+88
+00:06:25,633 --> 00:06:29,085
+Der Redaktionsplan ist dein Schutz vor dem leeren Blatt.
+
+89
+00:06:29,085 --> 00:06:31,119
+Die Folie zeigt eine ganze Woche.
+
+90
+00:06:31,119 --> 00:06:37,467
+Bitte nimm das nicht als Pflichtprogramm, sechs Beiträge pro Woche hält kaum ein kleiner Betrieb durch.
+
+91
+00:06:37,467 --> 00:06:43,816
+Wähl zwei feste Tage, zum Beispiel dienstags ein Praxistipp und freitags ein Blick hinter die Kulissen.
+
+92
+00:06:43,816 --> 00:06:50,904
+Einmal im Monat setzt du dich eine Stunde hin, sammelst Themen aus deiner Ideenliste und lässt dir Entwürfe machen.
+
+93
+00:06:50,904 --> 00:06:52,198
+Trag die Termine ein.
+
+94
+00:06:52,198 --> 00:06:57,683
+Ein Plan mit zwei Beiträgen, der läuft, ist besser als sieben, die nach neun Tagen enden.
+
+95
+00:06:58,900 --> 00:07:02,707
+Menschen merken sich Geschichten, keine Leistungslisten.
+
+96
+00:07:02,707 --> 00:07:08,621
+Das Muster ist uralt: jemand, ein Problem, der Weg zur Lösung, was man daraus mitnimmt.
+
+97
+00:07:08,621 --> 00:07:10,932
+„Familie mit kaltem Bad im Januar.
+
+98
+00:07:10,932 --> 00:07:14,195
+Ursache war ein Ventil, das seit Jahren klemmte.
+
+99
+00:07:14,195 --> 00:07:19,293
+Tipp: Einmal im Herbst alle Ventile auf- und zudrehen.“ Vier Sätze, fertig.
+
+100
+00:07:19,293 --> 00:07:27,042
+Erzähl nur wahre Fälle und nur mit Erlaubnis, ohne Namen und erkennbare Details, wenn die Person das nicht möchte.
+
+101
+00:07:27,042 --> 00:07:32,480
+Lass die KI kürzen und ordnen, aber keine dramatischen Einzelheiten dazudichten.
+
+102
+00:07:33,700 --> 00:07:37,779
+Fürs Planen von Geschichten, besonders für Videos, hilft ein Storyboard.
+
+103
+00:07:37,779 --> 00:07:42,878
+Das kann auch ein Blatt Papier mit vier Kästchen sein: Anfang, Problem, Lösung, Einladung.
+
+104
+00:07:42,878 --> 00:07:46,617
+Unter jedes Kästchen schreibst du, was man sieht und was man hört.
+
+105
+00:07:46,617 --> 00:07:49,789
+So merkst du vor dem Dreh, dass dir eine Aufnahme fehlt.
+
+106
+00:07:49,789 --> 00:07:56,021
+Lass dir vom Assistenten einen Vorschlag für die vier Kästchen machen und streich, was du nicht drehen kannst.
+
+107
+00:07:56,021 --> 00:07:59,647
+Spezielle Werkzeuge sind nett, sobald du regelmäßig produzierst.
+
+108
+00:07:59,647 --> 00:08:01,460
+Für den Anfang reicht der Stift.
+
+109
+00:08:02,667 --> 00:08:06,658
+Stichwörter, oft Hashtags genannt, helfen Menschen, dich zu finden.
+
+110
+00:08:06,658 --> 00:08:10,827
+Jetzt du: Geh auf deine Plattform und gib dein Thema in die Suche ein.
+
+111
+00:08:10,827 --> 00:08:13,448
+Schau, welche Begriffe vorgeschlagen werden.
+
+112
+00:08:13,448 --> 00:08:21,787
+Such dir eine Mischung aus einigen allgemeinen, einigen fachlichen und mindestens einem örtlichen Begriff mit deinem Ort oder deiner Region.
+
+113
+00:08:21,787 --> 00:08:23,336
+Diese Liste speicherst du.
+
+114
+00:08:23,336 --> 00:08:29,233
+Lass dir vom Assistenten ruhig Ideen geben, aber prüf in der Suche, ob sie wirklich benutzt werden.
+
+115
+00:08:29,233 --> 00:08:31,437
+Erfundene Stichwörter findet niemand.
+
+116
+00:08:31,437 --> 00:08:34,177
+Und lieber fünf passende als dreißig wahllose.
+
+117
+00:08:37,600 --> 00:08:42,061
+Mitmachaktionen, Memes, Kurzvideos: Das sind Formate, die sich gern verbreiten.
+
+118
+00:08:42,061 --> 00:08:48,837
+Die bekannte Eiskübel-Aktion hat gezeigt, wie weit das gehen kann, wenn Spaß, Nachmachen und guter Zweck zusammenkommen.
+
+119
+00:08:48,837 --> 00:09:00,525
+Für dich reicht die kleine Version: „Zeig uns deine hässlichste Kabelschublade.“ Bei Memes Vorsicht: Die Bilder dahinter gehören oft jemandem, und für Werbung gelten strengere Maßstäbe als für private Späße.
+
+120
+00:09:00,525 --> 00:09:03,800
+Und frag dich immer, ob der Humor zu deinem Betrieb passt.
+
+121
+00:09:03,800 --> 00:09:07,470
+Ein Bestatter und eine Eisdiele haben da verschiedene Spielräume.
+
+122
+00:09:08,700 --> 00:09:11,083
+Woher weißt du, was gerade interessiert?
+
+123
+00:09:11,083 --> 00:09:19,364
+Ein kostenloser Einstieg ist die Suchtrend-Auswertung einer großen Suchmaschine: Du siehst, zu welcher Jahreszeit ein Begriff gesucht wird.
+
+124
+00:09:19,364 --> 00:09:22,462
+So planst du den Beitrag zwei bis drei Wochen davor.
+
+125
+00:09:22,462 --> 00:09:27,049
+Dazu gibt es kostenpflichtige Werkzeuge, die zeigen, was häufig geteilt wird.
+
+126
+00:09:27,049 --> 00:09:29,968
+Und die beste Quelle kostet nichts: dein Telefon.
+
+127
+00:09:29,968 --> 00:09:32,649
+Notier eine Woche lang jede Frage von Kunden.
+
+128
+00:09:32,649 --> 00:09:36,760
+Das sind Themen mit nachgewiesenem Bedarf, ganz ohne Analyseprogramm.
+
+129
+00:09:37,967 --> 00:09:39,935
+So sieht die Kette im Ganzen aus.
+
+130
+00:09:39,935 --> 00:09:46,736
+Vorne kommt Material hinein: eine Sprachnotiz, ein Foto, auch ein alter Flyer, den die Texterkennung lesbar macht.
+
+131
+00:09:46,736 --> 00:09:48,883
+Der Assistent macht daraus Entwürfe.
+
+132
+00:09:48,883 --> 00:09:51,747
+Bei Bedarf ergänzt ein Bildwerkzeug eine Grafik.
+
+133
+00:09:51,747 --> 00:09:53,238
+Du prüfst und planst ein.
+
+134
+00:09:53,238 --> 00:09:57,414
+Bevor du irgendetwas automatisierst, mach diesen Weg dreimal von Hand.
+
+135
+00:09:57,414 --> 00:10:00,218
+Dabei merkst du, wo du immer dasselbe erklärst.
+
+136
+00:10:00,218 --> 00:10:02,783
+Genau das kommt dann in eine feste Vorlage.
+
+137
+00:10:02,783 --> 00:10:07,317
+Die Freigabe bleibt bei dir, auch wenn der Rest irgendwann von allein läuft.
+
+138
+00:10:08,533 --> 00:10:10,957
+Ohne Hinschauen weißt du nicht, was wirkt.
+
+139
+00:10:10,957 --> 00:10:13,380
+Lass dich aber nicht von Herzchen blenden.
+
+140
+00:10:13,380 --> 00:10:20,476
+Ein Beitrag mit wenigen Reaktionen, der zwei Anfragen bringt, ist wertvoller als einer mit hundert Daumen und null Anrufen.
+
+141
+00:10:20,476 --> 00:10:27,515
+Schau einmal im Monat auf drei Dinge: Wie viele haben es gesehen, wie viele haben reagiert, wie viele haben sich gemeldet?
+
+142
+00:10:27,515 --> 00:10:32,823
+Frag neue Kunden: „Wie sind Sie auf uns gekommen?“ Das ist altmodisch und unschlagbar genau.
+
+143
+00:10:32,823 --> 00:10:34,323
+Schreib die Antworten auf.
+
+144
+00:10:35,533 --> 00:10:37,696
+Ein A/B-Test ist ein fairer Vergleich.
+
+145
+00:10:37,696 --> 00:10:42,194
+Zwei Fassungen, die sich nur in einem Punkt unterscheiden, etwa im ersten Satz.
+
+146
+00:10:42,194 --> 00:10:43,674
+So weißt du, woran es lag.
+
+147
+00:10:43,674 --> 00:10:48,569
+Sei ehrlich zu dir: Bei wenigen hundert Aufrufen kann der Zufall den Sieger bestimmen.
+
+148
+00:10:48,569 --> 00:10:53,180
+Wiederhole den Vergleich deshalb ein paar Mal, bevor du daraus eine Regel machst.
+
+149
+00:10:53,180 --> 00:10:59,783
+Jetzt du: Schreib zu einem Thema zwei erste Sätze und plan sie in zwei verschiedenen Wochen am selben Wochentag ein.
+
+150
+00:10:59,783 --> 00:11:02,003
+Notier danach die Zahlen nebeneinander.
+
+151
+00:11:05,433 --> 00:11:09,242
+Beim Ideenfinden ist der Assistent ein geduldiger Sparringspartner.
+
+152
+00:11:09,242 --> 00:11:10,948
+Die Kunst liegt im Nachfragen.
+
+153
+00:11:10,948 --> 00:11:17,144
+Beginne so: „Ich bin Malerbetrieb in einer Kleinstadt, meine Kunden sind vor allem Hausbesitzer über fünfzig.
+
+154
+00:11:17,144 --> 00:11:28,002
+Gib mir zwanzig Themen, die sie beschäftigen.“ Dann: „Welche davon passen zum Herbst?“ Dann: „Zu Thema drei: Welche Einwände haben die Leute?“ Die ersten Vorschläge sind meist Allerweltsware.
+
+155
+00:11:28,002 --> 00:11:29,878
+Gut wird es in der dritten Runde.
+
+156
+00:11:29,878 --> 00:11:33,573
+Und nimm nur Ideen, zu denen du aus Erfahrung etwas sagen kannst.
+
+157
+00:11:34,800 --> 00:11:37,252
+Auch fürs Video gilt: erst das Skript.
+
+158
+00:11:37,252 --> 00:11:45,964
+Sag dem Assistenten Länge, Zielgruppe und Ort, zum Beispiel: „Dreißig Sekunden, ich stehe in der Werkstatt, Thema Fahrradkette pflegen.
+
+159
+00:11:45,964 --> 00:11:53,385
+Schreib mir Sprechtext und was man sieht.“ Sprich den Text laut und stopp die Zeit, geschrieben wirkt alles kürzer.
+
+160
+00:11:53,385 --> 00:11:58,160
+Dann formuliere ihn in deine eigene Sprache um, sonst klingt es abgelesen.
+
+161
+00:11:58,160 --> 00:12:01,322
+Dreh den ersten Satz dreimal und nimm den besten.
+
+162
+00:12:01,322 --> 00:12:04,420
+Untertitel gehören dazu, viele schauen ohne Ton.
+
+163
+00:12:05,633 --> 00:12:10,604
+Eine Kampagne ist mehr als ein Beitrag: ein Ziel über einen Zeitraum.
+
+164
+00:12:10,604 --> 00:12:13,990
+Geh die fünf Schritte mit einem Beispiel durch.
+
+165
+00:12:13,990 --> 00:12:16,079
+Zielgruppe: Vermieter im Ort.
+
+166
+00:12:16,079 --> 00:12:19,105
+Botschaft: Rauchmelder rechtzeitig prüfen.
+
+167
+00:12:19,105 --> 00:12:22,923
+Inhalte: ein Tipp, ein kurzes Video, eine Checkliste.
+
+168
+00:12:22,923 --> 00:12:26,237
+Zeitplan: drei Wochen, zwei Beiträge je Woche.
+
+169
+00:12:26,237 --> 00:12:29,479
+Messung: Anzahl der Anfragen zu diesem Thema.
+
+170
+00:12:29,479 --> 00:12:33,801
+Schreib das auf eine halbe Seite, bevor du etwas gestaltest.
+
+171
+00:12:33,801 --> 00:12:40,573
+Wenn du das Ziel nicht in einem Satz sagen kannst, ist die Kampagne noch nicht fertig gedacht.
+
+172
+00:12:41,800 --> 00:12:45,026
+Mehr Reichweite entsteht selten durch einen Trick.
+
+173
+00:12:45,026 --> 00:12:46,898
+Vier Hebel kannst du bewegen.
+
+174
+00:12:46,898 --> 00:12:49,479
+Beiträge, die berühren oder überraschen.
+
+175
+00:12:49,479 --> 00:12:50,834
+Passende Stichwörter.
+
+176
+00:12:50,834 --> 00:12:59,675
+Kooperationen, etwa mit dem Geschäft nebenan, das dieselben Kunden hat, das kostet nichts und bringt oft mehr als ein fremder Influencer.
+
+177
+00:12:59,675 --> 00:13:00,836
+Und Beständigkeit.
+
+178
+00:13:00,836 --> 00:13:08,644
+Antworte außerdem auf jeden Kommentar, am besten am selben Tag, denn ein Gespräch zeigt anderen, dass hier jemand zuhört.
+
+179
+00:13:08,644 --> 00:13:14,710
+Such dir jetzt einen Nachbarbetrieb aus, mit dem du einen gemeinsamen Beitrag machen könntest.
+
+180
+00:13:15,933 --> 00:13:20,395
+Es gibt Plattformen, die bei der Suche nach Influencern und der Abwicklung helfen.
+
+181
+00:13:20,395 --> 00:13:25,074
+Für die meisten kleinen Betriebe sind sie eine Nummer zu groß und kosten entsprechend.
+
+182
+00:13:25,074 --> 00:13:30,080
+Schau stattdessen, wer aus deiner Region schon freiwillig über dich oder dein Fach schreibt.
+
+183
+00:13:30,080 --> 00:13:39,166
+Wenn ihr zusammenarbeitet, klärt schriftlich: Was wird gemacht, bis wann, was bekommt wer, wie wird es als Werbung gekennzeichnet und wer darf die Bilder wo verwenden?
+
+184
+00:13:39,166 --> 00:13:44,063
+Miss hinterher nicht nur Aufrufe, sondern Anfragen, etwa über einen eigenen Gutscheincode.
+
+185
+00:13:45,267 --> 00:13:48,412
+Live zu senden kostet Überwindung und schafft Nähe.
+
+186
+00:13:48,412 --> 00:13:49,831
+Du brauchst keine Show.
+
+187
+00:13:49,831 --> 00:14:00,686
+Eine offene Sprechstunde von zwanzig Minuten reicht: „Fragt mich alles zum Thema Gartenschnitt.“ Kündige sie drei Tage vorher an und sammle Fragen, damit keine Stille entsteht.
+
+188
+00:14:00,686 --> 00:14:03,091
+Teste vorher Ton, Licht und Verbindung.
+
+189
+00:14:03,091 --> 00:14:10,986
+Achte darauf, was im Hintergrund zu sehen ist: keine Kundenunterlagen, keine Kennzeichen, keine Leute, die nicht gefragt wurden.
+
+190
+00:14:10,986 --> 00:14:15,797
+Danach schneidest du die besten Antworten heraus und hast Material für Wochen.
+
+191
+00:14:17,000 --> 00:14:19,218
+Ein erzeugtes Bild ist selten fertig.
+
+192
+00:14:19,218 --> 00:14:28,208
+In einem Gestaltungsprogramm ergänzt du deine Farben, deine Schrift und den Text, denn Schrift setzt du selbst, die Bildgeneratoren verhauen sie gern.
+
+193
+00:14:28,208 --> 00:14:31,924
+Bau dir zwei oder drei Vorlagen und verwende sie immer wieder.
+
+194
+00:14:31,924 --> 00:14:35,341
+Das spart Zeit und macht deinen Auftritt wiedererkennbar.
+
+195
+00:14:35,341 --> 00:14:37,378
+Ein guter Test: Verdeck den Namen.
+
+196
+00:14:37,378 --> 00:14:40,435
+Erkennt man trotzdem, dass der Beitrag von dir ist?
+
+197
+00:14:40,435 --> 00:14:42,113
+Wenn ja, hast du einen Stil.
+
+198
+00:14:42,113 --> 00:14:45,230
+Er darf schlicht sein, Hauptsache, er bleibt gleich.
+
+199
+00:14:46,433 --> 00:14:51,567
+Wenn du ChatGPT direkt in deine Content-Planung einbindest, kannst du im Alltag Zeit sparen.
+
+200
+00:14:51,567 --> 00:15:00,050
+Die KI liefert dir auf Knopfdruck thematisch passende Themenansätze für deine Zielgruppe und formuliert direkt die passenden Captions samt Hashtags vor.
+
+201
+00:15:00,050 --> 00:15:07,527
+Über Schnittstellen dockst du das Ganze an Tools wie Trello oder Asana an, sodass neue Vorschläge automatisch in deinen Boards landen.
+
+202
+00:15:07,527 --> 00:15:12,103
+So sammeln sich Entwürfe in deinem Redaktionsplan, die du vor der Freigabe prüfst.
+
+203
+00:15:13,333 --> 00:15:15,628
+Fünf Gewohnheiten tragen dich weit.
+
+204
+00:15:15,628 --> 00:15:16,940
+Antworte den Leuten.
+
+205
+00:15:16,940 --> 00:15:18,579
+Bleib im Auftritt gleich.
+
+206
+00:15:18,579 --> 00:15:20,874
+Greif Aktuelles auf, wenn es passt.
+
+207
+00:15:20,874 --> 00:15:22,972
+Schau regelmäßig auf die Zahlen.
+
+208
+00:15:22,972 --> 00:15:25,923
+Und liefere lieber weniger, aber Brauchbares.
+
+209
+00:15:25,923 --> 00:15:29,398
+Frag dich vor jedem Beitrag: Was hat der Leser davon?
+
+210
+00:15:29,398 --> 00:15:35,824
+Wenn die ehrliche Antwort „nichts, außer dass wir toll sind“ lautet, leg ihn weg oder dreh ihn um.
+
+211
+00:15:35,824 --> 00:15:41,004
+Aus „Wir haben neue Geräte“ wird „So erkennst du früh, ob dein Rohr verstopft“.
+
+212
+00:15:41,004 --> 00:15:43,823
+Dasselbe Ereignis, ein ganz anderer Nutzen.
+
+213
+00:15:45,033 --> 00:15:47,797
+Du willst eine eigene Mitmachaktion starten?
+
+214
+00:15:47,797 --> 00:15:49,367
+Mach die Schwelle winzig.
+
+215
+00:15:49,367 --> 00:15:52,885
+Ein Foto hochladen ist leicht, ein Tanzvideo ist schwer.
+
+216
+00:15:52,885 --> 00:15:56,779
+Gib ihr einen kurzen Namen, eine klare Regel und ein Enddatum.
+
+217
+00:15:56,779 --> 00:16:02,181
+Bitte zum Start ein paar Stammkunden mitzumachen, denn vor leerer Bühne tanzt niemand.
+
+218
+00:16:02,181 --> 00:16:06,326
+Und überleg vorher, was passiert, wenn unpassende Beiträge kommen.
+
+219
+00:16:06,326 --> 00:16:08,462
+Wer schaut sie an, wer löscht sie?
+
+220
+00:16:08,462 --> 00:16:12,231
+Bleibt die Beteiligung klein, ist das normal und kein Drama.
+
+221
+00:16:12,231 --> 00:16:14,303
+Schreib auf, was du gelernt hast.
+
+222
+00:16:15,533 --> 00:16:21,039
+Wenn Kunden selbst zeigen, was sie mit deiner Arbeit erleben, glaubt man ihnen mehr als jeder Anzeige.
+
+223
+00:16:21,039 --> 00:16:32,321
+Lade freundlich dazu ein, etwa mit einer Karte nach dem Auftrag: „Schick uns ein Foto, wie es jetzt aussieht.“ Bevor du es veröffentlichst, holst du die ausdrückliche Erlaubnis ein und nennst, wo es erscheint.
+
+224
+00:16:32,321 --> 00:16:38,799
+Belohnungen sind möglich, müssen aber offen benannt werden, und gekaufte oder selbst geschriebene Bewertungen sind tabu.
+
+225
+00:16:38,799 --> 00:16:41,983
+Bei Gewinnspielen klärst du die Teilnahmebedingungen vorab.
+
+226
+00:16:43,200 --> 00:16:45,861
+Noch einmal das Testen, jetzt als Gewohnheit.
+
+227
+00:16:45,861 --> 00:16:50,711
+Führ eine winzige Liste: Was habe ich verglichen, was kam heraus, was behalte ich?
+
+228
+00:16:50,711 --> 00:16:58,931
+Nach ein paar Monaten hast du dein eigenes Regelbuch, etwa dass bei dir Fragen am Anfang besser funktionieren als Aussagen, oder umgekehrt.
+
+229
+00:16:58,931 --> 00:17:02,952
+Verlass dich nicht auf allgemeine Tipps wie „poste um achtzehn Uhr“.
+
+230
+00:17:02,952 --> 00:17:06,856
+Deine Kunden sind vielleicht Bäcker und um sechs Uhr morgens wach.
+
+231
+00:17:06,856 --> 00:17:09,990
+Die einzigen Zahlen, die für dich gelten, sind deine.
+
+232
+00:17:11,200 --> 00:17:15,205
+Wenn du etwas bewusst weit verbreiten willst, plane rückwärts.
+
+233
+00:17:15,205 --> 00:17:20,889
+Was soll nach der Aktion anders sein, mehr Bekanntheit, mehr Anfragen, mehr Bewerbungen?
+
+234
+00:17:20,889 --> 00:17:23,602
+Welche eine Botschaft soll hängen bleiben?
+
+235
+00:17:23,602 --> 00:17:25,281
+Welches Gefühl passt dazu?
+
+236
+00:17:25,281 --> 00:17:33,678
+Wann ist deine Zielgruppe empfänglich, und wer könnte helfen, es weiterzutragen, ein Verein, die Lokalzeitung, der Nachbarbetrieb?
+
+237
+00:17:33,678 --> 00:17:35,810
+Schreib diese fünf Antworten auf.
+
+238
+00:17:35,810 --> 00:17:39,685
+Und rechne damit, dass der große Durchbruch ausbleiben kann.
+
+239
+00:17:39,685 --> 00:17:43,690
+Dann war es immerhin eine saubere Kampagne, aus der du lernst.
+
+240
+00:17:44,900 --> 00:17:48,328
+Mehrere Partner gleichzeitig können ein Thema anschieben.
+
+241
+00:17:48,328 --> 00:17:50,192
+Der Preis dafür ist Abstimmung.
+
+242
+00:17:50,192 --> 00:17:56,988
+Gib allen dieselben Fakten, aber lass jeden in eigenen Worten sprechen, vorgelesene Werbetexte durchschaut jeder.
+
+243
+00:17:56,988 --> 00:18:03,363
+Schau bei der Auswahl auf die Kommentare: Sind das echte Gespräche oder nur Herzchen von seltsamen Konten?
+
+244
+00:18:03,363 --> 00:18:07,814
+Eine kleine, echte Gemeinschaft ist mehr wert als eine große, stumme Zahl.
+
+245
+00:18:07,814 --> 00:18:14,790
+Und noch einmal, weil es teuer werden kann: Bezahlte oder vergütete Beiträge müssen klar als Werbung erkennbar sein.
+
+246
+00:18:16,000 --> 00:18:18,790
+Jetzt bist du dran, und zwar in deinem Tempo.
+
+247
+00:18:18,790 --> 00:18:23,564
+Halte das Video an und erstelle deine eigene kleine Kampagne auf einer Seite.
+
+248
+00:18:23,564 --> 00:18:27,283
+Oben Zielgruppe, Botschaft und woran du den Erfolg erkennst.
+
+249
+00:18:27,283 --> 00:18:30,011
+Darunter vier Beiträge mit Datum und Format.
+
+250
+00:18:30,011 --> 00:18:33,917
+Dann notierst du, wobei die KI hilft: Entwurf, Varianten, Bild.
+
+251
+00:18:33,917 --> 00:18:37,079
+Und eine Idee, wie der Beitrag weitergetragen wird.
+
+252
+00:18:37,079 --> 00:18:42,906
+Zum Schluss zeigst du dein Blatt jemandem aus deiner Zielgruppe und fragst, was hängen bleibt.
+
+253
+00:18:42,906 --> 00:18:47,060
+Ein fremder Blick findet in einer Minute, was du selbst übersiehst.
+
+254
+00:18:48,267 --> 00:18:50,461
+Du musst nicht alles selbst erfinden.
+
+255
+00:18:50,461 --> 00:19:01,254
+Fremde Inhalte empfehlen und einordnen ist ein Dienst an deinen Leuten: „Die Gemeinde fördert jetzt Dachbegrünung, das heißt für euch Folgendes.“ Der Wert liegt in deiner Einordnung.
+
+256
+00:19:01,254 --> 00:19:07,481
+Kopiere keine fremden Texte oder Bilder, sondern verlinke, nenne die Quelle und schreib deine Sicht dazu.
+
+257
+00:19:07,481 --> 00:19:13,056
+Die KI kann lange Artikel zusammenfassen, lies trotzdem das Original, bevor du es weitergibst.
+
+258
+00:19:13,056 --> 00:19:17,267
+Zusammenfassungen verdrehen manchmal genau den entscheidenden Halbsatz.
+
+259
+00:19:18,500 --> 00:19:22,153
+Ein Sprachmodell weiß nicht von allein, was gestern passiert ist.
+
+260
+00:19:22,153 --> 00:19:27,097
+Für aktuelle Trends brauchst du einen Assistenten mit Websuche und die Bitte um Quellen.
+
+261
+00:19:27,097 --> 00:19:30,750
+Frag zum Beispiel: „Was wird in meiner Branche gerade diskutiert?
+
+262
+00:19:30,750 --> 00:19:34,852
+Nenne zu jedem Punkt eine Quelle mit Datum.“ Dann öffnest du die Quellen.
+
+263
+00:19:34,852 --> 00:19:37,100
+Steht dort wirklich, was behauptet wird?
+
+264
+00:19:37,100 --> 00:19:39,179
+Und passt das Thema zu deinen Kunden?
+
+265
+00:19:39,179 --> 00:19:40,808
+Nicht jeder Trend ist deiner.
+
+266
+00:19:40,808 --> 00:19:44,180
+Übernimm nur, was du mit eigenem Fachwissen ergänzen kannst.
+
+267
+00:19:45,400 --> 00:19:48,137
+Zieh mit mir die Bilanz zum Thema Reichweite.
+
+268
+00:19:48,137 --> 00:19:53,977
+Was hilft, ist echt, berührt, nützt, lässt sich leicht weitergeben und kommt zur richtigen Zeit.
+
+269
+00:19:53,977 --> 00:19:58,540
+Mach daraus deine Checkliste mit fünf Fragen und leg sie neben den Entwurf.
+
+270
+00:19:58,540 --> 00:20:02,372
+Ein Beitrag muss nicht alle fünf erfüllen, drei sind schon gut.
+
+271
+00:20:02,372 --> 00:20:09,246
+Und es gibt eine sechste Frage, die über allen steht: Kann ich das in fünf Jahren noch mit gutem Gewissen zeigen?
+
+272
+00:20:09,246 --> 00:20:13,200
+Kein Reichweitensprung ist es wert, dafür jemanden bloßzustellen.
+
+273
+00:20:14,433 --> 00:20:17,862
+Bild-KI kann dir bei Social Media viel Handarbeit abnehmen.
+
+274
+00:20:17,862 --> 00:20:24,371
+Aus einer Beschreibung in Worten entstehen Grafiken, die zu deinem Auftritt passen, auch ohne Design-Ausbildung.
+
+275
+00:20:24,371 --> 00:20:31,287
+Du probierst in kurzer Zeit verschiedene Ideen und Stile aus und wählst das Motiv, das deine Botschaft am besten trägt.
+
+276
+00:20:31,287 --> 00:20:41,573
+Bevor du etwas postest, prüfst du die Nutzungsbedingungen des Werkzeugs, ob fremde Marken oder Personen zu erkennen sind und ob du das Bild als KI-erzeugt kennzeichnen solltest.
+
+277
+00:20:42,800 --> 00:20:44,755
+Drei Regeln für bessere Bilder.
+
+278
+00:20:44,755 --> 00:20:50,748
+Sei genau: Statt „schönes Büro“ besser „helles Büro mit Holztisch, Pflanze links, Morgenlicht“.
+
+279
+00:20:50,748 --> 00:20:57,055
+Sag klar, was du willst, und auch, was nicht, zum Beispiel keine Schrift im Bild und keine Personen.
+
+280
+00:20:57,055 --> 00:21:02,038
+Und gib ein Vorbild für die Richtung, etwa „wie eine ruhige Magazinfotografie“.
+
+281
+00:21:02,038 --> 00:21:06,075
+Verlange keine Nachahmung lebender Künstler oder fremder Marken.
+
+282
+00:21:06,075 --> 00:21:11,500
+Wenn ein Ergebnis fast passt, beschreibe nur die Änderung, statt von vorn zu beginnen.
+
+283
+00:21:14,900 --> 00:21:18,610
+Jetzt du: Schreib einen Bildauftrag für dein nächstes Thema.
+
+284
+00:21:18,610 --> 00:21:23,496
+Nimm als Muster den Aufbau von der Folie: Hauptmotiv, Umgebung, Stimmung, Stil.
+
+285
+00:21:23,496 --> 00:21:26,712
+Erzeug das Bild, dann schreib daneben, was abweicht.
+
+286
+00:21:26,712 --> 00:21:29,371
+Ändere genau eine Angabe und erzeug erneut.
+
+287
+00:21:29,371 --> 00:21:33,762
+Nach drei Runden siehst du, wie das Werkzeug auf deine Wörter reagiert.
+
+288
+00:21:33,762 --> 00:21:38,585
+Teil, wenn du magst, deinen besten und deinen schrägsten Versuch mit Freunden.
+
+289
+00:21:38,585 --> 00:21:43,780
+Gerade an den schrägen lernen die anderen, welche Formulierungen in die Irre führen.
+
+290
+00:21:47,200 --> 00:21:52,044
+Stell dir das Ganze noch einmal in Zeitlupe vor, du kannst es parallel nachmachen.
+
+291
+00:21:52,044 --> 00:21:53,698
+Du gibst deinen Auftrag ein.
+
+292
+00:21:53,698 --> 00:21:57,893
+Das Werkzeug braucht einen Moment und liefert meist mehrere Vorschläge.
+
+293
+00:21:57,893 --> 00:22:01,142
+Jetzt schaust du kritisch: Stimmen Hände und Gesichter?
+
+294
+00:22:01,142 --> 00:22:03,151
+Ist irgendwo Kauderwelsch-Schrift?
+
+295
+00:22:03,151 --> 00:22:05,514
+Steht da ein Logo, das nicht dir gehört?
+
+296
+00:22:05,514 --> 00:22:08,113
+Würde jemand das für ein echtes Foto halten?
+
+297
+00:22:08,113 --> 00:22:12,780
+Erst wenn du diese vier Fragen sauber beantworten kannst, darf das Bild hinaus.
+
+298
+00:22:12,780 --> 00:22:16,620
+Diese Prüfung dauert zwanzig Sekunden und erspart dir viel Ärger.
+
+299
+00:22:17,833 --> 00:22:20,008
+Text und Bild müssen dasselbe erzählen.
+
+300
+00:22:20,008 --> 00:22:30,490
+Ein bewährter Weg: Zuerst der Text, dann bittest du den Assistenten: „Schlag mir ein Bildmotiv vor, das diesen Beitrag auf einen Blick erklärt, ohne Schrift.“ Daraus wird dein Bildauftrag.
+
+301
+00:22:30,490 --> 00:22:34,616
+Danach passt du den Text noch einmal an das an, was wirklich zu sehen ist.
+
+302
+00:22:34,616 --> 00:22:41,028
+Und denk an Menschen, die Bilder nicht sehen können: Schreib einen kurzen Alternativtext, der das Motiv beschreibt.
+
+303
+00:22:41,028 --> 00:22:45,433
+Die Plattformen bieten dafür ein Feld an, und es kostet dich eine halbe Minute.
+
+304
+00:22:46,667 --> 00:22:47,932
+Wo setzt du das ein?
+
+305
+00:22:47,932 --> 00:22:52,488
+Beim einzelnen Beitrag, bei einer Kampagne und beim Aufbau deiner Marke.
+
+306
+00:22:52,488 --> 00:22:55,209
+Ich würde genau in dieser Reihenfolge üben.
+
+307
+00:22:55,209 --> 00:23:02,613
+Erst zehn gute Einzelbeiträge, dann eine kleine Serie zu einem Thema, und dabei findest du fast nebenbei deinen Stil.
+
+308
+00:23:02,613 --> 00:23:07,486
+Wer mit der großen Markenstrategie beginnt, sitzt oft wochenlang an Papieren.
+
+309
+00:23:07,486 --> 00:23:10,587
+Wer mit Beiträgen beginnt, bekommt Rückmeldungen.
+
+310
+00:23:10,587 --> 00:23:14,447
+Und Rückmeldungen sind der beste Rohstoff für jede Strategie.
+
+311
+00:23:15,667 --> 00:23:21,700
+Avatar-Videos: Du tippst einen Text, und eine künstliche Person spricht ihn, auch in anderen Sprachen.
+
+312
+00:23:21,700 --> 00:23:26,374
+Nützlich kann das für Erklärvideos sein, die sich oft ändern, etwa Anleitungen.
+
+313
+00:23:26,374 --> 00:23:30,159
+Für den Vertrauensaufbau ist dein eigenes Gesicht meist stärker.
+
+314
+00:23:30,159 --> 00:23:33,117
+Kennzeichne solche Videos deutlich als KI-erzeugt.
+
+315
+00:23:33,117 --> 00:23:38,855
+Lass Übersetzungen von jemandem prüfen, der die Sprache kann, vor allem bei Sicherheitshinweisen.
+
+316
+00:23:38,855 --> 00:23:42,937
+Und ahme niemals eine echte Person ohne ausdrückliche Erlaubnis nach.
+
+317
+00:23:44,167 --> 00:23:53,086
+Aus Stichpunkten werden Folien: Werkzeuge wie Gamma machen dir in Minuten einen Entwurf für eine Präsentation oder eine Beitragsserie.
+
+318
+00:23:53,086 --> 00:23:56,414
+Gib ihm eine klare Gliederung, eine Idee je Seite.
+
+319
+00:23:56,414 --> 00:24:04,535
+Danach beginnt deine Arbeit: kürzen, Beispiele aus deinem Betrieb einsetzen, Zahlen prüfen, unpassende Bilder austauschen.
+
+320
+00:24:04,535 --> 00:24:08,861
+Ein Entwurf, den man nicht anfasst, sieht aus wie tausend andere.
+
+321
+00:24:08,861 --> 00:24:13,987
+Und lade keine vertraulichen Unterlagen hoch, nur um daraus Folien zu machen.
+
+322
+00:24:15,200 --> 00:24:22,644
+Canva ist für viele der bequemste Einstieg, weil Vorlagen, Videoschnitt, Hintergrundentferner und Planung beisammen sind.
+
+323
+00:24:22,644 --> 00:24:33,102
+Jetzt du: Nimm ein Foto eines deiner Produkte oder Arbeitsergebnisse, entfern den Hintergrund und setz es in eine schlichte Vorlage mit deiner Farbe und einer Zeile Text.
+
+324
+00:24:33,102 --> 00:24:37,223
+Das dauert beim ersten Mal eine Viertelstunde, danach drei Minuten.
+
+325
+00:24:37,223 --> 00:24:41,530
+Welche Funktionen kostenlos sind, ändert sich, schau also vorher nach.
+
+326
+00:24:41,530 --> 00:24:44,790
+Und prüf bei Vorlagenbildern die Nutzungsbedingungen.
+
+327
+00:24:48,200 --> 00:24:55,733
+Für Bewegtbild, Bildstile und virtuelle Sprecher gibt es eigene Spezialwerkzeuge, die Folie nennt drei bekannte.
+
+328
+00:24:55,733 --> 00:24:57,280
+Du brauchst nicht alle.
+
+329
+00:24:57,280 --> 00:25:00,240
+Wähle nach Bedarf: Fehlt dir wirklich Video?
+
+330
+00:25:00,240 --> 00:25:02,661
+Oder reicht ein gutes Foto mit Text?
+
+331
+00:25:02,661 --> 00:25:08,311
+Teste immer mit der kostenlosen Stufe und einem echten Thema, nicht mit Spielereien.
+
+332
+00:25:08,311 --> 00:25:10,867
+Frag dich danach: Hat es Zeit gespart?
+
+333
+00:25:10,867 --> 00:25:12,347
+Sieht es nach uns aus?
+
+334
+00:25:12,347 --> 00:25:14,432
+Darf ich das gewerblich nutzen?
+
+335
+00:25:14,432 --> 00:25:17,930
+Zweimal Nein heißt, das Werkzeug fliegt wieder raus.
+
+336
+00:25:19,133 --> 00:25:22,067
+Jetzt darf automatisiert werden, mit Augenmaß.
+
+337
+00:25:22,067 --> 00:25:26,148
+Beiträge zu festen Zeiten einzuplanen ist unkritisch und bequem.
+
+338
+00:25:26,148 --> 00:25:29,846
+Ein fertiges Video in mehreren Formaten auszuspielen auch.
+
+339
+00:25:29,846 --> 00:25:35,011
+Bei E-Mails wird es ernster: Werbung nur mit Einwilligung, immer mit Abmeldelink.
+
+340
+00:25:35,011 --> 00:25:42,344
+Und ein Chatbot, der Fragen beantwortet, muss sich als KI zu erkennen geben und bei Unklarheiten an dich übergeben.
+
+341
+00:25:42,344 --> 00:25:46,298
+Automatisiere nie das Versenden von Antworten auf Beschwerden.
+
+342
+00:25:46,298 --> 00:25:49,613
+Da will ein Mensch von einem Menschen gehört werden.
+
+343
+00:25:50,833 --> 00:25:53,449
+Bevor du veröffentlichst, die Checkliste.
+
+344
+00:25:53,449 --> 00:25:56,448
+Habe ich die Rechte an allem, was zu sehen ist?
+
+345
+00:25:56,448 --> 00:25:58,999
+Sind abgebildete Menschen einverstanden?
+
+346
+00:25:58,999 --> 00:26:03,657
+Muss etwas als KI-erzeugt gekennzeichnet werden, etwa weil es echt wirkt?
+
+347
+00:26:03,657 --> 00:26:06,783
+Stimmt jede Behauptung, und kann ich sie belegen?
+
+348
+00:26:06,783 --> 00:26:08,952
+Ist Werbung als Werbung erkennbar?
+
+349
+00:26:08,952 --> 00:26:11,312
+Stimmt mein Impressum auf dem Profil?
+
+350
+00:26:11,312 --> 00:26:14,438
+Kleb dir diese sechs Fragen neben den Bildschirm.
+
+351
+00:26:14,438 --> 00:26:18,649
+Das ist keine Rechtsberatung, aber es fängt die meisten Fehler ab.
+
+352
+00:26:18,649 --> 00:26:24,263
+Im nächsten Modul suchen wir die Anwendungsfälle, die dir im Betrieb am meisten bringen.

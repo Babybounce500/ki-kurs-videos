@@ -1,0 +1,1361 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.044
+Willkommen im Excel-Modul.
+
+2
+00:00:02.044 --> 00:00:12.094
+Vielleicht hast du zu Excel eine Vorgeschichte: eine Tabelle, die nur ein Kollege versteht, oder ein Freitagnachmittag, an dem eine Summe nicht stimmen wollte.
+
+3
+00:00:12.094 --> 00:00:15.192
+Gute Nachricht: Du musst kein Formelgenie werden.
+
+4
+00:00:15.192 --> 00:00:24.041
+Du brauchst eine saubere Datenliste, eine Handvoll Werkzeuge und jemanden, den du fragen kannst, und genau dabei hilft dir ein KI-Assistent.
+
+5
+00:00:24.041 --> 00:00:28.656
+Zu diesem Modul gehört eine kleine Übungsdatei mit erfundenen Rechnungen.
+
+6
+00:00:28.656 --> 00:00:31.058
+Lade sie jetzt herunter und öffne sie.
+
+7
+00:00:31.058 --> 00:00:32.828
+Zuschauen reicht hier nicht.
+
+8
+00:00:32.828 --> 00:00:35.989
+Halte das Video an, sooft du willst, und mach mit.
+
+9
+00:00:35.989 --> 00:00:39.908
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+10
+00:00:39.908 --> 00:00:47.557
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 4 hinein, oder nimm die Übungen einzeln.
+
+11
+00:00:47.557 --> 00:00:50.970
+Bei jeder Übung hältst du das Video an und machst mit.
+
+12
+00:00:54.400 --> 00:00:56.458
+Drei Dinge sollst du am Ende können.
+
+13
+00:00:56.458 --> 00:01:00.004
+Du findest dich in Excel zurecht und vertraust deinen Formeln.
+
+14
+00:01:00.004 --> 00:01:03.663
+Du wertest eine lange Liste aus, ohne Zeile für Zeile zu zählen.
+
+15
+00:01:03.663 --> 00:01:08.352
+Und du zeigst das Ergebnis so, dass auch jemand ohne Excel-Kenntnisse es versteht.
+
+16
+00:01:08.352 --> 00:01:15.214
+Überleg dir dafür jetzt eine echte Frage aus deinem Alltag, zum Beispiel: Mit welcher Leistung verdienen wir am meisten?
+
+17
+00:01:15.214 --> 00:01:17.558
+Oder: Welche Kunden waren lange nicht da?
+
+18
+00:01:17.558 --> 00:01:18.473
+Schreib sie auf.
+
+19
+00:01:18.473 --> 00:01:22.590
+Alles, was folgt, sind Werkzeuge, um genau solche Fragen zu beantworten.
+
+20
+00:01:23.800 --> 00:01:28.837
+Jede Auswertung läuft in drei Schritten: Daten holen, Daten säubern, Daten befragen.
+
+21
+00:01:28.837 --> 00:01:33.454
+Die meisten Fehler entstehen im mittleren Schritt, weil er übersprungen wird.
+
+22
+00:01:33.454 --> 00:01:35.193
+Schau dir die Übungsdatei an.
+
+23
+00:01:35.193 --> 00:01:43.947
+Da versteckt sich eine doppelte Rechnung, ein Name mit überflüssigen Leerzeichen, eine Region in falscher Schreibweise und eine Zeile ohne Umsatz.
+
+24
+00:01:43.947 --> 00:01:47.425
+Such sie noch nicht, wir finden sie später mit Werkzeugen.
+
+25
+00:01:47.425 --> 00:01:55.700
+Merk dir nur den Grundsatz: Eine schöne Auswertung aus schmutzigen Daten ist gefährlicher als gar keine, weil sie so überzeugend aussieht.
+
+26
+00:01:59.133 --> 00:02:04.281
+Automatisieren heißt: Was du jeden Monat gleich machst, macht künftig der Computer.
+
+27
+00:02:04.281 --> 00:02:11.351
+Dafür gibt es in Excel Makros und die Sprache VBA, neuere Wege mit Office Scripts, dazu Python und KI-Anbindungen.
+
+28
+00:02:11.351 --> 00:02:15.506
+Keine Sorge, du musst nichts davon beherrschen, um Nutzen zu haben.
+
+29
+00:02:15.506 --> 00:02:19.352
+Wichtig ist, dass du erkennst, wann sich Automatisieren lohnt.
+
+30
+00:02:19.352 --> 00:02:24.995
+Eine einfache Regel: Wenn du eine Abfolge zum dritten Mal genauso klickst, schreib sie auf.
+
+31
+00:02:24.995 --> 00:02:31.073
+Diese Notiz ist die halbe Automatisierung, denn damit kannst du einen Assistenten um Hilfe bitten.
+
+32
+00:02:32.300 --> 00:02:36.089
+Damit es nicht trocken bleibt, drei Fragen aus der Praxis.
+
+33
+00:02:36.089 --> 00:02:39.813
+Finanzen: Reicht das Geld auch in drei schwachen Monaten?
+
+34
+00:02:39.813 --> 00:02:44.321
+Vertrieb: Liegen wir über oder unter dem Ziel, und in welcher Region?
+
+35
+00:02:44.321 --> 00:02:48.698
+Lager und Lieferanten: Wo wird es knapp, und von wem hängen wir ab?
+
+36
+00:02:48.698 --> 00:02:52.553
+Alle drei lassen sich mit denselben Grundtechniken angehen.
+
+37
+00:02:52.553 --> 00:02:56.799
+Du brauchst eine Liste mit Datum, Bezeichnung, Gruppe und Betrag.
+
+38
+00:02:56.799 --> 00:03:03.332
+Wenn deine Daten so aussehen, kannst du sie summieren, filtern, vergleichen und als Diagramm zeigen.
+
+39
+00:03:03.332 --> 00:03:07.840
+Prüf einmal deine eigene Liste: Hat jede Spalte genau eine Bedeutung?
+
+40
+00:03:09.067 --> 00:03:10.668
+Excel steht selten allein.
+
+41
+00:03:10.668 --> 00:03:22.127
+Power BI macht aus Daten größere Berichte, Python rechnet Dinge, die mit Formeln mühsam wären, No-Code-Dienste verbinden Programme, und KI-Werkzeuge helfen beim Formulieren und Erklären.
+
+42
+00:03:22.127 --> 00:03:24.160
+Mein Rat: Sammle keine Werkzeuge.
+
+43
+00:03:24.160 --> 00:03:34.694
+Beginne in Excel und wechsle erst, wenn du an eine konkrete Grenze stößt, etwa wenn die Datei sehr langsam wird oder mehrere Personen gleichzeitig andere Sichten brauchen.
+
+44
+00:03:34.694 --> 00:03:41.717
+Dann weißt du auch genau, was das nächste Werkzeug leisten muss, und lässt dich nicht vom Funktionsumfang blenden.
+
+45
+00:03:42.933 --> 00:03:46.001
+Der Weg durch das Modul geht vom Fundament nach oben.
+
+46
+00:03:46.001 --> 00:03:54.163
+Erst Oberfläche und Formeln, dann Tabellen, Pivot und Diagramme, danach Automatisierung und zum Schluss die Verbindung zu anderen Werkzeugen.
+
+47
+00:03:54.163 --> 00:04:02.209
+Die hinteren Themen sind ein Blick über den Zaun: Du erfährst, was es gibt und wofür, damit du entscheiden kannst, ob du tiefer einsteigst.
+
+48
+00:04:02.209 --> 00:04:08.460
+Den praktischen Kern, den du unbedingt selbst ausprobieren solltest, kennzeichne ich jeweils mit „Jetzt du“.
+
+49
+00:04:08.460 --> 00:04:13.033
+Wenn du diese Übungen machst, hast du mehr gelernt als durch dreimal Zuschauen.
+
+50
+00:04:16.467 --> 00:04:17.993
+Willkommen im ersten Block.
+
+51
+00:04:17.993 --> 00:04:24.040
+Bevor wir tiefer in Berechnungen einsteigen, verschaffen wir uns einen klaren Überblick über das Spielfeld.
+
+52
+00:04:24.040 --> 00:04:30.426
+Du lernst das Menüband, die wichtigsten Leisten und die Navigation kennen, damit du dich intuitiv zurechtfindest.
+
+53
+00:04:30.426 --> 00:04:39.637
+Wir schauen uns an, wie Arbeitsmappen und Tabellenblätter aufgebaut sind, welche Grundeinstellungen sinnvoll sind und wie du Daten sauber eingibst und formatierst.
+
+54
+00:04:39.637 --> 00:04:44.158
+Mit den ersten praktischen Tastenkürzeln sparst du von Anfang an wertvolle Zeit.
+
+55
+00:04:44.158 --> 00:04:47.267
+So legst du ein solides Fundament für alles, was folgt.
+
+56
+00:04:48.500 --> 00:04:52.643
+Formatieren ist keine Kosmetik, es verhindert Missverständnisse.
+
+57
+00:04:52.643 --> 00:04:57.757
+Ein Betrag braucht ein Währungsformat, ein Datum muss als Datum erkannt werden.
+
+58
+00:04:57.757 --> 00:05:02.741
+Ein Test dafür: Datum und Zahlen stehen in der Zelle von allein rechtsbündig.
+
+59
+00:05:02.741 --> 00:05:08.373
+Steht ein Datum links, ist es für Excel nur Text, und jede Rechnung damit läuft schief.
+
+60
+00:05:08.373 --> 00:05:15.946
+Jetzt du: Markiere die Umsatzspalte, wähle das Währungsformat und dann unter „Bedingte Formatierung“ die Datenbalken.
+
+61
+00:05:15.946 --> 00:05:21.060
+Sofort siehst du, welche Rechnungen groß sind, ohne eine einzige Zahl zu lesen.
+
+62
+00:05:24.467 --> 00:05:28.093
+Die Grundausstattung an Formeln ist überschaubar.
+
+63
+00:05:28.093 --> 00:05:31.941
+SUMME, MITTELWERT, ANZAHL und WENN tragen dich weit.
+
+64
+00:05:31.941 --> 00:05:38.454
+Besonders nützlich ist SUMMEWENNS, also summieren, aber nur, was eine Bedingung erfüllt.
+
+65
+00:05:38.454 --> 00:05:43.413
+Jetzt du: Schreib in eine freie Zelle: =SUMMEWENNS(G:G;D:D;"Nord").
+
+66
+00:05:43.413 --> 00:05:46.447
+Das addiert alle Umsätze der Region Nord.
+
+67
+00:05:46.447 --> 00:05:49.259
+Ändere „Nord“ in „Süd“ und vergleiche.
+
+68
+00:05:49.259 --> 00:05:56.660
+Wenn eine Formel nicht will, liegt es meistens an einer vergessenen Klammer oder an Text statt Zahl.
+
+69
+00:05:56.660 --> 00:06:03.987
+Kopier die Fehlermeldung samt Formel in den Assistenten und frag: „Was ist hier falsch, und warum?“
+
+70
+00:06:07.400 --> 00:06:13.105
+Verschachteln bedeutet, Formeln miteinander zu kombinieren, um komplexere Aufgaben zu lösen.
+
+71
+00:06:13.105 --> 00:06:18.004
+Das beginnt bei mehrstufigen WENN-Abfragen für verzweigte Entscheidungslogiken.
+
+72
+00:06:18.004 --> 00:06:26.500
+Bei der Datensuche gehst du über einfache Standardverweise hinaus und nutzt flexible Kombinationen wie INDEX mit VERGLEICH oder INDIREKT.
+
+73
+00:06:26.500 --> 00:06:32.453
+Auch Zeichenketten lassen sich damit gezielt zerlegen und bearbeiten, etwa über TEIL und FINDEN.
+
+74
+00:06:32.453 --> 00:06:39.150
+Mein Tipp: Teile extrem lange Konstrukte bei Bedarf auf Hilfsspalten auf, damit sie nachvollziehbar bleiben.
+
+75
+00:06:40.367 --> 00:06:43.929
+Das ist der wichtigste Handgriff des ganzen Moduls.
+
+76
+00:06:43.929 --> 00:06:48.189
+Jetzt du: Klick irgendwo in deine Liste und drück Strg und T.
+
+77
+00:06:48.189 --> 00:06:50.843
+Bestätige, dass es Überschriften gibt.
+
+78
+00:06:50.843 --> 00:06:53.916
+Aus lose stehenden Zellen wird eine Tabelle.
+
+79
+00:06:53.916 --> 00:07:01.389
+Neue Zeilen gehören automatisch dazu, Filter sind sofort da, und Formeln sprechen die Spalten mit Namen an.
+
+80
+00:07:01.389 --> 00:07:10.957
+Außerdem kannst du Fehleingaben verhindern: Markiere die Spalte Region, geh zur Datenüberprüfung und erlaube nur Nord, Süd, Ost und West.
+
+81
+00:07:10.957 --> 00:07:15.637
+Ab jetzt kann sich niemand mehr eine fünfte Schreibweise ausdenken.
+
+82
+00:07:19.067 --> 00:07:26.751
+Pivot-Tabellen sind dein stärkstes Werkzeug, wenn du in Sekundenschnelle den Überblick über tausende Datensätze gewinnen willst.
+
+83
+00:07:26.751 --> 00:07:34.676
+In diesem Abschnitt schauen wir uns an, wie du Rohdaten flexibel anordnest, sinnvoll gruppierst und eigene Berechnungen integrierst.
+
+84
+00:07:34.676 --> 00:07:40.560
+Du erfährst außerdem, wie du externe Datenquellen anbindest und deine Auswertungen aktuell hältst.
+
+85
+00:07:40.560 --> 00:07:52.027
+Zum Schluss erwecken wir die Zahlen zum Leben: Mit Pivot-Charts, Datenschnitten und Zeitachsen baust du interaktive Dashboards, die komplexe Zusammenhänge auf einen Blick verständlich machen.
+
+86
+00:07:53.233 --> 00:07:55.861
+Ein Diagramm soll eine Frage beantworten.
+
+87
+00:07:55.861 --> 00:07:58.618
+Stell zuerst die Frage, dann wähl das Bild.
+
+88
+00:07:58.618 --> 00:08:00.797
+„Wer ist größer?“ verlangt Balken.
+
+89
+00:08:00.797 --> 00:08:03.745
+„Wie entwickelt es sich?“ verlangt eine Linie.
+
+90
+00:08:03.745 --> 00:08:08.360
+Für eine kleine Verlaufsgrafik direkt in einer Zelle gibt es Sparklines.
+
+91
+00:08:08.360 --> 00:08:13.745
+Jetzt du: Markiere deine Pivot-Auswertung je Region und füge ein Säulendiagramm ein.
+
+92
+00:08:13.745 --> 00:08:21.180
+Gib ihm eine Überschrift, die schon die Antwort enthält, etwa „Region Süd liegt vorn“, sofern die Zahlen das zeigen.
+
+93
+00:08:21.180 --> 00:08:27.333
+Und lösch alles, was nicht hilft: überflüssige Gitterlinien, Schatten, dreidimensionale Effekte.
+
+94
+00:08:30.767 --> 00:08:32.992
+Power Query ist deine Putzmaschine.
+
+95
+00:08:32.992 --> 00:08:38.458
+Du zeigst ihm einmal, wie die Daten gereinigt werden, und er merkt sich jeden Schritt.
+
+96
+00:08:38.458 --> 00:08:42.781
+Jetzt du: Wähle in deiner Tabelle „Daten“ und „Aus Tabelle/Bereich“.
+
+97
+00:08:42.781 --> 00:08:50.155
+Im neuen Fenster entfernst du Duplikate, schneidest Leerzeichen ab und vereinheitlichst die Schreibweise der Region.
+
+98
+00:08:50.155 --> 00:08:53.270
+Rechts entsteht dabei eine Liste deiner Schritte.
+
+99
+00:08:53.270 --> 00:08:54.986
+Dann „Schließen und laden“.
+
+100
+00:08:54.986 --> 00:09:02.932
+Kommt nächsten Monat eine neue Datei mit demselben Aufbau, klickst du auf Aktualisieren, und dieselbe Reinigung läuft erneut.
+
+101
+00:09:02.932 --> 00:09:04.967
+Das Original bleibt unverändert.
+
+102
+00:09:08.400 --> 00:09:13.844
+Ein Dashboard ist das Armaturenbrett deines Betriebs: wenige Anzeigen, sofort verständlich.
+
+103
+00:09:13.844 --> 00:09:15.938
+Plane auf Papier, bevor du klickst.
+
+104
+00:09:15.938 --> 00:09:18.810
+Welche drei Zahlen willst du jeden Montag sehen?
+
+105
+00:09:18.810 --> 00:09:21.561
+Wer schaut darauf, und was soll er danach tun?
+
+106
+00:09:21.561 --> 00:09:28.023
+Erst dann legst du ein neues Blatt an, setzt die drei Zahlen oben hin und darunter höchstens zwei Diagramme.
+
+107
+00:09:28.023 --> 00:09:33.227
+Mit Datenschnitten, das sind anklickbare Filterknöpfe, kann man nach Region umschalten.
+
+108
+00:09:33.227 --> 00:09:39.150
+Jetzt du: Füge deiner Pivot-Tabelle einen Datenschnitt für die Leistung hinzu und klick dich durch.
+
+109
+00:09:42.567 --> 00:09:45.961
+In diesem Modul steigen wir in die Excel-Automatisierung ein.
+
+110
+00:09:45.961 --> 00:09:52.973
+Du lernst die Entwicklungsumgebung kennen und siehst, wie du mit Makro-Aufzeichnungen wiederkehrende Aufgaben schnell abkürzt.
+
+111
+00:09:52.973 --> 00:10:01.098
+Anschließend schauen wir uns den Code dahinter an: Mit den Grundlagen von VBA, Variablen, Schleifen und Abfragen machst du deine Abläufe flexibel.
+
+112
+00:10:01.098 --> 00:10:06.607
+Zum Schluss erfährst du, wie du Eingaben abfragst und Fehler im Code gezielt aufspürst und behebst.
+
+113
+00:10:07.833 --> 00:10:11.836
+Wer weiter will, schreibt mit VBA eigene Funktionen und Eingabemasken.
+
+114
+00:10:11.836 --> 00:10:13.894
+Du musst das nicht auswendig lernen.
+
+115
+00:10:13.894 --> 00:10:19.211
+Beschreib deinem Assistenten genau, was du willst: „Ich habe eine Tabelle mit diesen Spalten.
+
+116
+00:10:19.211 --> 00:10:22.356
+Schreib ein Makro, das je Kunde ein neues Blatt anlegt.
+
+117
+00:10:22.356 --> 00:10:29.903
+Erkläre jede Zeile in einfachen Worten.“ Lies die Erklärung, teste an einer Kopie mit wenigen Zeilen und prüf das Ergebnis von Hand.
+
+118
+00:10:29.903 --> 00:10:34.534
+Bekommst du eine Fehlermeldung, gib sie zusammen mit der markierten Zeile zurück.
+
+119
+00:10:34.534 --> 00:10:37.793
+So lernst du nebenbei, ohne ein Lehrbuch durchzuarbeiten.
+
+120
+00:10:39.000 --> 00:10:43.939
+Neuere Excel-Versionen können mit einer Formel ganze Listen ausgeben.
+
+121
+00:10:43.939 --> 00:10:50.238
+FILTER zeigt passende Zeilen, SORTIEREN ordnet, EINDEUTIG liefert jeden Wert nur einmal.
+
+122
+00:10:50.238 --> 00:10:58.255
+Jetzt du: Schreib in eine freie Zelle =EINDEUTIG(C2:C62), und du erhältst deine Kundenliste ohne Wiederholungen.
+
+123
+00:10:58.255 --> 00:11:01.047
+Daneben: =SORTIEREN(EINDEUTIG(C2:C62)).
+
+124
+00:11:01.047 --> 00:11:08.706
+Falls Excel die Funktion nicht kennt, hast du eine ältere Version, dann hilft die Pivot-Tabelle als Ersatz.
+
+125
+00:11:08.706 --> 00:11:16.580
+Denk auch daran, wenn du Dateien weitergibst: Beim Empfänger müssen diese Funktionen ebenfalls vorhanden sein.
+
+126
+00:11:20.000 --> 00:11:22.918
+Jetzt wird es für Fortgeschrittene interessant.
+
+127
+00:11:22.918 --> 00:11:28.133
+Manchmal liegen Informationen in mehreren Listen: Rechnungen hier, Kundendaten dort.
+
+128
+00:11:28.133 --> 00:11:36.763
+Statt alles in eine riesige Tabelle zu kopieren, verbindet Power Pivot die Listen über ein gemeinsames Feld, zum Beispiel die Kundennummer.
+
+129
+00:11:36.763 --> 00:11:39.060
+Darauf rechnet die Formelsprache DAX.
+
+130
+00:11:39.060 --> 00:11:47.876
+Ob du das brauchst, merkst du an einem Symptom: Du schreibst ständig Nachschlageformeln, um Listen zusammenzuführen, und die Datei wird träge.
+
+131
+00:11:47.876 --> 00:11:51.415
+Solange das nicht passiert, bleib bei Tabellen und Pivot.
+
+132
+00:11:51.415 --> 00:11:55.450
+Power Pivot ist außerdem nicht in jeder Excel-Variante enthalten.
+
+133
+00:11:56.667 --> 00:11:57.626
+Was wäre, wenn?
+
+134
+00:11:57.626 --> 00:11:59.288
+Diese Frage ist Gold wert.
+
+135
+00:11:59.288 --> 00:12:05.937
+Die Zielwertsuche rechnet rückwärts: Wie viel Umsatz brauche ich, damit unten eine bestimmte Zahl steht?
+
+136
+00:12:05.937 --> 00:12:10.220
+Der Szenario-Manager speichert verschiedene Annahmen nebeneinander.
+
+137
+00:12:10.220 --> 00:12:15.078
+Jetzt du: Bau ein Mini-Modell mit Stundensatz, Stunden pro Monat und Kosten.
+
+138
+00:12:15.078 --> 00:12:17.316
+Unten rechnest du das Ergebnis aus.
+
+139
+00:12:17.316 --> 00:12:24.604
+Dann wähl „Daten“, „Was-wäre-wenn-Analyse“, „Zielwertsuche“ und frag nach dem Stundensatz für dein Wunschergebnis.
+
+140
+00:12:24.604 --> 00:12:29.527
+Du wirst staunen, wie klar ein Preisgespräch wird, wenn man diese Zahl kennt.
+
+141
+00:12:32.933 --> 00:12:37.408
+Ein Bericht, den man jeden Monat neu baut, wird irgendwann nicht mehr gebaut.
+
+142
+00:12:37.408 --> 00:12:40.662
+Bau ihn deshalb so, dass nur die Daten getauscht werden.
+
+143
+00:12:40.662 --> 00:12:46.880
+Die Rohdaten kommen auf ein eigenes Blatt, die Auswertung auf ein zweites, die Darstellung auf ein drittes.
+
+144
+00:12:46.880 --> 00:12:52.459
+Ampeln helfen beim Überblick, aber leg fest, ab wann etwas rot ist, und schreib die Grenze dazu.
+
+145
+00:12:52.459 --> 00:12:58.445
+Denk auch an den Ausdruck: Passt alles auf eine Seite, und erkennt man die Farben auch in Schwarz-Weiß?
+
+146
+00:12:58.445 --> 00:13:01.873
+Im Zweifel ergänzt du ein Wort oder Symbol neben der Farbe.
+
+147
+00:13:03.100 --> 00:13:07.705
+Python ist eine Programmiersprache, die bei Datenaufgaben sehr beliebt ist.
+
+148
+00:13:07.705 --> 00:13:13.538
+Damit lassen sich viele Dateien auf einmal verarbeiten oder ausgefeilte Auswertungen erstellen.
+
+149
+00:13:13.538 --> 00:13:18.021
+Ein typischer Fall: Aus dreißig Monatsdateien soll eine Übersicht werden.
+
+150
+00:13:18.021 --> 00:13:21.705
+Ein Assistent kann dir so ein Skript schreiben und erklären.
+
+151
+00:13:21.705 --> 00:13:26.985
+Bevor du es startest, lass dir sagen, welche Dateien es liest und welche es verändert.
+
+152
+00:13:26.985 --> 00:13:28.275
+Und teste mit Kopien.
+
+153
+00:13:28.275 --> 00:13:33.617
+In manchen Microsoft-365-Versionen lässt sich Python auch direkt in einer Zelle nutzen.
+
+154
+00:13:33.617 --> 00:13:39.450
+Frag vorher, ob das bei euch freigegeben ist, denn dabei werden Daten in der Cloud verarbeitet.
+
+155
+00:13:40.667 --> 00:13:43.370
+KI und Excel arbeiten auf drei Stufen zusammen.
+
+156
+00:13:43.370 --> 00:13:49.296
+Stufe eins, sofort nutzbar: Du beschreibst im Assistenten dein Problem und bekommst die Formel erklärt.
+
+157
+00:13:49.296 --> 00:13:55.509
+Stufe zwei: Ein eingebauter Helfer wie Copilot arbeitet direkt in der Datei, sofern eure Lizenz das enthält.
+
+158
+00:13:55.509 --> 00:14:00.283
+Stufe drei: Du verbindest Excel selbst über eine Schnittstelle mit einem KI-Dienst.
+
+159
+00:14:00.283 --> 00:14:05.001
+Die dritte Stufe kostet je nach Nutzung Geld und braucht einen geheimen Schlüssel.
+
+160
+00:14:05.001 --> 00:14:10.408
+Schreib diesen Schlüssel niemals in eine Zelle oder ins Makro einer Datei, die du weitergibst.
+
+161
+00:14:10.408 --> 00:14:12.767
+Für die meisten reicht Stufe eins völlig.
+
+162
+00:14:13.967 --> 00:14:19.944
+Office Scripts sind die modernere Art, Abläufe aufzuzeichnen, besonders für Excel im Browser.
+
+163
+00:14:19.944 --> 00:14:29.456
+Zusammen mit Power Automate kann daraus eine Kette werden: Eine Datei landet im Ordner, das Skript bereitet sie auf, und du bekommst eine Nachricht.
+
+164
+00:14:29.456 --> 00:14:37.425
+Ob dir das zur Verfügung steht, hängt von eurer Microsoft-365-Lizenz und den Einstellungen eurer IT ab, also frag kurz nach.
+
+165
+00:14:37.425 --> 00:14:42.695
+Und auch hier gilt: Erst den Ablauf von Hand sauber beherrschen, dann aufzeichnen.
+
+166
+00:14:42.695 --> 00:14:47.837
+Am Anfang lass dich nur benachrichtigen, statt automatisch etwas zu verschicken.
+
+167
+00:14:49.067 --> 00:14:51.108
+Daten müssen nicht abgetippt werden.
+
+168
+00:14:51.108 --> 00:14:56.722
+Power Query kann Tabellen von Webseiten oder aus Schnittstellen abholen, zum Beispiel Wechselkurse.
+
+169
+00:14:56.722 --> 00:14:58.423
+Zwei Dinge solltest du prüfen.
+
+170
+00:14:58.423 --> 00:15:00.238
+Darfst du diese Daten so nutzen?
+
+171
+00:15:00.238 --> 00:15:04.321
+Manche Anbieter verbieten das automatische Abrufen in ihren Bedingungen.
+
+172
+00:15:04.321 --> 00:15:06.986
+Und was passiert, wenn die Seite umgebaut wird?
+
+173
+00:15:06.986 --> 00:15:08.460
+Dann bricht deine Abfrage.
+
+174
+00:15:08.460 --> 00:15:13.847
+Schreib deshalb gut sichtbar dazu, woher die Zahlen stammen und wann sie zuletzt geholt wurden.
+
+175
+00:15:13.847 --> 00:15:17.817
+Eine alte Zahl, die aktuell aussieht, ist schlimmer als eine fehlende.
+
+176
+00:15:19.033 --> 00:15:24.483
+Du kannst eine Excel-Datei als einfache Datenquelle für eine kleine Anwendung verwenden.
+
+177
+00:15:24.483 --> 00:15:30.304
+Zum Ausprobieren ist das praktisch: Du testest eine Idee, ohne gleich eine Datenbank zu bauen.
+
+178
+00:15:30.304 --> 00:15:32.286
+Aber sei ehrlich zu den Grenzen.
+
+179
+00:15:32.286 --> 00:15:39.965
+Viele gleichzeitige Nutzer, Zugriffsrechte je Person und lückenlose Nachvollziehbarkeit sind nicht die Stärke einer Tabelle.
+
+180
+00:15:39.965 --> 00:15:48.264
+Sobald Kundendaten im Spiel sind oder der Betrieb davon abhängt, gehört das in eine richtige Datenbank oder eine fertige Fachsoftware.
+
+181
+00:15:48.264 --> 00:15:52.103
+Nimm Excel als Prototyp und plane den Umzug von Anfang an mit.
+
+182
+00:15:53.333 --> 00:15:57.188
+Ein gutes Dashboard lässt einen vom Großen ins Kleine klicken.
+
+183
+00:15:57.188 --> 00:16:03.158
+Oben steht der Gesamtumsatz, mit einem Klick die Region, mit dem nächsten die einzelne Rechnung.
+
+184
+00:16:03.158 --> 00:16:08.878
+In der Pivot-Tabelle geht das ganz einfach: Jetzt du, mach einen Doppelklick auf eine Summe.
+
+185
+00:16:08.878 --> 00:16:13.791
+Excel legt ein neues Blatt an mit genau den Zeilen, aus denen die Zahl besteht.
+
+186
+00:16:13.791 --> 00:16:16.091
+Das ist auch deine beste Prüfmethode.
+
+187
+00:16:16.091 --> 00:16:20.755
+Wenn jemand fragt „Woher kommt diese Zahl?“, zeigst du es in zwei Sekunden.
+
+188
+00:16:20.755 --> 00:16:24.423
+Schaltflächen und Auswahllisten kommen danach, als Komfort.
+
+189
+00:16:27.833 --> 00:16:32.311
+Liegen die Daten in einer echten Datenbank, kann Excel das Fenster dorthin sein.
+
+190
+00:16:32.311 --> 00:16:34.326
+Du liest sie ab und wertest sie aus.
+
+191
+00:16:34.326 --> 00:16:40.707
+Beim Schreiben, Ändern und Löschen wird es heikel: Ein falscher Filter, und hundert Datensätze sind überschrieben.
+
+192
+00:16:40.707 --> 00:16:43.954
+Lass dir deshalb zunächst ausschließlich Leserechte geben.
+
+193
+00:16:43.954 --> 00:16:46.808
+Das ist keine Schikane der IT, sondern dein Schutz.
+
+194
+00:16:46.808 --> 00:16:53.133
+Wenn später wirklich aus Excel zurückgeschrieben werden soll, braucht es Prüfungen, Protokoll und eine Sicherung.
+
+195
+00:16:53.133 --> 00:16:57.443
+Das ist dann ein kleines Softwareprojekt und sollte auch so behandelt werden.
+
+196
+00:16:58.667 --> 00:17:02.989
+Add-ins sind Erweiterungen, die neue Knöpfe und Funktionen in Excel bringen.
+
+197
+00:17:02.989 --> 00:17:08.221
+Sie werden mit Webtechniken gebaut, also genau mit dem, was du im Coding-Modul kennenlernst.
+
+198
+00:17:08.221 --> 00:17:17.491
+Für dich als Anwender ist vor allem die Gegenrichtung wichtig: Bevor du ein fremdes Add-in installierst, lies, worauf es zugreifen darf und wohin es Daten schickt.
+
+199
+00:17:17.491 --> 00:17:21.073
+Ein Add-in kann unter Umständen deine ganze Arbeitsmappe lesen.
+
+200
+00:17:21.073 --> 00:17:26.647
+Nimm nur, was du wirklich brauchst, aus vertrauenswürdiger Quelle, und in Firmen nur mit Freigabe.
+
+201
+00:17:27.867 --> 00:17:30.795
+Große Dateien werden langsam und fehleranfällig.
+
+202
+00:17:30.795 --> 00:17:32.259
+So hältst du sie gesund.
+
+203
+00:17:32.259 --> 00:17:37.077
+Formatiere nur den Bereich, den du nutzt, nicht ganze Spalten mit allen Farben.
+
+204
+00:17:37.077 --> 00:17:39.761
+Trenne Eingaben, Rechnungen und Darstellung.
+
+205
+00:17:39.761 --> 00:17:45.739
+Baue Kontrollsummen ein, zum Beispiel: Stimmt die Summe der Regionen mit dem Gesamtbetrag überein?
+
+206
+00:17:45.739 --> 00:17:48.423
+Wenn nicht, soll eine Zelle deutlich warnen.
+
+207
+00:17:48.423 --> 00:17:54.828
+Und schreib auf ein erstes Blatt drei Sätze: Wofür ist die Datei, woher kommen die Daten, wer pflegt sie.
+
+208
+00:17:54.828 --> 00:17:58.427
+Deine Vertretung wird dir im Urlaub nicht schreiben müssen.
+
+209
+00:17:59.633 --> 00:18:02.234
+Auch eine Tabelle ist ein kleines Projekt.
+
+210
+00:18:02.234 --> 00:18:06.010
+Frag zuerst, welche Entscheidung damit getroffen werden soll.
+
+211
+00:18:06.010 --> 00:18:09.663
+Dann skizziere auf Papier, was rein muss und was rauskommt.
+
+212
+00:18:09.663 --> 00:18:14.864
+Bau eine erste, grobe Version und zeig sie früh der Person, die damit arbeiten wird.
+
+213
+00:18:14.864 --> 00:18:18.022
+Fast immer fehlt etwas, oder etwas ist überflüssig.
+
+214
+00:18:18.022 --> 00:18:22.851
+Teste mit Randfällen: ein leerer Monat, ein negativer Betrag, ein neuer Kunde.
+
+215
+00:18:22.851 --> 00:18:24.646
+Und dokumentiere zum Schluss.
+
+216
+00:18:24.646 --> 00:18:31.023
+Wer diese Reihenfolge einhält, baut weniger um und wird seltener mit „Das stimmt doch nicht“ angerufen.
+
+217
+00:18:32.233 --> 00:18:35.716
+Irgendwann wird aus deiner Datei eine Datei für viele.
+
+218
+00:18:35.716 --> 00:18:37.650
+Dann ändern sich die Probleme.
+
+219
+00:18:37.650 --> 00:18:44.808
+Zwei Personen arbeiten an verschiedenen Kopien, niemand weiß, welche gilt, und jemand überschreibt eine Formel.
+
+220
+00:18:44.808 --> 00:18:54.094
+Gegenmittel: ein einziger Speicherort, gemeinsames Bearbeiten statt Versand per Mail, geschützte Formelbereiche und eine verantwortliche Person.
+
+221
+00:18:54.094 --> 00:18:58.672
+Frag außerdem die Kolleginnen und Kollegen, was sie an der Datei stört.
+
+222
+00:18:58.672 --> 00:19:04.153
+Die beste Lösung nützt nichts, wenn nebenher heimlich eine eigene Liste geführt wird.
+
+223
+00:19:05.367 --> 00:19:09.534
+Kurz zurück an den Anfang, als Nachschlagehilfe für alle, die neu sind.
+
+224
+00:19:09.534 --> 00:19:15.521
+Wenn du etwas suchst, hilft oft das Suchfeld oben: Tipp ein, was du tun willst, etwa „Zeile fixieren“.
+
+225
+00:19:15.521 --> 00:19:22.506
+Unten rechts in der Statusleiste siehst du bei markierten Zahlen sofort Summe, Mittelwert und Anzahl, ganz ohne Formel.
+
+226
+00:19:22.506 --> 00:19:25.617
+Jetzt du: Markiere fünf Umsätze und schau nach unten.
+
+227
+00:19:25.617 --> 00:19:31.252
+Und die Bearbeitungsleiste zeigt dir, ob in einer Zelle eine feste Zahl oder eine Formel steckt.
+
+228
+00:19:31.252 --> 00:19:34.187
+Bei fremden Dateien lohnt sich dieser Blick immer.
+
+229
+00:19:37.600 --> 00:19:40.672
+Bedingte Formatierung macht Tabellen sofort lesbar.
+
+230
+00:19:40.672 --> 00:19:44.949
+Mit Farbskalen erkennst du Trends oder Ausreißer wie auf einer Heatmap.
+
+231
+00:19:44.949 --> 00:19:52.358
+Datenbalken verwandeln deine Zellen direkt in kompakte Balkendiagramme, sodass Größenverhältnisse sofort ins Auge springen.
+
+232
+00:19:52.358 --> 00:19:57.178
+Für Kennzahlen und Statusberichte eignen sich Symbolsätze wie klassische Ampeln.
+
+233
+00:19:57.178 --> 00:20:01.876
+Und für spezielle Anforderungen baust du dir einfach eigene Regeln per Formel.
+
+234
+00:20:01.876 --> 00:20:07.900
+Nutze diese Werkzeuge aber dosiert: Wenn alles bunt leuchtet, sticht am Ende gar nichts mehr hervor.
+
+235
+00:20:09.133 --> 00:20:15.191
+WENN ist die Entscheidung in deiner Tabelle: Wenn etwas zutrifft, dann dies, sonst das.
+
+236
+00:20:15.191 --> 00:20:20.830
+Jetzt du: Ergänze neben dem Umsatz eine Spalte mit =WENN(G2>=500;"groß";"klein").
+
+237
+00:20:20.830 --> 00:20:25.634
+Zieh die Formel nach unten, in einer Tabelle passiert das von allein.
+
+238
+00:20:25.634 --> 00:20:30.508
+Bei mehr als zwei oder drei Stufen wird Verschachteln unübersichtlich.
+
+239
+00:20:30.508 --> 00:20:37.122
+Dann ist WENNS angenehmer, oder du legst eine kleine Staffeltabelle an und schlägst darin nach.
+
+240
+00:20:37.122 --> 00:20:44.293
+Das hat einen großen Vorteil: Ändern sich die Grenzen, änderst du eine Zelle und nicht zwanzig Formeln.
+
+241
+00:20:47.700 --> 00:20:49.694
+Tabelle oder normaler Bereich?
+
+242
+00:20:49.694 --> 00:20:52.885
+Für Listen, die wachsen, fast immer die Tabelle.
+
+243
+00:20:52.885 --> 00:20:59.267
+Sie nimmt neue Zeilen mit, und eine Formel wie =SUMME(Tabelle1[Umsatz]) liest sich wie ein Satz.
+
+244
+00:20:59.267 --> 00:21:04.851
+Für ein frei gestaltetes Formular oder ein Deckblatt ist der normale Bereich besser.
+
+245
+00:21:04.851 --> 00:21:12.229
+Jetzt du: Klick in deine Tabelle, schau im Tabellenentwurf nach ihrem Namen und benenne sie in „Rechnungen“ um.
+
+246
+00:21:12.229 --> 00:21:16.949
+Ab sofort heißen deine Formeln zum Beispiel =SUMME(Rechnungen[Umsatz]).
+
+247
+00:21:16.949 --> 00:21:21.270
+Wer die Datei später öffnet, versteht sofort, was gerechnet wird.
+
+248
+00:21:24.700 --> 00:21:26.144
+Welches Diagramm wann?
+
+249
+00:21:26.144 --> 00:21:30.212
+Balken, wenn du Dinge vergleichst, besonders bei langen Namen.
+
+250
+00:21:30.212 --> 00:21:33.362
+Linie, wenn sich etwas über die Zeit entwickelt.
+
+251
+00:21:33.362 --> 00:21:40.514
+Kreis nur für Anteile an einem Ganzen und nur mit wenigen Stücken, sonst kann niemand die Winkel vergleichen.
+
+252
+00:21:40.514 --> 00:21:47.470
+Punktwolke, wenn du wissen willst, ob zwei Größen zusammenhängen, etwa Auftragsgröße und Bearbeitungszeit.
+
+253
+00:21:47.470 --> 00:21:50.292
+Vorsicht: Zusammenhang heißt nicht Ursache.
+
+254
+00:21:50.292 --> 00:21:53.442
+Und fang die Achse bei Balken immer bei null an.
+
+255
+00:21:53.442 --> 00:21:59.610
+Sonst sieht ein kleiner Unterschied riesig aus, und dein Publikum fühlt sich später getäuscht.
+
+256
+00:22:00.833 --> 00:22:05.719
+Noch einmal Power Query, jetzt mit dem großen Bild: verbinden, umformen, laden.
+
+257
+00:22:05.719 --> 00:22:08.008
+Der Gewinn entsteht beim zweiten Mal.
+
+258
+00:22:08.008 --> 00:22:12.646
+Stell dir vor, du bekommst jeden Monat einen Export aus deiner Buchhaltung.
+
+259
+00:22:12.646 --> 00:22:19.944
+Du legst die Datei in denselben Ordner, klickst auf Aktualisieren, und Reinigung, Auswertung und Diagramm ziehen nach.
+
+260
+00:22:19.944 --> 00:22:23.902
+Damit das klappt, müssen Spaltennamen und Aufbau gleich bleiben.
+
+261
+00:22:23.902 --> 00:22:30.891
+Ändert der Lieferant der Daten etwas, meldet Power Query einen Fehler an genau dem Schritt, der nicht mehr passt.
+
+262
+00:22:30.891 --> 00:22:32.313
+Dort schaust du zuerst.
+
+263
+00:22:33.533 --> 00:22:36.708
+Gestalte für den Menschen, der auf den Bericht schaut.
+
+264
+00:22:36.708 --> 00:22:40.411
+Eine Chefin will in zehn Sekunden wissen, ob alles im Plan ist.
+
+265
+00:22:40.411 --> 00:22:43.645
+Ein Sachbearbeiter braucht die Liste der offenen Fälle.
+
+266
+00:22:43.645 --> 00:22:45.820
+Das sind zwei verschiedene Ansichten.
+
+267
+00:22:45.820 --> 00:22:50.111
+Stell jede Zahl neben etwas zum Vergleichen: Ziel, Vormonat oder Vorjahr.
+
+268
+00:22:50.111 --> 00:22:51.816
+Eine Zahl allein sagt nichts.
+
+269
+00:22:51.816 --> 00:22:57.989
+Und mach den Fünf-Sekunden-Test: Zeig das Blatt jemandem, deck es wieder ab und frag, was er gesehen hat.
+
+270
+00:22:57.989 --> 00:23:01.633
+Kommt nicht deine Hauptaussage zurück, ist noch zu viel drauf.
+
+271
+00:23:02.867 --> 00:23:04.746
+Zwei Wege zum Automatisieren.
+
+272
+00:23:04.746 --> 00:23:11.810
+VBA ist der erfahrene Klassiker für Excel auf dem Schreibtischrechner, mit sehr viel Material und Beispielen.
+
+273
+00:23:11.810 --> 00:23:19.329
+Office Scripts ist auf Excel im Web und die Microsoft-Cloud ausgerichtet und spielt gut mit Power Automate zusammen.
+
+274
+00:23:19.329 --> 00:23:24.902
+Frag nicht, was moderner ist, sondern wo eure Dateien liegen und wer sie pflegen soll.
+
+275
+00:23:24.902 --> 00:23:28.791
+Arbeitet ihr lokal und habt ihr schon Makros, bleib bei VBA.
+
+276
+00:23:28.791 --> 00:23:35.337
+Liegt alles in der Cloud und soll etwas ohne geöffnetes Programm laufen, schau dir Office Scripts an.
+
+277
+00:23:36.567 --> 00:23:42.249
+Ein Datenmodell ist wie ein gut sortiertes Regal: Jede Sache steht an genau einem Platz.
+
+278
+00:23:42.249 --> 00:23:47.738
+Kunden in einer Tabelle, Rechnungen in einer anderen, verbunden über eine Kennnummer.
+
+279
+00:23:47.738 --> 00:23:50.838
+Ändert sich eine Adresse, änderst du sie einmal.
+
+280
+00:23:50.838 --> 00:23:56.779
+Die typischen Stolpersteine sind doppelte Schlüssel und Tippfehler in der Verbindungsspalte.
+
+281
+00:23:56.779 --> 00:24:02.203
+Prüf vor dem Verbinden, ob jede Kundennummer in der Kundenliste nur einmal vorkommt.
+
+282
+00:24:02.203 --> 00:24:07.692
+Ist das nicht so, liefert die Auswertung falsche Summen, und zwar ohne Fehlermeldung.
+
+283
+00:24:07.692 --> 00:24:11.567
+Deshalb immer eine Kontrollsumme gegen die Rohdaten rechnen.
+
+284
+00:24:12.767 --> 00:24:18.519
+Mit dynamischen Arrays verabschiedest du dich von unzähligen Hilfsspalten und starren Formeln.
+
+285
+00:24:18.519 --> 00:24:24.578
+Eine einzige Eingabe genügt: Das Ergebnis breitet sich ganz von allein über benachbarte Zellen aus.
+
+286
+00:24:24.578 --> 00:24:34.737
+Ob du Daten filterst, sortierst oder Dubletten bereinigst – deine Tabellen bleiben schlank, reagieren flexibel auf Änderungen und lassen sich viel leichter verwalten.
+
+287
+00:24:35.967 --> 00:24:38.631
+DAX sieht aus wie Excel, denkt aber anders.
+
+288
+00:24:38.631 --> 00:24:46.438
+Du rechnest nicht mit einzelnen Zellen, sondern mit ganzen Spalten, und das Ergebnis hängt davon ab, was gerade gefiltert ist.
+
+289
+00:24:46.438 --> 00:24:52.758
+Eine Kennzahl wie „Gesamtumsatz“ zeigt in der Zeile Nord den Umsatz Nord und in der Gesamtzeile alles.
+
+290
+00:24:52.758 --> 00:24:54.369
+Das ist der Filterkontext.
+
+291
+00:24:54.369 --> 00:24:57.467
+Du musst das nicht beim ersten Hören durchdringen.
+
+292
+00:24:57.467 --> 00:25:05.274
+Wenn du es brauchst, bau eine einzige Kennzahl, kontrolliere sie gegen eine gewöhnliche Pivot-Summe und erst dann die nächste.
+
+293
+00:25:05.274 --> 00:25:06.947
+So merkst du Fehler sofort.
+
+294
+00:25:08.167 --> 00:25:15.371
+Das Zusammenspiel mit Python läuft als Kreis: Daten raus aus Excel, in Python rechnen oder zeichnen, Ergebnis zurück.
+
+295
+00:25:15.371 --> 00:25:23.252
+Sinnvoll ist das, wenn Excel an Grenzen kommt, etwa bei sehr vielen Zeilen oder wiederkehrenden Auswertungen über viele Dateien.
+
+296
+00:25:23.252 --> 00:25:30.826
+Lass dir das Skript so schreiben, dass es die Ausgangsdatei nie überschreibt, sondern eine neue mit Datum im Namen erzeugt.
+
+297
+00:25:30.826 --> 00:25:32.797
+Dann kannst du jederzeit zurück.
+
+298
+00:25:32.797 --> 00:25:39.447
+Und heb das Skript zusammen mit einer kurzen Beschreibung auf, sonst ist es in einem halben Jahr ein Rätsel.
+
+299
+00:25:40.667 --> 00:25:43.339
+Was kann KI dir in Excel wirklich abnehmen?
+
+300
+00:25:43.339 --> 00:25:50.983
+Formeln aus normalem Deutsch erzeugen, Formeln erklären, Texte in Spalten zusammenfassen und auf Ungereimtheiten hinweisen.
+
+301
+00:25:50.983 --> 00:25:58.129
+Die gute Anweisung nennt immer die Spalten: „Meine Tabelle heißt Rechnungen mit Datum, Region, Leistung und Umsatz.
+
+302
+00:25:58.129 --> 00:26:01.298
+Ich will den Umsatz je Leistung im zweiten Quartal.
+
+303
+00:26:01.298 --> 00:26:09.874
+Gib mir die Formel für deutsches Excel und erkläre sie.“ Danach prüfst du an einem kleinen Ausschnitt, den du von Hand nachrechnen kannst.
+
+304
+00:26:09.874 --> 00:26:14.287
+Und lade keine echten Kundendaten hoch, wenn das nicht freigegeben ist.
+
+305
+00:26:14.287 --> 00:26:17.767
+Spaltennamen und erfundene Beispielzeilen reichen meist.
+
+306
+00:26:19.000 --> 00:26:24.855
+No-Code-Dienste machen aus einer Liste kleine Anwendungen oder Abläufe, ohne dass du programmierst.
+
+307
+00:26:24.855 --> 00:26:32.070
+Beispiel: Ein Mitarbeiter füllt unterwegs ein Formular aus, eine neue Zeile entsteht, und das Büro bekommt eine Nachricht.
+
+308
+00:26:32.070 --> 00:26:36.209
+Überleg bei jeder Verbindung, in welche Richtung Daten fließen sollen.
+
+309
+00:26:36.209 --> 00:26:37.747
+Eine Richtung ist einfach.
+
+310
+00:26:37.747 --> 00:26:43.129
+Beide Richtungen gleichzeitig sind fehleranfällig, weil zwei Seiten dasselbe ändern können.
+
+311
+00:26:43.129 --> 00:26:44.193
+Fang mit einer an.
+
+312
+00:26:44.193 --> 00:26:49.220
+Und prüf, wo der Dienst die Daten verarbeitet und was er bei vielen Vorgängen kostet.
+
+313
+00:26:50.433 --> 00:26:54.903
+Mit Szenarien schaust du in mögliche Zukünfte, nicht in die eine wahre.
+
+314
+00:26:54.903 --> 00:26:58.302
+Leg drei Spalten an: vorsichtig, normal, optimistisch.
+
+315
+00:26:58.302 --> 00:27:04.282
+Für jede trägst du dieselben Annahmen ein, etwa Anzahl Aufträge, Durchschnittspreis und Kosten.
+
+316
+00:27:04.282 --> 00:27:06.359
+Unten rechnet Excel das Ergebnis.
+
+317
+00:27:06.359 --> 00:27:11.646
+Der Wert liegt im Gespräch darüber: Was tun wir, wenn der vorsichtige Fall eintritt?
+
+318
+00:27:11.646 --> 00:27:13.472
+Ab welchem Punkt wird es eng?
+
+319
+00:27:13.472 --> 00:27:18.508
+Schreib die Annahmen sichtbar dazu, damit niemand die Zahlen für Messwerte hält.
+
+320
+00:27:18.508 --> 00:27:23.543
+Jetzt du: Erweitere dein Mini-Modell aus der Zielwertsuche auf diese drei Fälle.
+
+321
+00:27:26.967 --> 00:27:28.703
+Sicherheit in Excel hat Stufen.
+
+322
+00:27:28.703 --> 00:27:33.126
+Ein Blattschutz verhindert, dass jemand versehentlich eine Formel überschreibt.
+
+323
+00:27:33.126 --> 00:27:34.470
+Er ist aber kein Tresor.
+
+324
+00:27:34.470 --> 00:27:38.782
+Ausgeblendete Spalten sind gar kein Schutz, jeder kann sie wieder einblenden.
+
+325
+00:27:38.782 --> 00:27:48.413
+Sensible Dateien verschlüsselst du mit einem Kennwort zum Öffnen, und noch besser regelst du den Zugriff über den Speicherort, sodass nur Berechtigte überhaupt herankommen.
+
+326
+00:27:48.413 --> 00:27:52.501
+Frag dich vor jedem Versand: Braucht der Empfänger wirklich alle Spalten?
+
+327
+00:27:52.501 --> 00:27:54.797
+Oft reicht eine Kopie nur mit den Summen.
+
+328
+00:27:56.000 --> 00:27:58.469
+Wird deine Datei zäh, such die Bremsen.
+
+329
+00:27:58.469 --> 00:28:07.460
+Funktionen wie HEUTE oder INDIREKT rechnen bei jeder Änderung neu, setz sie sparsam ein, etwa einmal in einer Zelle, auf die andere verweisen.
+
+330
+00:28:07.460 --> 00:28:12.208
+Ganze Spalten in komplizierten Formeln anzusprechen, kostet ebenfalls Zeit.
+
+331
+00:28:12.208 --> 00:28:19.426
+Und eine Hilfsspalte ist keine Schande: Oft ist sie schneller und vor allem verständlicher als eine Monsterformel.
+
+332
+00:28:19.426 --> 00:28:27.720
+Jetzt du: Frag deinen Assistenten mit einer deiner Formeln: „Wie mache ich das einfacher und schneller, und was ändert sich dabei?“
+
+333
+00:28:31.133 --> 00:28:36.305
+Und damit schließt sich der Kreis: saubere Tabelle, Analyse, verständlicher Bericht.
+
+334
+00:28:36.305 --> 00:28:44.062
+Deine Abschlussaufgabe: Nimm die Übungsdatei, beseitige die vier Fehler, die darin versteckt sind, und beantworte drei Fragen.
+
+335
+00:28:44.062 --> 00:28:46.525
+Welche Region bringt den meisten Umsatz?
+
+336
+00:28:46.525 --> 00:28:47.510
+Welche Leistung?
+
+337
+00:28:47.510 --> 00:28:48.618
+Und welcher Kunde?
+
+338
+00:28:48.618 --> 00:28:53.851
+Stell alles auf ein Blatt mit einem Diagramm und einem Satz, was du daraus ableitest.
+
+339
+00:28:53.851 --> 00:28:58.099
+Danach wiederholst du dasselbe mit einer eigenen, unkritischen Liste.
+
+340
+00:28:58.099 --> 00:29:05.363
+Wenn du das geschafft hast, kannst du mehr mit Excel als gestern, und du weißt, wen du bei der nächsten Formel fragst.

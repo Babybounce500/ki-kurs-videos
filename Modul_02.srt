@@ -1,0 +1,1311 @@
+1
+00:00:00,400 --> 00:00:05,338
+Willkommen zu dem Modul, das deinen Alltag wahrscheinlich am schnellsten verändert.
+
+2
+00:00:05,338 --> 00:00:13,905
+Vielleicht hast du schon einmal eine Frage in den Assistenten getippt, eine lauwarme Antwort bekommen und gedacht: Na ja, so toll ist das nicht.
+
+3
+00:00:13,905 --> 00:00:17,177
+Meistens lag das nicht am Werkzeug, sondern am Auftrag.
+
+4
+00:00:17,177 --> 00:00:19,973
+Stell dir eine neue Kollegin am ersten Tag vor.
+
+5
+00:00:19,973 --> 00:00:23,721
+Sagst du nur „Schreib mal dem Kunden“, bekommst du irgendetwas.
+
+6
+00:00:23,721 --> 00:00:27,171
+Erklärst du, worum es geht, bekommst du etwas Brauchbares.
+
+7
+00:00:27,171 --> 00:00:29,372
+Genau dieses Erklären üben wir jetzt.
+
+8
+00:00:29,372 --> 00:00:33,120
+Halte ein Gesprächsfenster bereit, du wirst viel selbst tippen.
+
+9
+00:00:33,120 --> 00:00:36,809
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+10
+00:00:36,809 --> 00:00:44,007
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 2 hinein, oder nimm die Übungen einzeln.
+
+11
+00:00:44,007 --> 00:00:47,220
+Bei jeder Übung hältst du das Video an und machst mit.
+
+12
+00:00:50,633 --> 00:00:52,312
+Wir gehen in drei Stufen vor.
+
+13
+00:00:52,312 --> 00:00:59,955
+Zuerst verstehst du etwas besser, was im Hintergrund passiert, damit du weißt, warum manche Aufträge funktionieren und andere nicht.
+
+14
+00:00:59,955 --> 00:01:03,487
+Dann lernst du Techniken, mit denen Antworten genauer werden.
+
+15
+00:01:03,487 --> 00:01:09,508
+Und schließlich steuerst du Ton, Form und lange Texte und baust dir Vorlagen, die du immer wieder nutzt.
+
+16
+00:01:09,508 --> 00:01:17,383
+Mein Vorschlag: Such dir jetzt eine echte Aufgabe aus deiner Woche, eine Mail, die dir schwerfällt, oder einen Text, den du aufschiebst.
+
+17
+00:01:17,383 --> 00:01:20,393
+An dieser Aufgabe probierst du alles aus, was kommt.
+
+18
+00:01:21,600 --> 00:01:22,668
+Kurz zurückgeschaut.
+
+19
+00:01:22,668 --> 00:01:31,583
+Du weißt, dass ein Sprachmodell Texte erzeugt, indem es Passendes fortschreibt, dass es überzeugend irren kann und dass Personendaten nicht leichtfertig hineingehören.
+
+20
+00:01:31,583 --> 00:01:36,441
+Du hast erste Fragen gestellt und gesehen, dass die Antwort stark von deiner Frage abhängt.
+
+21
+00:01:36,441 --> 00:01:41,673
+Falls du das erste Modul übersprungen hast, hol wenigstens die Daten-Ampel nach, sie schützt dich.
+
+22
+00:01:41,673 --> 00:01:46,798
+Frag dich jetzt: Was hat bei deinen ersten Versuchen gut geklappt, und wo hast du dich geärgert?
+
+23
+00:01:46,798 --> 00:01:48,880
+Den Ärger nehmen wir heute auseinander.
+
+24
+00:01:50,100 --> 00:01:53,582
+Mit einfachen Prompts kommst du schnell an erste Antworten.
+
+25
+00:01:53,582 --> 00:01:58,126
+Sobald deine Aufgaben aber anspruchsvoller werden, stößt du damit an Grenzen.
+
+26
+00:01:58,126 --> 00:02:06,743
+Fortgeschrittene Techniken helfen dir, komplexe Sachverhalte präzise auf den Punkt zu bringen und verlässlich die gleiche hohe Qualität abzurufen.
+
+27
+00:02:06,743 --> 00:02:12,999
+Statt dich durch endloses Nachfragen aufzuhalten, steuerst du die KI gezielt durch umfangreiche Workflows.
+
+28
+00:02:12,999 --> 00:02:17,720
+So sparst du wertvolle Zeit und machst deine Arbeitsabläufe spürbar produktiver.
+
+29
+00:02:18,933 --> 00:02:21,632
+Ein Blick unter die Haube, ganz ohne Mathematik.
+
+30
+00:02:21,632 --> 00:02:26,522
+Das Modell schreibt Stück für Stück und wählt jeweils eine wahrscheinliche Fortsetzung.
+
+31
+00:02:26,522 --> 00:02:32,930
+Daraus folgt etwas Praktisches: Je mehr passende Informationen du gibst, desto passender wird das Wahrscheinliche.
+
+32
+00:02:32,930 --> 00:02:36,640
+Wenn du nur „Angebot“ sagst, bekommst du ein Durchschnittsangebot.
+
+33
+00:02:36,640 --> 00:02:49,063
+Einstellungen für Zufälligkeit und Länge gibt es vor allem für Entwickler, im normalen Chatfenster steuerst du das mit Worten: „Höchstens acht Sätze, nüchtern, keine Ausschmückungen.“ Probier das gleich an deiner Aufgabe.
+
+34
+00:02:50,267 --> 00:02:52,748
+Ein starker Auftrag hat Schichten.
+
+35
+00:02:52,748 --> 00:02:56,689
+Erstens der Hintergrund: Wer bist du, für wen ist das?
+
+36
+00:02:56,689 --> 00:03:00,265
+Zweitens die Anweisung: Was genau soll entstehen?
+
+37
+00:03:00,265 --> 00:03:03,184
+Drittens ein Beispiel, wie gut aussieht.
+
+38
+00:03:03,184 --> 00:03:10,847
+Dazu kannst du eine Rolle geben, etwa „Du bist eine erfahrene Kundenberaterin in einem Handwerksbetrieb“.
+
+39
+00:03:10,847 --> 00:03:13,474
+Die Rolle ersetzt aber keine Fakten.
+
+40
+00:03:13,474 --> 00:03:16,831
+Sie bestimmt eher den Blickwinkel und den Ton.
+
+41
+00:03:16,831 --> 00:03:22,962
+Jetzt du: Schreib deinen Auftrag in drei Absätzen, Hintergrund, Anweisung, Beispiel.
+
+42
+00:03:22,962 --> 00:03:26,757
+Vergleiche die Antwort mit der auf deinen Einzeiler.
+
+43
+00:03:30,167 --> 00:03:34,291
+Der erste Wurf ist selten der beste, und das ist völlig normal.
+
+44
+00:03:34,291 --> 00:03:38,873
+Arbeite in einer Schleife: fragen, lesen, gezielt ändern, noch einmal.
+
+45
+00:03:38,873 --> 00:03:40,903
+Das Wort „gezielt“ ist wichtig.
+
+46
+00:03:40,903 --> 00:03:42,801
+„Mach das besser“ hilft kaum.
+
+47
+00:03:42,801 --> 00:03:49,478
+„Der Einstieg ist zu förmlich, die Mitte wiederholt sich, nenne den Termin im ersten Satz“ hilft sehr.
+
+48
+00:03:49,478 --> 00:03:56,221
+Probier es aus: Gib drei solche Rückmeldungen nacheinander und beobachte, wie der Text sich entwickelt.
+
+49
+00:03:56,221 --> 00:04:03,357
+Wenn er sich nach einigen Runden im Kreis dreht, starte frisch und pack alles Gelernte in den ersten Auftrag.
+
+50
+00:04:06,767 --> 00:04:09,154
+Ein Gespräch ist mehr als eine Frage.
+
+51
+00:04:09,154 --> 00:04:16,058
+Du kannst nachhaken: „Was meinst du mit dem dritten Punkt?“, „Gib mir ein Beispiel aus einem Friseursalon“.
+
+52
+00:04:16,058 --> 00:04:19,220
+Bei langen Gesprächen verliert sich aber manches.
+
+53
+00:04:19,220 --> 00:04:25,543
+Deshalb zwischendurch: „Fass zusammen, was wir bisher festgelegt haben.“ Lies die Zusammenfassung.
+
+54
+00:04:25,543 --> 00:04:31,802
+Stimmt etwas nicht, korrigierst du es sofort, bevor es sich durch alle folgenden Antworten zieht.
+
+55
+00:04:31,802 --> 00:04:37,867
+Diese kleine Gewohnheit erspart dir viel Frust, besonders bei Angeboten, Konzepten und Plänen.
+
+56
+00:04:39,067 --> 00:04:52,410
+Bei kniffligen Aufgaben kannst du verlangen, dass das Vorgehen sichtbar wird: „Nenne zuerst deine Annahmen, dann die Schritte, dann das Ergebnis.“ Neuere Modelle denken oft ohnehin mehrstufig, du musst also keine Zauberformel aufsagen.
+
+57
+00:04:52,410 --> 00:04:56,327
+Nützlich ist die Offenlegung für dich: Du entdeckst falsche Annahmen.
+
+58
+00:04:56,327 --> 00:05:00,983
+Vielleicht rechnet das Modell mit neunzehn Prozent, obwohl dein Fall anders liegt.
+
+59
+00:05:00,983 --> 00:05:03,368
+Nimm die Begründung aber nicht als Beweis.
+
+60
+00:05:03,368 --> 00:05:06,207
+Auch eine schön erklärte Antwort kann falsch sein.
+
+61
+00:05:06,207 --> 00:05:07,797
+Prüfen bleibt deine Aufgabe.
+
+62
+00:05:09,000 --> 00:05:10,642
+Wo lohnt sich gutes Fragen?
+
+63
+00:05:10,642 --> 00:05:12,224
+Überall, wo Text entsteht.
+
+64
+00:05:12,224 --> 00:05:18,306
+Antworten an Kunden, Entwürfe für Beiträge, Erklärungen für neue Mitarbeiter, Ideen für eine Aktion.
+
+65
+00:05:18,306 --> 00:05:23,475
+Such dir von diesen vier Feldern eines aus, in dem du diese Woche echten Bedarf hast.
+
+66
+00:05:23,475 --> 00:05:24,084
+Nur eines.
+
+67
+00:05:24,084 --> 00:05:27,550
+Wer alles gleichzeitig ausprobiert, lernt nichts richtig.
+
+68
+00:05:27,550 --> 00:05:30,713
+Schreib daneben, wie lange die Aufgabe heute dauert.
+
+69
+00:05:30,713 --> 00:05:35,518
+In zwei Wochen vergleichst du, inklusive der Zeit, die du fürs Prüfen brauchst.
+
+70
+00:05:35,518 --> 00:05:37,890
+So merkst du ehrlich, ob es sich lohnt.
+
+71
+00:05:39,100 --> 00:05:45,963
+Ein Prompt ist schlicht das, was du dem Modell gibst: eine Frage, eine Anweisung, auch ein eingefügter Text oder ein Foto.
+
+72
+00:05:45,963 --> 00:05:49,451
+Vergiss das Wort, wenn es dich abschreckt, und denk „Auftrag“.
+
+73
+00:05:49,451 --> 00:05:55,190
+Der Unterschied zum Suchfeld: Dort tippst du Stichwörter, hier darfst du reden wie mit einem Menschen.
+
+74
+00:05:55,190 --> 00:05:58,846
+Schreib ruhig ganze Sätze, erklär dich, sag, wovor du Sorge hast.
+
+75
+00:05:58,846 --> 00:06:06,610
+„Ich muss eine Preiserhöhung mitteilen und will niemanden verärgern“ ist ein hervorragender Anfang, viel besser als „Brief Preiserhöhung“.
+
+76
+00:06:07,833 --> 00:06:11,933
+Drei einfache Grundaufträge, mit denen du heute schon arbeiten kannst.
+
+77
+00:06:11,933 --> 00:06:30,266
+Erklären: „Erkläre mir diesen Begriff so, dass ihn eine Auszubildende versteht.“ Zusammenfassen: „Fass diesen Text in fünf Punkten zusammen und nenne offene Fragen.“ Auflisten: „Nenne zehn Gründe, warum Kunden einen Termin absagen.“ Jetzt du: Nimm einen längeren, unkritischen Text und probier das Zusammenfassen.
+
+78
+00:06:30,266 --> 00:06:35,713
+Dann prüf stichprobenartig, ob die wichtigen Zahlen und Bedingungen auch wirklich drinstehen.
+
+79
+00:06:39,133 --> 00:06:44,243
+Sieh dir den Unterschied zwischen vage und genau an und übertrag ihn auf deinen Betrieb.
+
+80
+00:06:44,243 --> 00:06:56,089
+Vage: „Erzähl was über Heizungen.“ Genau: „Erkläre einer Hausbesitzerin in fünf Sätzen, warum ihre Heizung gluckert und was sie selbst prüfen kann.“ Im zweiten Auftrag stecken Zielperson, Länge und Zweck.
+
+81
+00:06:56,089 --> 00:07:00,444
+Jetzt du: Nimm deinen letzten Auftrag und ergänze genau diese drei Angaben.
+
+82
+00:07:00,444 --> 00:07:02,883
+Lass beide Antworten untereinander stehen.
+
+83
+00:07:02,883 --> 00:07:07,063
+Meistens sieht man den Unterschied schon, bevor man zu Ende gelesen hat.
+
+84
+00:07:10,467 --> 00:07:12,993
+Vier Gewohnheiten, die fast immer helfen.
+
+85
+00:07:12,993 --> 00:07:15,211
+Sei klar, also ein Ziel pro Auftrag.
+
+86
+00:07:15,211 --> 00:07:21,435
+Gib Hintergrund, auch wenn er dir selbstverständlich vorkommt, das Modell kennt deinen Betrieb nicht.
+
+87
+00:07:21,435 --> 00:07:26,673
+Bring Struktur hinein, etwa nummerierte Punkte oder Zwischenüberschriften im Auftrag.
+
+88
+00:07:26,673 --> 00:07:35,053
+Und wiederhole das Wichtigste, besonders Verbote: „Nenne keine Preise.“ Ein Tipp aus der Praxis: Diktiere den Auftrag per Spracheingabe.
+
+89
+00:07:35,053 --> 00:07:39,367
+Beim Sprechen liefert man von allein mehr Hintergrund als beim Tippen.
+
+90
+00:07:40,567 --> 00:07:42,385
+Jetzt wird geübt, halte an.
+
+91
+00:07:42,385 --> 00:07:45,616
+Gib zuerst den einfachen Satz von der Folie ein.
+
+92
+00:07:45,616 --> 00:07:46,761
+Lies die Antwort.
+
+93
+00:07:46,761 --> 00:07:58,275
+Dann ergänzt du: „Erkläre es einem Bäckermeister, mit zwei Beispielen aus der Backstube, ohne Fachwörter.“ Leg beide Antworten nebeneinander und notiere drei Unterschiede.
+
+94
+00:07:58,275 --> 00:08:01,237
+Genau diese Beobachtung ist der Lernschritt.
+
+95
+00:08:01,237 --> 00:08:04,873
+Du siehst, welche deiner Angaben welche Wirkung hatte.
+
+96
+00:08:04,873 --> 00:08:11,337
+Mach dasselbe danach mit deiner eigenen Aufgabe und heb die bessere Fassung deines Auftrags auf.
+
+97
+00:08:14,767 --> 00:08:19,992
+Du findest im Netz viele Sammlungen mit fertigen Aufträgen, dazu Foren und Anleitungen.
+
+98
+00:08:19,992 --> 00:08:21,794
+Zum Stöbern sind sie anregend.
+
+99
+00:08:21,794 --> 00:08:23,295
+Kopier aber nichts blind.
+
+100
+00:08:23,295 --> 00:08:28,581
+Ein fremder Auftrag passt zu einem fremden Betrieb, und manche Sammlungen sind veraltet.
+
+101
+00:08:28,581 --> 00:08:35,968
+Außerdem stecken in manchen Texten versteckte Anweisungen, die du so nicht willst, also lies alles, bevor du es verwendest.
+
+102
+00:08:35,968 --> 00:08:42,575
+Die wertvollste Sammlung ist am Ende deine eigene, mit Aufträgen, die bei dir nachweislich funktioniert haben.
+
+103
+00:08:42,575 --> 00:08:44,077
+Die bauen wir gleich auf.
+
+104
+00:08:45,300 --> 00:08:48,285
+Bevor du eine Antwort nutzt, prüf sie mit vier Fragen.
+
+105
+00:08:48,285 --> 00:08:52,320
+Ist sie verständlich, und würde dein Kunde sie ohne Nachfragen begreifen?
+
+106
+00:08:52,320 --> 00:08:55,692
+Beantwortet sie wirklich deine Frage und nicht eine ähnliche?
+
+107
+00:08:55,692 --> 00:08:57,738
+Stimmen die Fakten, Zahlen und Namen?
+
+108
+00:08:57,738 --> 00:09:00,446
+Und was folgt daraus für deinen nächsten Auftrag?
+
+109
+00:09:00,446 --> 00:09:04,979
+Besonders die dritte Frage wird gern übersprungen, weil der Text so sicher klingt.
+
+110
+00:09:04,979 --> 00:09:09,733
+Such dir in jeder wichtigen Antwort mindestens eine Angabe heraus und schlag sie nach.
+
+111
+00:09:09,733 --> 00:09:13,050
+So bekommst du ein Gefühl, wo du dem Werkzeug trauen kannst.
+
+112
+00:09:14,267 --> 00:09:15,941
+Du darfst die Form bestellen.
+
+113
+00:09:15,941 --> 00:09:18,078
+Eine Liste, wenn jemand abhaken soll.
+
+114
+00:09:18,078 --> 00:09:20,099
+Eine Tabelle, wenn verglichen wird.
+
+115
+00:09:20,099 --> 00:09:21,659
+Absätze, wenn erklärt wird.
+
+116
+00:09:21,659 --> 00:09:29,686
+Sag es einfach dazu: „Als Tabelle mit den Spalten Aufgabe, Zuständig, Termin.“ Das lässt sich oft direkt in dein Tabellenprogramm kopieren.
+
+117
+00:09:29,686 --> 00:09:34,710
+Jetzt du: Lass dir aus einer wirren Notiz erst eine Liste und dann eine Tabelle machen.
+
+118
+00:09:34,710 --> 00:09:37,828
+Überleg, welche Form dein Empfänger schneller erfasst.
+
+119
+00:09:37,828 --> 00:09:41,467
+Denk auch ans Handy: Breite Tabellen sind dort schwer zu lesen.
+
+120
+00:09:44,867 --> 00:09:47,289
+Große Texte baut man nicht in einem Rutsch.
+
+121
+00:09:47,289 --> 00:10:01,655
+Stufe eins: „Gib mir einen Überblick, was in einen Ratgeber zum Thema Dachpflege gehört.“ Stufe zwei: „Mach daraus eine Gliederung, streich Punkt vier, ergänze Winter.“ Stufe drei: „Schreib jetzt nur den ersten Abschnitt.“ Nach jeder Stufe greifst du ein.
+
+122
+00:10:01,655 --> 00:10:04,979
+So lenkst du früh, statt am Ende drei Seiten umzuschreiben.
+
+123
+00:10:04,979 --> 00:10:11,627
+Probier diese Treppe mit einem Thema, zu dem du selbst viel weißt, dann merkst du sofort, wo das Modell daneben liegt.
+
+124
+00:10:12,833 --> 00:10:17,181
+Eine Übung zum Verbessern, die du allein oder zu zweit machen kannst.
+
+125
+00:10:17,181 --> 00:10:19,702
+Schreib einen Auftrag in drei Schritten.
+
+126
+00:10:19,702 --> 00:10:20,521
+Führ ihn aus.
+
+127
+00:10:20,521 --> 00:10:27,264
+Dann ändere in genau einem Schritt eine Sache, zum Beispiel die Zielgruppe, und führ alles noch einmal aus.
+
+128
+00:10:27,264 --> 00:10:27,957
+Vergleiche.
+
+129
+00:10:27,957 --> 00:10:30,982
+Welche Änderung hat die Antwort genauer gemacht?
+
+130
+00:10:30,982 --> 00:10:32,809
+Schreib das als Merksatz auf.
+
+131
+00:10:32,809 --> 00:10:35,645
+Leg dein Vorher und Nachher nebeneinander ab.
+
+132
+00:10:35,645 --> 00:10:41,253
+Andere sehen oft sofort, welche Angabe noch fehlt, und du lernst an ihren Beispielen mit.
+
+133
+00:10:44,667 --> 00:10:47,899
+Auch beim kreativen Schreiben steuerst du mit Worten.
+
+134
+00:10:47,899 --> 00:11:01,680
+Verlange Varianten statt einer Lösung: „Gib mir drei ganz verschiedene Einstiege, einen sachlichen, einen mit Bild und einen mit Frage.“ Oder bitte um einen Vergleich aus dem Alltag, um etwas Technisches anschaulich zu machen.
+
+135
+00:11:01,680 --> 00:11:03,265
+Du wählst aus und mischst.
+
+136
+00:11:03,265 --> 00:11:07,107
+Die Zahl der Möglichkeiten ist nahezu endlos, deine Zeit nicht.
+
+137
+00:11:07,107 --> 00:11:10,766
+Setz dir eine Grenze, etwa zwei Runden, und entscheide dann.
+
+138
+00:11:10,766 --> 00:11:14,547
+Gut genug und verschickt schlägt perfekt und liegen geblieben.
+
+139
+00:11:15,767 --> 00:11:18,348
+Lange Dokumente sind eine Paradedisziplin.
+
+140
+00:11:18,348 --> 00:11:20,069
+Geh in drei Durchgängen vor.
+
+141
+00:11:20,069 --> 00:11:22,527
+Erst die Kernaussagen in wenigen Sätzen.
+
+142
+00:11:22,527 --> 00:11:25,845
+Dann nach Themen geordnet: Fristen, Kosten, Pflichten.
+
+143
+00:11:25,845 --> 00:11:31,868
+Und dann bohrst du an der Stelle nach, die dich betrifft, mit der Bitte um die genaue Textpassage.
+
+144
+00:11:31,868 --> 00:11:34,019
+Diese Passage liest du im Original.
+
+145
+00:11:34,019 --> 00:11:41,148
+Bei Verträgen ist das unverzichtbar, denn ein überlesenes „nicht“ oder eine Ausnahme im Nebensatz kann alles drehen.
+
+146
+00:11:41,148 --> 00:11:45,327
+Die Zusammenfassung ist dein Wegweiser, nicht der Ersatz fürs Lesen.
+
+147
+00:11:46,533 --> 00:11:50,152
+Denselben Inhalt in anderer Gestalt, das spart viel Arbeit.
+
+148
+00:11:50,152 --> 00:11:59,047
+Aus einer internen Notiz wird eine freundliche Kundeninformation, aus dem Fachtext eine verständliche Erklärung, aus Deutsch eine andere Sprache.
+
+149
+00:11:59,047 --> 00:12:11,070
+Sag immer dazu, für wen und was erhalten bleiben muss: „Zahlen und Termine unverändert.“ Bei Übersetzungen mit rechtlicher oder sicherheitsrelevanter Bedeutung lass eine kundige Person gegenlesen.
+
+150
+00:12:11,070 --> 00:12:17,633
+Tipp: Lass dir die Übersetzung ins Deutsche zurückübertragen, grobe Missverständnisse fallen dabei oft auf.
+
+151
+00:12:18,833 --> 00:12:22,535
+Einleitung, Hauptteil, Schluss, jeweils mit eigenem Auftrag.
+
+152
+00:12:22,535 --> 00:12:25,620
+So bekommst du Tiefe, ohne den Faden zu verlieren.
+
+153
+00:12:25,620 --> 00:12:29,939
+Für die Einleitung sagst du, was der Leser gerade für ein Problem hat.
+
+154
+00:12:29,939 --> 00:12:36,479
+Für den Hauptteil lieferst du deine eigenen Beispiele und Zahlen, bitte das Modell nicht, sie zu erfinden.
+
+155
+00:12:36,479 --> 00:12:41,476
+Und für den Schluss verlangst du eine klare Empfehlung oder den nächsten Schritt.
+
+156
+00:12:41,476 --> 00:12:43,450
+Lies am Ende alles in einem Zug.
+
+157
+00:12:43,450 --> 00:12:46,103
+Wiederholt sich etwas, lass gezielt kürzen.
+
+158
+00:12:47,333 --> 00:12:48,834
+Der Ton macht die Musik.
+
+159
+00:12:48,834 --> 00:12:52,962
+Ein Mahnschreiben klingt anders als eine Einladung zum Sommerfest.
+
+160
+00:12:52,962 --> 00:12:59,215
+Beschreib den Ton mit einem Bild: „wie an ein Team, das sich gut kennt“ ist greifbarer als „locker“.
+
+161
+00:12:59,215 --> 00:13:10,347
+Noch besser ist ein eigenes Beispiel: Füg eine Mail ein, die typisch für dich ist, und schreib: „Triff diesen Ton.“ Bei Humor bin ich vorsichtig, er misslingt schriftlich leicht.
+
+162
+00:13:10,347 --> 00:13:17,413
+Jetzt du: Lass dir denselben Inhalt förmlich und freundlich schreiben und entscheide, was zu deinen Kunden passt.
+
+163
+00:13:20,833 --> 00:13:25,794
+In langen Gesprächen kann das Modell Vereinbartes vergessen oder sich widersprechen.
+
+164
+00:13:25,794 --> 00:13:27,743
+Dagegen hilft ein kleines Ritual.
+
+165
+00:13:27,743 --> 00:13:33,235
+Schreib am Anfang die festen Regeln auf, zum Beispiel Anrede, Ton und was nie vorkommen soll.
+
+166
+00:13:33,235 --> 00:13:36,010
+Nach einigen Schritten lässt du zusammenfassen.
+
+167
+00:13:36,010 --> 00:13:47,703
+Ändert sich etwas, sag es ausdrücklich: „Neu: Der Termin ist jetzt Freitag, das ersetzt Dienstag.“ Und wenn das Gespräch unübersichtlich wird, beginne ein neues und füg die Zusammenfassung oben ein.
+
+168
+00:13:47,703 --> 00:13:50,183
+Das ist kein Scheitern, sondern Aufräumen.
+
+169
+00:13:51,400 --> 00:13:55,329
+Gute Aufträge sind Werkzeug, und Werkzeug hat einen Platz.
+
+170
+00:13:55,329 --> 00:13:57,090
+Leg heute ein Dokument an.
+
+171
+00:13:57,090 --> 00:14:04,608
+Je Eintrag: ein Name wie „Terminbestätigung“, wofür er gut ist, der Auftrag selbst und ein gelungenes Ergebnis.
+
+172
+00:14:04,608 --> 00:14:09,011
+Liegt das Dokument für dein Team zugänglich ab, profitieren alle.
+
+173
+00:14:09,011 --> 00:14:15,243
+Achte nur darauf, dass in den Vorlagen keine echten Kundendaten stehen, sondern Platzhalter.
+
+174
+00:14:15,243 --> 00:14:23,100
+Öffentliche Tauschplattformen sind eine Fundgrube für Ideen, aber stell dort nichts ein, was Betriebsinterna verrät.
+
+175
+00:14:24,333 --> 00:14:26,354
+Rückmeldung wirkt auf zwei Ebenen.
+
+176
+00:14:26,354 --> 00:14:31,168
+Im Gespräch: Du sagst, was nicht passt, und bekommst sofort eine bessere Fassung.
+
+177
+00:14:31,168 --> 00:14:38,360
+Darüber hinaus: Du übernimmst die Korrektur in deine Vorlage, damit der Fehler beim nächsten Mal gar nicht erst entsteht.
+
+178
+00:14:38,360 --> 00:14:40,916
+Dieser zweite Schritt wird meist vergessen.
+
+179
+00:14:40,916 --> 00:14:44,244
+Frag nach jedem Einsatz: Was habe ich von Hand geändert?
+
+180
+00:14:44,244 --> 00:14:47,335
+Genau diese Änderung gehört als Satz in den Auftrag.
+
+181
+00:14:47,335 --> 00:14:50,663
+Nach einigen Wochen brauchst du kaum noch nachzubessern.
+
+182
+00:14:51,867 --> 00:14:54,981
+Im Kundenservice zählt, dass nichts Wichtiges fehlt.
+
+183
+00:14:54,981 --> 00:15:05,882
+Bau das in deinen Auftrag ein: „Wenn Gerätetyp, Baujahr oder Fehlerbild fehlen, frag zuerst danach.“ Dann soll nach der Antwort ein nächster Schritt folgen, etwa ein Terminvorschlag.
+
+184
+00:15:05,882 --> 00:15:11,153
+Teste das mit drei erfundenen Anfragen: eine vollständige, eine knappe, eine verärgerte.
+
+185
+00:15:11,153 --> 00:15:13,848
+Bei der verärgerten schaust du besonders hin.
+
+186
+00:15:13,848 --> 00:15:17,262
+Verspricht der Entwurf etwas, das du nicht halten kannst?
+
+187
+00:15:17,262 --> 00:15:20,437
+Kulanz und Gutschriften entscheidet immer ein Mensch.
+
+188
+00:15:21,667 --> 00:15:24,351
+Ein Assistent ist auch ein geduldiger Lehrer.
+
+189
+00:15:24,351 --> 00:15:28,050
+Du darfst dreimal dasselbe fragen, niemand verdreht die Augen.
+
+190
+00:15:28,050 --> 00:15:38,610
+Sag ihm, wie du lernen willst: „Erkläre mir Skonto, dann stell mir eine Aufgabe und warte auf meine Antwort, bevor du auflöst.“ Das Warten ist der Trick, sonst liest du nur mit.
+
+191
+00:15:38,610 --> 00:15:43,025
+Für neue Mitarbeiter kann das eine schöne Ergänzung zur Einarbeitung sein.
+
+192
+00:15:43,025 --> 00:15:47,917
+Fachliche Inhalte, die zählen, sollte trotzdem jemand aus dem Betrieb gegenprüfen.
+
+193
+00:15:49,133 --> 00:15:50,836
+Ein Ausflug ins Erzählen.
+
+194
+00:15:50,836 --> 00:15:55,806
+Du kannst mit dem Modell Geschichten mit Figuren und Verzweigungen bauen.
+
+195
+00:15:55,806 --> 00:16:02,411
+Im Betrieb klingt das zunächst nach Spielerei, hat aber einen handfesten Nutzen: Übungsgespräche.
+
+196
+00:16:02,411 --> 00:16:06,564
+„Du bist ein unzufriedener Kunde, ich antworte, du reagierst.
+
+197
+00:16:06,564 --> 00:16:13,441
+Bleib in der Rolle und gib mir am Ende Rückmeldung.“ So übt jemand schwierige Telefonate ohne Risiko.
+
+198
+00:16:13,441 --> 00:16:16,232
+Probier das einmal fünf Minuten lang aus.
+
+199
+00:16:16,232 --> 00:16:21,543
+Du wirst merken, welche deiner Sätze beruhigen und welche Öl ins Feuer gießen.
+
+200
+00:16:24,967 --> 00:16:31,558
+Das Kontextfenster ist der Arbeitstisch des Modells: Alles, was darauf liegt, kann es berücksichtigen.
+
+201
+00:16:31,558 --> 00:16:35,499
+Heutige Tische sind groß, du kannst lange Dokumente hinlegen.
+
+202
+00:16:35,499 --> 00:16:38,989
+Aber ein voller Tisch ist nicht automatisch ein guter.
+
+203
+00:16:38,989 --> 00:16:44,933
+Gib, was zur Aufgabe gehört, und lass Unnötiges weg, das spart Verwirrung und schützt Daten.
+
+204
+00:16:44,933 --> 00:16:49,650
+Nenne Wichtiges am Anfang und wiederhole es bei langen Aufträgen am Ende.
+
+205
+00:16:49,650 --> 00:16:53,657
+Und frag nach: „Auf welche Stelle im Dokument stützt du dich?“
+
+206
+00:16:54,867 --> 00:16:59,556
+Rechnungen, Formulare und Verträge enthalten Angaben, die man sonst abtippt.
+
+207
+00:16:59,556 --> 00:17:04,615
+Ein Assistent kann sie aus Text oder Foto herauslesen und in eine Tabelle bringen.
+
+208
+00:17:04,615 --> 00:17:10,230
+So gehst du vor: Zuerst genau sagen, welche Felder du brauchst, etwa Datum, Betrag, Nummer.
+
+209
+00:17:10,230 --> 00:17:19,238
+Dann verlangen: „Schreib ‚fehlt‘, wenn etwas nicht lesbar ist, rate nicht.“ Und anschließend stichprobenartig vergleichen, Zahlendreher passieren.
+
+210
+00:17:19,238 --> 00:17:23,064
+Für echte Belege brauchst du ein dafür freigegebenes Werkzeug.
+
+211
+00:17:23,064 --> 00:17:25,347
+Übe zuerst mit erfundenen Beispielen.
+
+212
+00:17:26,567 --> 00:17:31,484
+Mit KI machst du Geschichten lebendig, statt dein Publikum nur passiv zu berieseln.
+
+213
+00:17:31,484 --> 00:17:37,172
+Lass deine Nutzer den Handlungsverlauf selbst steuern – ähnlich wie in einem Entscheidungsspiel.
+
+214
+00:17:37,172 --> 00:17:42,800
+Gib virtuellen Figuren feste Rollen und Werte, damit sie im Dialog stets glaubwürdig reagieren.
+
+215
+00:17:42,800 --> 00:17:50,147
+Wenn du das Ganze noch mit passenden Bildern kombinierst, entsteht ein rundes Erlebnis, das nachhaltig im Gedächtnis bleibt.
+
+216
+00:17:51,367 --> 00:17:54,831
+Jetzt holen wir das Gelernte in deinen Arbeitstag.
+
+217
+00:17:54,831 --> 00:17:56,702
+Drei Plätze bieten sich an.
+
+218
+00:17:56,702 --> 00:17:59,958
+Vorbereiten: vor einem Gespräch Fragen sammeln.
+
+219
+00:17:59,958 --> 00:18:03,353
+Wiederkehrendes: Vorlagen für Mails und Berichte.
+
+220
+00:18:03,353 --> 00:18:07,510
+Wissen ordnen: verstreute Notizen zu einer Anleitung machen.
+
+221
+00:18:07,510 --> 00:18:18,249
+Jetzt du: Schreib für morgen einen einzigen festen Moment auf, an dem du den Assistenten öffnest, etwa direkt nach dem ersten Kaffee für die Mailantworten.
+
+222
+00:18:18,249 --> 00:18:23,307
+Gewohnheiten entstehen durch feste Zeitpunkte, nicht durch gute Vorsätze.
+
+223
+00:18:26,733 --> 00:18:30,149
+Wie sicherst du Qualität, wenn mehrere damit arbeiten?
+
+224
+00:18:30,149 --> 00:18:34,767
+Vergleich anfangs zwei oder drei Fassungen und nimm die beste als Muster.
+
+225
+00:18:34,767 --> 00:18:37,297
+Schreib auf, welche Fehler wiederkommen.
+
+226
+00:18:37,297 --> 00:18:42,104
+Und lass bei wichtigen Texten eine zweite Person lesen, die das Thema kennt.
+
+227
+00:18:42,104 --> 00:18:46,279
+Sie sieht, was du überliest, weil du weißt, was du sagen wolltest.
+
+228
+00:18:46,279 --> 00:18:50,264
+Leg fest, was ohne zweite Prüfung rausgehen darf und was nicht.
+
+229
+00:18:50,264 --> 00:18:53,743
+Preise, Fristen, rechtliche Aussagen: immer vier Augen.
+
+230
+00:18:54,967 --> 00:19:00,022
+Damit die neue Fähigkeit nicht neben der Arbeit herläuft, bau sie in den Ablauf ein.
+
+231
+00:19:00,022 --> 00:19:02,188
+Erst schauen, wo Zeit verloren geht.
+
+232
+00:19:02,188 --> 00:19:05,016
+Dann entscheiden, welche Programme dazugehören.
+
+233
+00:19:05,016 --> 00:19:07,363
+Für Wiederkehrendes eine feste Vorlage.
+
+234
+00:19:07,363 --> 00:19:12,358
+Und dem Team zeigen, wie es geht, am besten an einem echten Fall, nicht mit Folien.
+
+235
+00:19:12,358 --> 00:19:18,857
+Frag nach zwei Wochen: „Was benutzt ihr wirklich?“ Was niemand nutzt, streichst du ohne schlechtes Gewissen.
+
+236
+00:19:18,857 --> 00:19:22,047
+Lieber eine Vorlage, die lebt, als zwanzig im Archiv.
+
+237
+00:19:23,267 --> 00:19:27,231
+Die Werkzeuge entwickeln sich, also entwickelst du deine Aufträge mit.
+
+238
+00:19:27,231 --> 00:19:29,666
+Nimm dir einmal im Monat eine halbe Stunde.
+
+239
+00:19:29,666 --> 00:19:38,047
+Teste deine wichtigsten Vorlagen mit dem aktuellen Modell, manche werden kürzer, weil es heute von selbst versteht, was du früher erklären musstest.
+
+240
+00:19:38,047 --> 00:19:43,031
+Halte fest, was sich verbessert hat, am besten mit einer Zahl, etwa Minuten pro Vorgang.
+
+241
+00:19:43,031 --> 00:19:44,163
+Und tausch dich aus.
+
+242
+00:19:44,163 --> 00:19:49,147
+Ein Hinweis von jemandem, der dieselbe Aufgabe hat, spart dir oft einen Abend Probieren.
+
+243
+00:19:50,367 --> 00:19:53,911
+So kann das im Kundendienst aussehen, als Beispiel zum Nachbauen.
+
+244
+00:19:53,911 --> 00:19:58,981
+Eine Anfrage kommt: „Heizung kalt.“ Der Entwurf fragt nach Gerät und Anzeige, statt zu raten.
+
+245
+00:19:58,981 --> 00:20:02,307
+Liegen die Angaben vor, schlägt er die nächsten Schritte vor.
+
+246
+00:20:02,307 --> 00:20:06,232
+Die Mitarbeiterin sieht den Vorschlag, ergänzt ihr Wissen und antwortet.
+
+247
+00:20:06,232 --> 00:20:11,467
+Und im Hintergrund wird die Anfrage einem Thema zugeordnet, damit ihr seht, was häufig vorkommt.
+
+248
+00:20:11,467 --> 00:20:13,048
+Bau zuerst nur die Rückfrage.
+
+249
+00:20:13,048 --> 00:20:15,447
+Sie allein spart oft schon zwei Nachrichten.
+
+250
+00:20:16,667 --> 00:20:20,669
+Und so entsteht ein längerer Beitrag, den du selbst gern lesen würdest.
+
+251
+00:20:20,669 --> 00:20:22,530
+Erst Ideen und Zielgruppe klären.
+
+252
+00:20:22,530 --> 00:20:24,221
+Dann die Gliederung festlegen.
+
+253
+00:20:24,221 --> 00:20:27,716
+Dann Abschnitt für Abschnitt schreiben, mit deinen Beispielen.
+
+254
+00:20:27,716 --> 00:20:31,155
+Zum Schluss überarbeiten: Lass das Modell die Rolle wechseln.
+
+255
+00:20:31,155 --> 00:20:33,185
+„Lies das wie ein skeptischer Kunde.
+
+256
+00:20:33,185 --> 00:20:38,428
+Wo würdest du aussteigen?“ Diese Gegenlese-Rolle ist einer der nützlichsten Kniffe überhaupt.
+
+257
+00:20:38,428 --> 00:20:43,107
+Probier sie bei deinem nächsten Text aus, auch wenn du ihn selbst geschrieben hast.
+
+258
+00:20:44,333 --> 00:20:47,653
+Halte das Video an und entwirf deine eigene Anwendung.
+
+259
+00:20:47,653 --> 00:20:49,805
+Beantworte vier Fragen schriftlich.
+
+260
+00:20:49,805 --> 00:20:50,727
+Welche Aufgabe?
+
+261
+00:20:50,727 --> 00:20:52,141
+Wer nutzt das Ergebnis?
+
+262
+00:20:52,141 --> 00:20:54,908
+Welche Angaben braucht der Auftrag jedes Mal?
+
+263
+00:20:54,908 --> 00:20:56,629
+Und was darf er niemals tun?
+
+264
+00:20:56,629 --> 00:21:04,007
+Aus diesen vier Antworten entsteht ein erster Entwurf für einen Assistenten, etwa für häufige Fragen oder als Lernhilfe.
+
+265
+00:21:04,007 --> 00:21:06,282
+Teste ihn mit einem schwierigen Fall.
+
+266
+00:21:06,282 --> 00:21:11,753
+Wenn du magst, zeig ihn jemandem, der die Arbeit kennt, und frag ganz konkret, was fehlt.
+
+267
+00:21:12,967 --> 00:21:21,299
+Drei typische Hürden werden dir begegnen: Erstens ungenaue Antworten – hier hilft es, den Kontext aufzufrischen und schrittweise vorzugehen.
+
+268
+00:21:21,299 --> 00:21:28,144
+Zweitens Kontextverlust bei langen Dialogen – zerlege große Aufgaben in Häppchen und fasse Zwischenstände zusammen.
+
+269
+00:21:28,144 --> 00:21:38,977
+Und drittens sehr spezielle Wünsche, bei denen die KI zu pauschal bleibt: Führe das Modell schrittweise vom Groben ins Detail und gib konkrete Beispiele für die gewünschte Tiefe vor.
+
+270
+00:21:40,200 --> 00:21:46,644
+Wenn du aus diesem Modul nur eines mitnimmst, dann diese drei Bausteine: Ziel, Kontext und Form.
+
+271
+00:21:46,644 --> 00:21:51,141
+Kleb sie dir als Notiz an den Bildschirm: Was genau soll entstehen?
+
+272
+00:21:51,141 --> 00:21:53,893
+Für wen und mit welchen Vorinformationen?
+
+273
+00:21:53,893 --> 00:21:55,772
+Wie lang und in welchem Ton?
+
+274
+00:21:55,772 --> 00:22:00,135
+Bevor du auf Senden drückst, gehst du die drei Punkte kurz durch.
+
+275
+00:22:00,135 --> 00:22:04,565
+Das dauert zwanzig Sekunden und spart dir mehrere Nachbesserungen.
+
+276
+00:22:04,565 --> 00:22:11,210
+Jetzt du: Formuliere deine Aufgabe vom Anfang anhand aller drei Bausteine und schick den Prompt ab.
+
+277
+00:22:14,633 --> 00:22:17,173
+Ein Beispiel, das du sofort verwenden kannst.
+
+278
+00:22:17,173 --> 00:22:21,405
+„Schreib eine Mail an den Kunden“ liefert Höflichkeitsfloskeln ohne Inhalt.
+
+279
+00:22:21,405 --> 00:22:30,264
+Sagst du dagegen, dass der Termin verschoben werden muss, nennst zwei Ausweichtage und begrenzt die Länge, bekommst du einen Entwurf, den du nur noch prüfst.
+
+280
+00:22:30,264 --> 00:22:31,393
+Merkst du den Kniff?
+
+281
+00:22:31,393 --> 00:22:35,061
+Du hast nicht besser formuliert, du hast Informationen geliefert.
+
+282
+00:22:35,061 --> 00:22:40,873
+Schreib dir diese Mail als Vorlage mit Platzhaltern auf: Grund, Termin eins, Termin zwei, Unterschrift.
+
+283
+00:22:42,100 --> 00:22:55,565
+Das ist mein liebster Satz für schwierige Aufgaben: „Bevor du anfängst, frag mich, was dir fehlt.“ Plötzlich stellt das Modell Rückfragen, an die du selbst nicht gedacht hast, etwa zur Frist, zum Budget oder zum bisherigen Verlauf.
+
+284
+00:22:55,565 --> 00:22:59,470
+Du beantwortest sie und bekommst ein deutlich passenderes Ergebnis.
+
+285
+00:22:59,470 --> 00:23:02,268
+Besonders bei Angeboten und Konzepten lohnt das.
+
+286
+00:23:02,268 --> 00:23:07,630
+Probier es jetzt mit einer Aufgabe, bei der du selbst noch nicht genau weißt, was du willst.
+
+287
+00:23:07,630 --> 00:23:10,370
+Die Fragen sortieren deine Gedanken gleich mit.
+
+288
+00:23:13,800 --> 00:23:16,254
+Zeigen ist oft stärker als Beschreiben.
+
+289
+00:23:16,254 --> 00:23:26,637
+Statt „freundlich, aber bestimmt, nicht zu lang“ gibst du eine eigene gelungene Mail mit und sagst, was daran gut ist: die kurze Begrüßung, der klare Termin am Ende.
+
+290
+00:23:26,637 --> 00:23:29,279
+So weiß das Modell, worauf es achten soll.
+
+291
+00:23:29,279 --> 00:23:32,363
+Vorher entfernst du Namen und alles Vertrauliche.
+
+292
+00:23:32,363 --> 00:23:35,383
+Ein zweiter Tipp: Zeig auch ein Negativbeispiel.
+
+293
+00:23:35,383 --> 00:23:38,152
+„So bitte nicht“, mit einem Satz Begründung.
+
+294
+00:23:38,152 --> 00:23:41,990
+Das schließt die Tür zu dem Stil, den du nicht leiden kannst.
+
+295
+00:23:43,200 --> 00:23:46,073
+Die letzte Station vor dem Absenden bist du.
+
+296
+00:23:46,073 --> 00:23:48,228
+Lass dir helfen: „Was fehlt hier?
+
+297
+00:23:48,228 --> 00:23:52,472
+Was könnte ein kritischer Leser einwenden?“ Das deckt Lücken auf.
+
+298
+00:23:52,472 --> 00:23:59,719
+Zahlen, Namen, Daten und Zitate schlägst du an der Quelle nach, nicht durch erneutes Fragen beim selben Modell.
+
+299
+00:23:59,719 --> 00:24:05,661
+Und lies den Text einmal so, als käme er ohne Hilfe von dir, denn genau so wird er gelesen.
+
+300
+00:24:05,661 --> 00:24:08,534
+Dein Name steht darunter, deine Zusage gilt.
+
+301
+00:24:08,534 --> 00:24:11,080
+Diese zwei Minuten sind gut investiert.
+
+302
+00:24:12,300 --> 00:24:14,250
+Zeit, deine Bibliothek anzulegen.
+
+303
+00:24:14,250 --> 00:24:19,035
+Halte an und erstelle das Dokument jetzt, mit drei Spalten: Name, Zweck, Auftrag.
+
+304
+00:24:19,035 --> 00:24:26,597
+Platzhalter schreibst du in eckige Klammern, zum Beispiel Kundenname oder Termin, so fällt sofort auf, was noch zu ersetzen ist.
+
+305
+00:24:26,597 --> 00:24:28,310
+Trag deine erste Vorlage ein.
+
+306
+00:24:28,310 --> 00:24:31,323
+Nach jedem Einsatz verbesserst du eine Kleinigkeit.
+
+307
+00:24:31,323 --> 00:24:39,240
+In zwei Monaten hast du ein Werkzeug, das auf deinen Betrieb zugeschnitten ist, und das dir niemand aus dem Netz hätte liefern können.
+
+308
+00:24:42,667 --> 00:24:45,064
+Drei typische Pannen und ihr Gegenmittel.
+
+309
+00:24:45,064 --> 00:24:49,858
+Die Antwort ist schwammig: Dir fehlt Hintergrund, ergänz ihn und gib ein Beispiel.
+
+310
+00:24:49,858 --> 00:24:56,932
+Die Antwort ist ein Roman: Sag Länge und Aufbau vorher an, etwa „drei Sätze, dann eine Liste mit höchstens vier Punkten“.
+
+311
+00:24:56,932 --> 00:25:01,784
+Das Gespräch hat sich verrannt: Lass den Stand zusammenfassen und starte damit neu.
+
+312
+00:25:01,784 --> 00:25:06,286
+Du musst nicht höflich weiterdiskutieren, ein frisches Fenster kostet nichts.
+
+313
+00:25:06,286 --> 00:25:09,677
+Merk dir diese drei, sie decken die meisten Ärgernisse ab.
+
+314
+00:25:13,100 --> 00:25:14,511
+Deine Abschlussaufgabe.
+
+315
+00:25:14,511 --> 00:25:17,272
+Wähl drei Dinge, die du jede Woche schreibst.
+
+316
+00:25:17,272 --> 00:25:21,443
+Bau für jedes eine Vorlage mit den vier Bausteinen und Platzhaltern.
+
+317
+00:25:21,443 --> 00:25:26,597
+Teste jede an zwei echten Fällen, bei denen du Namen und Vertrauliches ersetzt hast.
+
+318
+00:25:26,597 --> 00:25:31,198
+Notier, was du noch von Hand ändern musstest, und bessere die Vorlage nach.
+
+319
+00:25:31,198 --> 00:25:35,308
+Plane dafür eine Stunde fest ein, am besten heute noch im Kalender.
+
+320
+00:25:35,308 --> 00:25:39,480
+Wer diese drei Vorlagen hat, merkt den Nutzen ab der nächsten Woche.
+
+321
+00:25:40,700 --> 00:25:43,110
+Fassen wir zusammen, in Alltagssprache.
+
+322
+00:25:43,110 --> 00:25:47,622
+Gute Ergebnisse kommen von klaren Aufträgen mit Hintergrund und Beispiel.
+
+323
+00:25:47,622 --> 00:25:51,887
+Der erste Entwurf ist ein Anfang, gezielte Rückmeldung macht ihn gut.
+
+324
+00:25:51,887 --> 00:25:56,028
+Für Größeres gehst du in Stufen vor und hältst Zwischenstände fest.
+
+325
+00:25:56,028 --> 00:25:58,253
+Und du prüfst, bevor etwas rausgeht.
+
+326
+00:25:58,253 --> 00:26:00,540
+Mehr Geheimnis steckt nicht dahinter.
+
+327
+00:26:00,540 --> 00:26:07,895
+Im nächsten Modul wenden wir das im Büro an, bei Mails, Dokumenten und allem, was sich auf deinem Schreibtisch stapelt.
+
+328
+00:26:07,895 --> 00:26:09,440
+Bring deine Vorlagen mit.

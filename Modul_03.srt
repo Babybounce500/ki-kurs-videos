@@ -1,0 +1,1323 @@
+1
+00:00:00,400 --> 00:00:01,624
+Willkommen im Büro.
+
+2
+00:00:01,624 --> 00:00:07,939
+Vielleicht ist deins ein richtiges Zimmer mit Ordnern, vielleicht der Beifahrersitz und das Handy.
+
+3
+00:00:07,939 --> 00:00:14,189
+Die Arbeit ist dieselbe: Mails, Protokolle, Fragen von Kunden, Papier, das abgetippt werden will.
+
+4
+00:00:14,189 --> 00:00:18,249
+Nichts davon ist der Grund, warum du deinen Beruf gelernt hast.
+
+5
+00:00:18,249 --> 00:00:21,148
+In diesem Modul holen wir dir davon etwas ab.
+
+6
+00:00:21,148 --> 00:00:24,306
+Nicht alles, und nichts ohne deinen Blick darauf.
+
+7
+00:00:24,306 --> 00:00:29,460
+Schreib dir als Erstes auf, welche Büroaufgabe du am liebsten loswerden würdest.
+
+8
+00:00:29,460 --> 00:00:29,976
+Ehrlich.
+
+9
+00:00:29,976 --> 00:00:32,489
+Auf die kommen wir immer wieder zurück.
+
+10
+00:00:32,489 --> 00:00:36,484
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+11
+00:00:36,484 --> 00:00:44,280
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 3 hinein, oder nimm die Übungen einzeln.
+
+12
+00:00:44,280 --> 00:00:47,760
+Bei jeder Übung hältst du das Video an und machst mit.
+
+13
+00:00:51,167 --> 00:00:52,149
+So bauen wir auf.
+
+14
+00:00:52,149 --> 00:00:54,866
+Zuerst schauen wir, wo im Büro die Zeit bleibt.
+
+15
+00:00:54,866 --> 00:01:01,167
+Dann gehen wir die großen Felder durch: Post, Kundenfragen, Verträge, Sprachen, Zusammenfassen und Dokumente.
+
+16
+00:01:01,167 --> 00:01:04,519
+Und am Ende setzt du daraus einen eigenen Ablauf zusammen.
+
+17
+00:01:04,519 --> 00:01:07,929
+Mein Rat für unterwegs: Du musst nicht jedes Feld anfassen.
+
+18
+00:01:07,929 --> 00:01:13,247
+Markier dir beim Zuschauen mit einem Stern, wo du sagst, das hätte mir diese Woche geholfen.
+
+19
+00:01:13,247 --> 00:01:16,947
+Bei zwei Sternen hörst du auf zu sammeln und fängst an zu bauen.
+
+20
+00:01:18,167 --> 00:01:21,483
+Was nimmt dir ein Assistent im Büro tatsächlich ab?
+
+21
+00:01:21,483 --> 00:01:22,719
+Den ersten Entwurf.
+
+22
+00:01:22,719 --> 00:01:23,954
+Das Zusammenfassen.
+
+23
+00:01:23,954 --> 00:01:29,547
+Das Umformen, etwa von Stichpunkten in einen Brief oder von einem Brief in eine Liste.
+
+24
+00:01:29,547 --> 00:01:35,205
+Was er nicht abnimmt: die Entscheidung, die Beziehung zum Kunden und die Verantwortung.
+
+25
+00:01:35,205 --> 00:01:40,017
+Wenn du das im Kopf behältst, wirst du weder enttäuscht noch leichtsinnig.
+
+26
+00:01:40,017 --> 00:01:47,886
+Mach einmal eine Strichliste über einen Tag: Wie oft schreibst du etwas, das du so ähnlich schon einmal geschrieben hast?
+
+27
+00:01:47,886 --> 00:01:49,837
+Jeder Strich ist ein Kandidat.
+
+28
+00:01:51,067 --> 00:01:55,693
+Die Werkzeuge wechseln schnell, diese Übersicht zeigt den Stand zur Aufnahme.
+
+29
+00:01:55,693 --> 00:01:59,298
+Für deine Büroarbeit musst du nicht den Spitzenreiter jagen.
+
+30
+00:01:59,298 --> 00:02:02,723
+Entscheidend ist: Gibt es ein Geschäftskonto mit Vertrag?
+
+31
+00:02:02,723 --> 00:02:08,311
+Läuft es dort, wo du arbeitest, also im Browser, am Handy, vielleicht in deinem Mailprogramm?
+
+32
+00:02:08,311 --> 00:02:10,174
+Und kommt dein Team damit klar?
+
+33
+00:02:10,174 --> 00:02:15,341
+Ein solides Modell, das alle benutzen, bringt mehr als das beste, das nur einer kennt.
+
+34
+00:02:15,341 --> 00:02:19,487
+Wähl eines aus und bleib ein paar Wochen dabei, bevor du vergleichst.
+
+35
+00:02:20,700 --> 00:02:25,781
+Bevor wir Post und Verträge anfassen, die Daten-Ampel, denn jetzt wird es echt.
+
+36
+00:02:25,781 --> 00:02:29,769
+Grün sind öffentliche Informationen und erfundene Übungstexte.
+
+37
+00:02:29,769 --> 00:02:35,172
+Gelb sind interne Dinge, die nur ins freigegebene Geschäftskonto dürfen, ohne Namen.
+
+38
+00:02:35,172 --> 00:02:40,189
+Rot bleibt draußen: Passwörter, Gesundheitliches, Ausweise, ganze Kundenakten.
+
+39
+00:02:40,189 --> 00:02:45,592
+Jetzt du: Nimm drei Dokumente von deinem Schreibtisch und ordne jedem eine Farbe zu.
+
+40
+00:02:45,592 --> 00:02:50,223
+Bist du unsicher, ist es Rot, bis jemand Zuständiges etwas anderes sagt.
+
+41
+00:02:50,223 --> 00:02:53,310
+Alle Übungen in diesem Modul machst du mit Grün.
+
+42
+00:02:56,733 --> 00:02:58,908
+Drei Einsatzorte fallen sofort auf.
+
+43
+00:02:58,908 --> 00:03:01,829
+Im Support sortiert und entwirft der Assistent.
+
+44
+00:03:01,829 --> 00:03:05,371
+Bei Verträgen hilft er beim Überblick, nicht beim Urteil.
+
+45
+00:03:05,371 --> 00:03:09,038
+Und im Postfach beantwortet er Wiederkehrendes als Entwurf.
+
+46
+00:03:09,038 --> 00:03:14,258
+Stell dir jeweils die Frage: Was passiert, wenn er falsch liegt und ich es übersehe?
+
+47
+00:03:14,258 --> 00:03:16,744
+Bei einer Terminfrage ist das ärgerlich.
+
+48
+00:03:16,744 --> 00:03:19,665
+Bei einer Vertragsklausel kann es teuer werden.
+
+49
+00:03:19,665 --> 00:03:25,133
+Danach richtest du aus, wie gründlich du prüfst und wo du gar nicht erst automatisierst.
+
+50
+00:03:26,333 --> 00:03:29,173
+Das Postfach ist für viele der größte Zeitfresser.
+
+51
+00:03:29,173 --> 00:03:34,852
+Der Einstieg: Sammle aus deinen gesendeten Mails die fünf Antworten, die du am häufigsten schreibst.
+
+52
+00:03:34,852 --> 00:03:37,408
+Mach aus jeder eine Vorlage mit Platzhaltern.
+
+53
+00:03:37,408 --> 00:03:41,270
+Der Assistent passt die passende Vorlage an die konkrete Anfrage an.
+
+54
+00:03:41,270 --> 00:03:43,087
+So klingt es weiterhin nach dir.
+
+55
+00:03:43,087 --> 00:03:54,673
+Wichtig ist der Satz im Auftrag: „Wenn eine Information fehlt, schreib eine eckige Klammer mit ‚bitte ergänzen‘.“ Dann rutscht nichts Erfundenes durch, und du siehst auf einen Blick, wo du noch ran musst.
+
+56
+00:03:55,900 --> 00:04:01,984
+Jetzt du, mit einer erfundenen Anfrage: Eine Kundin fragt verärgert, warum noch niemand da war.
+
+57
+00:04:01,984 --> 00:04:08,452
+Schreib den Auftrag: Entschuldige dich ohne Ausreden, nenne zwei neue Termine, höchstens sechs Sätze.
+
+58
+00:04:08,452 --> 00:04:09,605
+Lies das Ergebnis.
+
+59
+00:04:09,605 --> 00:04:16,137
+Gute Antworten haben eine Anrede, das Anliegen in eigenen Worten, die Lösung und den nächsten Schritt.
+
+60
+00:04:16,137 --> 00:04:21,389
+Dann ergänzt du den persönlichen Satz, den nur du kennst, etwa zum letzten Besuch.
+
+61
+00:04:21,389 --> 00:04:26,000
+Dieser eine Satz macht aus einem Text eine Nachricht von einem Menschen.
+
+62
+00:04:29,433 --> 00:04:30,615
+Jetzt zu den Helfern.
+
+63
+00:04:30,615 --> 00:04:38,999
+Es gibt Assistenten, die direkt im Mailprogramm sitzen, Verbindungsdienste, die Mails an andere Programme weiterreichen, und automatisches Sortieren.
+
+64
+00:04:38,999 --> 00:04:45,638
+Die Reihenfolge, die ich dir empfehle: erst die eingebauten Ordner und Regeln deines Mailprogramms, die kosten nichts.
+
+65
+00:04:45,638 --> 00:04:47,438
+Dann der Assistent für Entwürfe.
+
+66
+00:04:47,438 --> 00:04:49,295
+Und erst zuletzt Automatisierung.
+
+67
+00:04:49,295 --> 00:05:00,323
+Sobald fremde Mails automatisch an einen Dienst gehen, verarbeitest du Personendaten von anderen, dafür brauchst du einen Vertrag mit dem Anbieter und einen Hinweis in deiner Datenschutzerklärung.
+
+68
+00:05:01,533 --> 00:05:04,618
+Zwei Dateiarten, die dir das Leben leichter machen.
+
+69
+00:05:04,618 --> 00:05:09,457
+CSV ist eine schlichte Tabelle als Text, jedes Tabellenprogramm kann sie öffnen.
+
+70
+00:05:09,457 --> 00:05:12,179
+TXT ist reiner Fließtext ohne Schnickschnack.
+
+71
+00:05:12,179 --> 00:05:14,477
+Beide kann dir der Assistent erzeugen.
+
+72
+00:05:14,477 --> 00:05:18,953
+Das ist praktisch als Brücke: aus einer wirren Liste eine saubere Tabelle.
+
+73
+00:05:18,953 --> 00:05:20,465
+Trotzdem gilt: Nachsehen.
+
+74
+00:05:20,465 --> 00:05:26,332
+Umlaute können beim Öffnen verrutschen, und führende Nullen bei Postleitzahlen verschwinden gern.
+
+75
+00:05:26,332 --> 00:05:32,743
+Wenn das passiert, liegt es meist am Import, und der Assistent erklärt dir, wie du ihn richtig einstellst.
+
+76
+00:05:33,967 --> 00:05:36,330
+Übung, und zwar mit erfundenen Daten.
+
+77
+00:05:36,330 --> 00:05:44,762
+Schreib ins Fenster: „Erfinde eine Übungsliste mit zehn Kontakten: Name, E-Mail mit der Endung example.com, Telefon als Platzhalter.
+
+78
+00:05:44,762 --> 00:05:51,086
+Gib sie als CSV mit Semikolon aus.“ Speichere das Ergebnis und öffne es in deinem Tabellenprogramm.
+
+79
+00:05:51,086 --> 00:05:55,174
+So lernst du den Weg, ohne eine einzige echte Person anzufassen.
+
+80
+00:05:55,174 --> 00:06:00,156
+Die Beispiel-Endung ist wichtig, damit aus Versehen nie etwas verschickt wird.
+
+81
+00:06:00,156 --> 00:06:04,947
+Danach bitte um eine zusätzliche Spalte und sieh, wie leicht Umformen geht.
+
+82
+00:06:08,367 --> 00:06:12,487
+Einfache TXT-Dateien wirken unscheinbar, sind für KI-Tools aber ideal.
+
+83
+00:06:12,487 --> 00:06:20,021
+Weil sie ohne störende Formatierungen auskommen, eignen sie sich perfekt für Mitschriften, Rohberichte oder gesammelte Gedanken.
+
+84
+00:06:20,021 --> 00:06:26,319
+Du kannst solche Texte blitzschnell von der KI analysieren und in jedes beliebige Format übertragen lassen.
+
+85
+00:06:26,319 --> 00:06:35,207
+Wenn du etwa Notizen aus einer Besprechung hineinkopierst, macht das Modell daraus im Handumdrehen einen gut lesbaren Fließtext mit allen Kernaussagen.
+
+86
+00:06:36,433 --> 00:06:42,088
+Kundensupport heißt im kleinen Betrieb oft: Das Telefon klingelt, während du beide Hände voll hast.
+
+87
+00:06:42,088 --> 00:06:46,658
+Ein Assistent kann die häufigen Fragen abfangen und den Rest sauber weitergeben.
+
+88
+00:06:46,658 --> 00:06:48,372
+Die Kunst liegt in der Grenze.
+
+89
+00:06:48,372 --> 00:06:58,425
+Er beantwortet, was sicher und gleichbleibend ist, und sagt bei allem anderen: „Das kläre ich nicht selbst, ich gebe es weiter.“ Und dann muss auch wirklich jemand zurückrufen.
+
+90
+00:06:58,425 --> 00:07:03,223
+Eine schnelle automatische Antwort, auf die nichts folgt, ärgert mehr als gar keine.
+
+91
+00:07:04,433 --> 00:07:08,144
+So baust du Schritt für Schritt deinen eigenen Support-Bot auf.
+
+92
+00:07:08,144 --> 00:07:14,270
+Zuerst skizzierst du den Ablauf: Wann greift der Bot ein und an welcher Stelle übernimmt das echte Team?
+
+93
+00:07:14,270 --> 00:07:20,513
+Als Nächstes sammelst du die typischen Dauerbrenner deiner Kundschaft, etwa zu Lieferzeiten oder Retouren.
+
+94
+00:07:20,513 --> 00:07:25,991
+Im dritten Schritt feilst du an kurzen, präzisen Rückmeldungen, die das Problem sofort lösen.
+
+95
+00:07:25,991 --> 00:07:29,053
+So entlastet der digitale Helfer den Alltag spürbar.
+
+96
+00:07:30,267 --> 00:07:33,214
+Bei Rechtlichem musst du die Rollen klar halten.
+
+97
+00:07:33,214 --> 00:07:40,215
+Die KI kann ein langes Dokument gliedern, Fristen und Pflichten herausziehen und auf ungewöhnliche Stellen zeigen.
+
+98
+00:07:40,215 --> 00:07:42,979
+Sie ist keine Anwältin und haftet für nichts.
+
+99
+00:07:42,979 --> 00:07:48,506
+Jede Angabe prüfst du am Original, und die Bewertung bleibt bei dir oder einer Fachperson.
+
+100
+00:07:48,506 --> 00:07:55,199
+Der praktische Nutzen: Du gehst vorbereitet ins Gespräch, mit konkreten Fragen statt mit einem Stapel Papier.
+
+101
+00:07:55,199 --> 00:07:56,919
+Das spart oft Beratungszeit.
+
+102
+00:07:56,919 --> 00:07:59,437
+Aber ersetzen kann es die Beratung nicht.
+
+103
+00:08:00,667 --> 00:08:07,360
+Übe mit einem Mustervertrag ohne echte Namen, solche Muster findest du zum Beispiel bei Kammern und Verbänden.
+
+104
+00:08:07,360 --> 00:08:12,776
+Füg den Text ein und frag: „Liste Pflichten beider Seiten, Fristen, Kosten und Kündigung.
+
+105
+00:08:12,776 --> 00:08:21,478
+Nenne zu jedem Punkt den Paragrafen.“ Die Paragrafenangabe ist dein Prüfwerkzeug: Du schlägst nach, ob dort wirklich steht, was behauptet wird.
+
+106
+00:08:21,478 --> 00:08:24,459
+Such dir drei Punkte heraus und kontrolliere sie.
+
+107
+00:08:24,459 --> 00:08:32,127
+Findest du einen Fehler, hast du etwas Wichtiges gelernt, nämlich wie sicher so ein Text auch dann klingt, wenn er falsch ist.
+
+108
+00:08:33,333 --> 00:08:36,717
+Fremdsprachen waren früher eine Hürde oder eine Rechnung.
+
+109
+00:08:36,717 --> 00:08:42,120
+Heute bekommst du in Sekunden eine brauchbare Übersetzung, auch eine an den Ton angepasste.
+
+110
+00:08:42,120 --> 00:08:46,157
+Das öffnet Türen: Du kannst einer Kundin in ihrer Sprache antworten.
+
+111
+00:08:46,157 --> 00:08:47,225
+Sei dabei ehrlich.
+
+112
+00:08:47,225 --> 00:08:53,340
+Schreib ruhig dazu, dass du mit Übersetzungshilfe arbeitest, dann wird ein schiefer Ausdruck verziehen.
+
+113
+00:08:53,340 --> 00:08:57,971
+Und bei Verträgen, Sicherheitshinweisen und Gesundheit lässt du Fachleute ran.
+
+114
+00:08:57,971 --> 00:09:02,423
+Günstig ist eine Übersetzung nur, solange sie keinen teuren Irrtum erzeugt.
+
+115
+00:09:03,633 --> 00:09:08,300
+Jetzt du: Nimm die Beschreibung eines deiner Angebote, drei bis vier Sätze.
+
+116
+00:09:08,300 --> 00:09:21,365
+Lass sie ins Englische übertragen und sag dazu, für wen: „für Feriengäste, freundlich, ohne Fachwörter.“ Danach öffnest du ein neues Gespräch, fügst nur die englische Fassung ein und lässt sie zurückübersetzen.
+
+117
+00:09:21,365 --> 00:09:23,294
+Vergleiche mit deinem Original.
+
+118
+00:09:23,294 --> 00:09:24,041
+Fehlt etwas?
+
+119
+00:09:24,041 --> 00:09:26,716
+Ist ein Preis oder ein Zeitraum verrutscht?
+
+120
+00:09:26,716 --> 00:09:33,933
+Dieses Hin und Zurück ist ein einfacher Qualitätstest, den du auch in Sprachen nutzen kannst, die du nicht sprichst.
+
+121
+00:09:37,367 --> 00:09:44,732
+Lange Berichte, lange Mailketten, lange Rundschreiben: Du musst nicht alles zuerst lesen, um zu wissen, ob es dich betrifft.
+
+122
+00:09:44,732 --> 00:09:55,601
+Frag gezielt: „Was davon betrifft einen Betrieb mit fünf Mitarbeitern, und bis wann muss ich handeln?“ Das ist viel nützlicher als „Fass zusammen“, weil es deinen Blickwinkel mitgibt.
+
+123
+00:09:55,601 --> 00:09:58,274
+Die betroffenen Stellen liest du dann selbst.
+
+124
+00:09:58,274 --> 00:10:00,590
+So liest du weniger und verstehst mehr.
+
+125
+00:10:00,590 --> 00:10:06,827
+Probier das an der letzten langen Mail, die du weggeklickt hast, sofern sie nichts Vertrauliches enthält.
+
+126
+00:10:08,033 --> 00:10:11,826
+Such dir einen längeren öffentlichen Artikel aus deiner Branche.
+
+127
+00:10:11,826 --> 00:10:14,197
+Lass ihn in fünf Punkten zusammenfassen.
+
+128
+00:10:14,197 --> 00:10:18,405
+Dann lies den Artikel selbst quer und prüf: Fehlt etwas Entscheidendes?
+
+129
+00:10:18,405 --> 00:10:19,531
+Stimmen die Zahlen?
+
+130
+00:10:19,531 --> 00:10:27,117
+Danach verbesserst du deinen Auftrag, etwa: „Nenne auch Ausnahmen und Einschränkungen.“ Vergleiche die beiden Zusammenfassungen.
+
+131
+00:10:27,117 --> 00:10:32,629
+Du wirst merken, dass gerade Einschränkungen beim ersten Versuch gern unter den Tisch fallen.
+
+132
+00:10:32,629 --> 00:10:36,303
+Den verbesserten Satz übernimmst du in deine Vorlagensammlung.
+
+133
+00:10:37,533 --> 00:10:43,091
+Berichte und Protokolle haben immer denselben Aufbau, und genau das liebt ein Assistent.
+
+134
+00:10:43,091 --> 00:10:46,817
+Leg einmal deine Gliederung fest und gib sie jedes Mal mit.
+
+135
+00:10:46,817 --> 00:10:51,554
+Aus deinen Notizen entsteht dann ein Dokument, das aussieht wie das letzte.
+
+136
+00:10:51,554 --> 00:10:57,491
+Beispiel Montagebericht: Auftrag, ausgeführte Arbeiten, Material, offene Punkte, Unterschrift.
+
+137
+00:10:57,491 --> 00:11:01,848
+Du sprichst die Notiz im Auto ein, am Schreibtisch liegt der Entwurf.
+
+138
+00:11:01,848 --> 00:11:07,153
+Lass dir nichts dazuerfinden: Was du nicht gesagt hast, gehört nicht in den Bericht.
+
+139
+00:11:08,367 --> 00:11:14,270
+Die großen Büroprogramme bringen inzwischen eigene KI-Funktionen mit, abhängig von deinem Tarif.
+
+140
+00:11:14,270 --> 00:11:17,775
+Schau dort zuerst nach, deine Dateien liegen ja schon da.
+
+141
+00:11:17,775 --> 00:11:25,892
+Darüber hinaus gibt es Verbindungsdienste, die Schritte aneinanderhängen: Formular ausgefüllt, Dokument erstellt, Ablage, Nachricht.
+
+142
+00:11:25,892 --> 00:11:30,689
+Bevor du so etwas baust, beschreibe den Weg auf Papier mit allen Sonderfällen.
+
+143
+00:11:30,689 --> 00:11:32,964
+Was passiert, wenn ein Feld leer ist?
+
+144
+00:11:32,964 --> 00:11:34,809
+Wer bekommt die Fehlermeldung?
+
+145
+00:11:34,809 --> 00:11:39,667
+Diese beiden Fragen entscheiden, ob deine Automatisierung entlastet oder nervt.
+
+146
+00:11:40,900 --> 00:11:43,532
+Übung: ein Protokoll aus Stichworten.
+
+147
+00:11:43,532 --> 00:11:52,422
+Schreib zehn wirre Stichpunkte zu einer erfundenen Teambesprechung auf, mit zwei Namen, einem Termin und einer offenen Frage.
+
+148
+00:11:52,422 --> 00:11:58,254
+Gib sie ein mit dem Auftrag: „Protokoll mit Beschlüssen, Aufgaben, offenen Fragen.
+
+149
+00:11:58,254 --> 00:12:02,877
+Nichts ergänzen.“ Prüf dann: Sind alle zehn Punkte untergekommen?
+
+150
+00:12:02,877 --> 00:12:07,215
+Wurde eine Verantwortung erfunden, die du nicht genannt hast?
+
+151
+00:12:07,215 --> 00:12:10,416
+Gefällt dir der Aufbau, speicher den Auftrag.
+
+152
+00:12:10,416 --> 00:12:15,110
+Ab der nächsten echten Besprechung hast du eine fertige Schablone.
+
+153
+00:12:18,533 --> 00:12:25,001
+Ein einzelner Kniff spart Minuten, eine Kette von Schritten spart Stunden, wenn sie sauber ist.
+
+154
+00:12:25,001 --> 00:12:31,129
+Geh so vor: Erst verbindest du nur zwei Stationen, etwa Kontaktformular und Aufgabenliste.
+
+155
+00:12:31,129 --> 00:12:34,669
+Läuft das zwei Wochen ohne Panne, kommt die nächste.
+
+156
+00:12:34,669 --> 00:12:41,682
+Und setz dir einen Termin, an dem du die Kette überprüfst, denn Programme ändern sich und Abläufe auch.
+
+157
+00:12:41,682 --> 00:12:50,873
+Eine vergessene Automatisierung, die seit Monaten ins Leere läuft, ist gefährlicher als Handarbeit, weil alle glauben, es sei erledigt.
+
+158
+00:12:52,100 --> 00:12:54,681
+Drei Gewohnheiten halten die Qualität hoch.
+
+159
+00:12:54,681 --> 00:13:00,923
+Regelmäßig nachsehen, was aus den Entwürfen geworden ist: Wurde viel geändert, ist die Vorlage schlecht.
+
+160
+00:13:00,923 --> 00:13:06,685
+Rückmeldungen einsammeln, am einfachsten in einer Liste, in die jeder eine Zeile schreiben kann.
+
+161
+00:13:06,685 --> 00:13:12,267
+Und gute Lösungen dokumentieren, damit sie nicht in einem einzelnen Chatverlauf verschwinden.
+
+162
+00:13:12,267 --> 00:13:15,568
+Such dir jetzt eine Person aus, die diese Liste pflegt.
+
+163
+00:13:15,568 --> 00:13:20,490
+Ohne Zuständigkeit passiert keine der drei Gewohnheiten, so ehrlich muss man sein.
+
+164
+00:13:21,700 --> 00:13:23,516
+Ein Beispiel zum Durchdenken.
+
+165
+00:13:23,516 --> 00:13:30,781
+Ein Betrieb ertrinkt in Kundenfragen und führt den Assistenten schrittweise ein, zuerst nur bei den häufigen Fragen.
+
+166
+00:13:30,781 --> 00:13:34,414
+Genau diese Vorsicht ist der richtige Teil der Geschichte.
+
+167
+00:13:34,414 --> 00:13:40,677
+Als Ergebnis zählt nur, was vorher und nachher gemessen wurde: Antwortzeit, Rückfragen, Beschwerden.
+
+168
+00:13:40,677 --> 00:13:44,999
+Wenn dir jemand solche Erfolge ohne Ausgangswert verkauft, frag nach.
+
+169
+00:13:44,999 --> 00:13:52,890
+Und überleg für dich: Welche drei Fragen kämen bei dir zuerst dran, und woher weißt du, dass sie wirklich die häufigsten sind?
+
+170
+00:13:54,100 --> 00:13:58,949
+Drei Hilfen rund um juristische Texte, mit sehr unterschiedlichem Risiko.
+
+171
+00:13:58,949 --> 00:14:05,258
+Vorlagen entwerfen: brauchbar als Gerüst, muss aber vor der Verwendung fachlich geprüft werden.
+
+172
+00:14:05,258 --> 00:14:08,114
+Zusammenfassen: nützlich für den Überblick.
+
+173
+00:14:08,114 --> 00:14:16,882
+Recherche: Hier ist die größte Vorsicht nötig, denn Sprachmodelle erfinden gelegentlich Urteile und Aktenzeichen, die echt aussehen.
+
+174
+00:14:16,882 --> 00:14:21,132
+Übernimm nie eine Fundstelle, die du nicht selbst geöffnet hast.
+
+175
+00:14:21,132 --> 00:14:28,040
+Und allgemeine Geschäftsbedingungen aus dem Chatfenster auf die Website zu stellen, ist keine gute Idee.
+
+176
+00:14:29,267 --> 00:14:34,291
+Stell dir eine Abteilung vor, die jeden Monat Dutzende ähnliche Verträge prüft.
+
+177
+00:14:34,291 --> 00:14:40,778
+Der vernünftige Weg: Zuerst wird festgelegt, was bei einem Standardvertrag stehen muss, als Prüfliste.
+
+178
+00:14:40,778 --> 00:14:45,102
+Die KI vergleicht jeden neuen Vertrag damit und meldet Abweichungen.
+
+179
+00:14:45,102 --> 00:14:50,444
+Der Mensch schaut sich diese Stellen an und stichprobenartig auch die unauffälligen.
+
+180
+00:14:50,444 --> 00:14:56,231
+Den zweiten Teil darf man nicht weglassen, sonst merkt niemand, was die Maschine übersieht.
+
+181
+00:14:56,231 --> 00:15:00,747
+Auch hier: Ob es Zeit spart, zeigt die Stoppuhr, nicht das Bauchgefühl.
+
+182
+00:15:01,967 --> 00:15:09,402
+Mehrsprachigkeit ist für manche Betriebe ein echter Türöffner, etwa wenn Lieferanten oder Gäste aus anderen Ländern kommen.
+
+183
+00:15:09,402 --> 00:15:15,145
+Mach dir ein kleines Wörterbuch deiner Fachbegriffe: deutscher Begriff, gewünschte Übersetzung.
+
+184
+00:15:15,145 --> 00:15:17,986
+Das gibst du mit jedem Übersetzungsauftrag mit.
+
+185
+00:15:17,986 --> 00:15:23,004
+Dann heißt deine „Wartung“ nicht einmal „maintenance“ und beim nächsten Mal anders.
+
+186
+00:15:23,004 --> 00:15:29,351
+Diese Liste kostet dich zwanzig Minuten und macht deinen Auftritt in der anderen Sprache deutlich runder.
+
+187
+00:15:29,351 --> 00:15:32,737
+Ergänze sie, wenn dich jemand auf einen Fehler hinweist.
+
+188
+00:15:33,967 --> 00:15:37,022
+Ein Bericht soll in mehreren Sprachen erscheinen.
+
+189
+00:15:37,022 --> 00:15:42,820
+Der Ablauf: Erst den deutschen Text fertig und geprüft machen, dann übersetzen, nicht vorher.
+
+190
+00:15:42,820 --> 00:15:45,688
+Sonst pflegst du fünf Baustellen gleichzeitig.
+
+191
+00:15:45,688 --> 00:15:52,983
+Gib Hintergrund mit: Wer liest, welche Begriffe bleiben unübersetzt, wie werden Zahlen und Datumsangaben geschrieben?
+
+192
+00:15:52,983 --> 00:15:57,348
+Gerade Daten sind eine Falle, in manchen Ländern steht der Monat vorn.
+
+193
+00:15:57,348 --> 00:16:05,017
+Und kontrolliere die übersetzte Fassung auf vollständige Abschnitte, bei langen Texten wird gelegentlich einer ausgelassen.
+
+194
+00:16:06,233 --> 00:16:09,809
+Noch einmal Zusammenfassen, jetzt mit Blick auf die Form.
+
+195
+00:16:09,809 --> 00:16:13,009
+Für die Chefin fünf Zeilen mit Entscheidungsbedarf.
+
+196
+00:16:13,009 --> 00:16:15,016
+Für das Team eine Aufgabenliste.
+
+197
+00:16:15,016 --> 00:16:17,965
+Für die Ablage eine Gliederung mit Stichworten.
+
+198
+00:16:17,965 --> 00:16:22,482
+Derselbe Bericht, drei Ausgaben, und du sagst einfach, welche du willst.
+
+199
+00:16:22,482 --> 00:16:28,630
+Wichtig ist, dass alle auf dem gleichen Original beruhen und dieses verlinkt oder abgelegt bleibt.
+
+200
+00:16:28,630 --> 00:16:34,903
+Sonst diskutieren nachher drei Leute über drei Zusammenfassungen und keiner hat den Bericht gelesen.
+
+201
+00:16:36,133 --> 00:16:38,258
+Deine Übung dazu in vier Schritten.
+
+202
+00:16:38,258 --> 00:16:40,565
+Nimm einen längeren unkritischen Text.
+
+203
+00:16:40,565 --> 00:16:43,479
+Formuliere den Auftrag mit Zielperson und Länge.
+
+204
+00:16:43,479 --> 00:16:46,514
+Lies das Ergebnis und vergleiche mit dem Original.
+
+205
+00:16:46,514 --> 00:16:53,616
+Schärfe nach, zum Beispiel: „Trenne Fakten und Meinungen.“ Schreib dir auf, welche Ergänzung am meisten gebracht hat.
+
+206
+00:16:53,616 --> 00:16:55,984
+Der Zeitaufwand ist eine Viertelstunde.
+
+207
+00:16:55,984 --> 00:17:05,393
+Danach hast du ein Gefühl dafür, wo du Zusammenfassungen vertrauen kannst und wo du selbst lesen musst, und dieses Gefühl ist mehr wert als jede Anleitung.
+
+208
+00:17:08,800 --> 00:17:13,674
+Texterkennung, oft OCR genannt, macht aus einem Bild von Text wieder bearbeitbaren Text.
+
+209
+00:17:13,674 --> 00:17:18,825
+Du kennst das, wenn du einen Brief fotografierst und plötzlich Wörter daraus kopieren kannst.
+
+210
+00:17:18,825 --> 00:17:24,419
+Viele Assistenten lesen ein Foto heute direkt, du brauchst für Einzelfälle gar kein eigenes Programm.
+
+211
+00:17:24,419 --> 00:17:30,511
+Probier es mit etwas Harmlosem: Fotografier eine Verpackung oder ein Infoblatt und lass dir den Text ausgeben.
+
+212
+00:17:30,511 --> 00:17:32,228
+Vergleich dann Zeile für Zeile.
+
+213
+00:17:32,228 --> 00:17:34,610
+So siehst du gleich, wie gut dein Foto war.
+
+214
+00:17:38,033 --> 00:17:41,316
+Warum klappt die Erkennung mal gut und mal schlecht?
+
+215
+00:17:41,316 --> 00:17:42,768
+Meist liegt es am Bild.
+
+216
+00:17:42,768 --> 00:17:46,240
+Die Software sucht Muster, die wie Buchstaben aussehen.
+
+217
+00:17:46,240 --> 00:17:51,480
+Schatten, Knicke, schräge Aufnahme und winzige Schrift machen ihr das Leben schwer.
+
+218
+00:17:51,480 --> 00:17:59,497
+Deine Faustregeln: Blatt flach hinlegen, Licht von der Seite ohne Spiegelung, Kamera parallel darüber, das ganze Blatt im Bild.
+
+219
+00:17:59,497 --> 00:18:03,221
+Viele Handys haben eine Scan-Funktion, die das geraderückt.
+
+220
+00:18:03,221 --> 00:18:07,703
+Die halbe Minute für ein gutes Foto spart dir zehn Minuten Korrigieren.
+
+221
+00:18:08,933 --> 00:18:10,109
+Wo begegnet dir das?
+
+222
+00:18:10,109 --> 00:18:14,988
+Beim Archivieren alter Unterlagen, beim Erfassen von Belegen und beim Wiederfinden.
+
+223
+00:18:14,988 --> 00:18:22,395
+Der letzte Punkt wird unterschätzt: Sobald ein Scan durchsuchbar ist, findest du die Rechnung vom vorletzten Jahr in Sekunden.
+
+224
+00:18:22,395 --> 00:18:26,392
+Dafür reicht oft die Funktion in deinem Scanner oder Ablageprogramm.
+
+225
+00:18:26,392 --> 00:18:31,271
+Beachte, dass für steuerlich wichtige Belege eigene Regeln zur Aufbewahrung gelten.
+
+226
+00:18:31,271 --> 00:18:34,562
+Frag deine Steuerberatung, bevor du Originale wegwirfst.
+
+227
+00:18:34,562 --> 00:18:38,383
+Das Foto allein ist nicht automatisch eine ordnungsgemäße Ablage.
+
+228
+00:18:39,600 --> 00:18:49,829
+Vereinfacht passiert Folgendes: Das Bild wird in Bereiche und Zeichen zerlegt, jedes Zeichen mit bekannten Mustern verglichen und wieder zu Wörtern zusammengesetzt.
+
+229
+00:18:49,829 --> 00:18:54,631
+Moderne Verfahren nutzen zusätzlich den Zusammenhang, um Unklares zu erraten.
+
+230
+00:18:54,631 --> 00:19:00,431
+Und genau da liegt die Tücke: Aus einer verschmierten Zahl wird eine plausible, aber falsche.
+
+231
+00:19:00,431 --> 00:19:04,485
+Bei Fließtext fällt das auf, bei Beträgen und Kontonummern nicht.
+
+232
+00:19:04,485 --> 00:19:11,720
+Deshalb gilt für alles mit Zahlen: Vergleich mit dem Original, mindestens in Stichproben, bei Zahlungen vollständig.
+
+233
+00:19:12,933 --> 00:19:14,428
+Drei typische Einsätze.
+
+234
+00:19:14,428 --> 00:19:20,928
+Alte Ordner digitalisieren, Angaben aus Formularen übernehmen und große Ablagen durchsuchbar machen.
+
+235
+00:19:20,928 --> 00:19:25,218
+Mein Vorschlag für den Start: Nicht das Archiv von zwanzig Jahren.
+
+236
+00:19:25,218 --> 00:19:26,323
+Fang ab heute an.
+
+237
+00:19:26,323 --> 00:19:33,928
+Alles, was neu hereinkommt, wird gescannt und nach einem festen Muster benannt, etwa Jahr, Monat, Tag, Absender, Art.
+
+238
+00:19:33,928 --> 00:19:38,023
+Alte Unterlagen holst du nur nach, wenn du sie ohnehin anfasst.
+
+239
+00:19:38,023 --> 00:19:42,443
+So wächst die Ordnung mit, statt dass ein Riesenprojekt nie beginnt.
+
+240
+00:19:43,667 --> 00:19:49,605
+Schneller erfasst, leichter gefunden, weniger Tippfehler beim Abschreiben: Das sind die Gewinne.
+
+241
+00:19:49,605 --> 00:19:56,037
+Das Wort „genauer“ lies bitte mit Augenmaß, denn Erkennungsfehler sind nur andere Fehler als Tippfehler.
+
+242
+00:19:56,037 --> 00:20:02,903
+Rechne ehrlich: Wie viele Belege pro Monat, wie viele Minuten je Beleg heute, wie viele mit Scan und Kontrolle?
+
+243
+00:20:02,903 --> 00:20:05,934
+Bei zehn Belegen lohnt kaum eine Spezialsoftware.
+
+244
+00:20:05,934 --> 00:20:13,047
+Bei mehreren hundert schau dir an, was deine Buchhaltungssoftware schon kann, dort ist die Erkennung oft eingebaut.
+
+245
+00:20:14,267 --> 00:20:19,349
+Spiel den Weg einmal selbst durch, mit einem erfundenen oder unkritischen Beleg.
+
+246
+00:20:19,349 --> 00:20:20,238
+Fotografieren.
+
+247
+00:20:20,238 --> 00:20:22,843
+Bild prüfen: scharf, gerade, vollständig?
+
+248
+00:20:22,843 --> 00:20:29,005
+Text erkennen lassen mit dem Auftrag: „Gib Datum, Absender, Positionen und Summe als Tabelle aus.
+
+249
+00:20:29,005 --> 00:20:35,803
+Unleserliches markierst du.“ Danach nachkontrollieren: Addiere die Positionen und vergleiche mit der Summe.
+
+250
+00:20:35,803 --> 00:20:38,662
+Stimmt das nicht, steckt ein Lesefehler drin.
+
+251
+00:20:38,662 --> 00:20:45,777
+Diese Rechenprobe ist dein einfachster Wächter, und du kannst den Assistenten auch bitten, sie selbst zu zeigen.
+
+252
+00:20:47,000 --> 00:20:57,471
+Erkennung und Assistent zusammen ergeben eine kleine Kette: Papier wird Text, der Text wird zusammengefasst oder befragt, die wichtigen Angaben landen in einer Tabelle.
+
+253
+00:20:57,471 --> 00:21:05,449
+So kannst du etwa aus einem Stapel Angebote deiner Lieferanten eine Vergleichsübersicht machen: Preis, Lieferzeit, Zahlungsziel.
+
+254
+00:21:05,449 --> 00:21:08,067
+Lass dir zu jeder Zeile die Quelle nennen.
+
+255
+00:21:08,067 --> 00:21:15,173
+Und entscheide selbst, denn das billigste Angebot mit dem Kleingedruckten erkennt man oft erst beim genauen Lesen.
+
+256
+00:21:15,173 --> 00:21:18,040
+Die Tabelle ist die Landkarte, nicht das Ziel.
+
+257
+00:21:19,267 --> 00:21:25,806
+Dokumente erzeugen lassen geht in beide Richtungen: aus Text eine Tabelle und aus einer Tabelle Text.
+
+258
+00:21:25,806 --> 00:21:31,891
+Ein Beispiel: Du hast eine Liste von Terminen und willst je Kunde eine freundliche Erinnerung.
+
+259
+00:21:31,891 --> 00:21:37,459
+Der Assistent baut das Muster, das Seriendruck- oder Mailprogramm setzt die Namen ein.
+
+260
+00:21:37,459 --> 00:21:41,085
+So müssen die echten Daten gar nicht in den Assistenten.
+
+261
+00:21:41,085 --> 00:21:46,652
+Merk dir diesen Trick: Die KI schreibt die Schablone, dein eigenes Programm füllt sie.
+
+262
+00:21:46,652 --> 00:21:49,307
+Das ist bequem und datensparsam zugleich.
+
+263
+00:21:50,533 --> 00:21:57,167
+Wöchentliche Berichte binden oft viel Zeit, wenn Zahlen und Statusstände mühsam von Hand zusammengesucht werden.
+
+264
+00:21:57,167 --> 00:22:06,169
+Eleganter geht es vollautomatisiert: Die Rohdaten laufen direkt in eine strukturierte Tabelle ein, aus der ein Sprachmodell den fertigen Text generiert.
+
+265
+00:22:06,169 --> 00:22:14,223
+Du sparst dir das manuelle Zusammenkopieren, senkst den Aufwand spürbar und erhältst verlässliche Berichte in gleichbleibender Qualität.
+
+266
+00:22:15,433 --> 00:22:20,952
+Ob Microsoft, Google oder ein Verbindungsdienst: Alle versprechen nahtloses Arbeiten.
+
+267
+00:22:20,952 --> 00:22:23,160
+Deine Aufgabe ist nüchtern prüfen.
+
+268
+00:22:23,160 --> 00:22:25,692
+Was ist in eurem Tarif schon enthalten?
+
+269
+00:22:25,692 --> 00:22:26,991
+Wo liegen die Daten?
+
+270
+00:22:26,991 --> 00:22:30,497
+Wer darf Abläufe anlegen und wer behält den Überblick?
+
+271
+00:22:30,497 --> 00:22:38,158
+Gerade Verbindungsdienste lassen sich von jedem schnell zusammenklicken, und bald weiß niemand mehr, was wohin fließt.
+
+272
+00:22:38,158 --> 00:22:43,028
+Führ eine kurze Liste aller Automatisierungen mit Zweck und Ansprechperson.
+
+273
+00:22:43,028 --> 00:22:47,053
+Das ist in zehn Minuten angelegt und rettet dich im Ernstfall.
+
+274
+00:22:48,267 --> 00:22:52,100
+Wenn etwas im Kleinen funktioniert, willst du mehr davon.
+
+275
+00:22:52,100 --> 00:23:00,507
+Skaliere in dieser Reihenfolge: Erst den Ablauf standardisieren, sodass eine zweite Person ihn ohne Erklärung ausführen kann.
+
+276
+00:23:00,507 --> 00:23:02,592
+Dann an mehr Stellen einsetzen.
+
+277
+00:23:02,592 --> 00:23:05,215
+Und erst dann technisch fest verbinden.
+
+278
+00:23:05,215 --> 00:23:12,412
+„Unbegrenzt“ ist in der Praxis nichts, jede Nutzung kostet etwas, und jede Verbindung will gepflegt werden.
+
+279
+00:23:12,412 --> 00:23:19,407
+Rechne vor jeder Ausweitung neu: Was spart sie, was kostet sie, und wer kümmert sich, wenn sie ausfällt?
+
+280
+00:23:20,633 --> 00:23:21,956
+Ein Blick nach vorn.
+
+281
+00:23:21,956 --> 00:23:24,271
+Heute helfen Assistenten auf Zuruf.
+
+282
+00:23:24,271 --> 00:23:29,561
+Zunehmend erledigen sie mehrere Schritte selbst und melden sich mit Ergebnissen.
+
+283
+00:23:29,561 --> 00:23:32,604
+Wie schnell das bei dir ankommt, weiß niemand.
+
+284
+00:23:32,604 --> 00:23:41,201
+Du kannst dich trotzdem vorbereiten, ohne zu raten: Ordne deine Ablage, schreib deine Abläufe auf und gewöhn dein Team ans Prüfen.
+
+285
+00:23:41,201 --> 00:23:44,376
+Das nützt dir heute schon und morgen erst recht.
+
+286
+00:23:44,376 --> 00:23:49,203
+Und leg fest, was nie ohne Freigabe geschieht: senden, löschen, bezahlen.
+
+287
+00:23:50,433 --> 00:23:52,181
+Woran scheitern Büro-Lösungen?
+
+288
+00:23:52,181 --> 00:23:53,462
+Selten an der Technik.
+
+289
+00:23:53,462 --> 00:23:57,247
+Meist daran, dass sie umständlich sind oder unzuverlässig wirken.
+
+290
+00:23:57,247 --> 00:24:04,120
+Achte deshalb auf zwei Dinge: Die Qualität muss so gut sein, dass Nachbessern nicht länger dauert als Selberschreiben.
+
+291
+00:24:04,120 --> 00:24:09,361
+Und der Weg dorthin muss kurz sein, am besten ein Klick von dort, wo man ohnehin arbeitet.
+
+292
+00:24:09,361 --> 00:24:12,331
+Frag nach zwei Wochen dein Team: „Nutzt du es noch?
+
+293
+00:24:12,331 --> 00:24:16,233
+Wenn nein, warum?“ Die Antwort ist wertvoller als jedes Datenblatt.
+
+294
+00:24:17,467 --> 00:24:23,075
+Fang klein an, etwa bei wiederkehrenden Routine-Mails, und sammle erste Erfahrungen ohne Risiko.
+
+295
+00:24:23,075 --> 00:24:30,729
+Funktionierende Prompts und Abläufe hältst du direkt in einem gemeinsamen Dokument fest, damit alle im Team darauf aufbauen können.
+
+296
+00:24:30,729 --> 00:24:37,272
+Plane außerdem kurze Workshops ein, um euch regelmäßig auszutauschen und neue Einsatzmöglichkeiten zu entdecken.
+
+297
+00:24:37,272 --> 00:24:41,537
+So wird KI Schritt für Schritt zum verlässlichen Begleiter im Büroalltag.
+
+298
+00:24:42,767 --> 00:24:45,497
+Wo stand noch mal die Regel für Reisekosten?
+
+299
+00:24:45,497 --> 00:24:47,545
+Solche Suchen fressen still Zeit.
+
+300
+00:24:47,545 --> 00:24:54,991
+Die Idee im Beispiel: Internes Wissen wird gesammelt, und ein Assistent beantwortet Fragen daraus mit Angabe der Quelle.
+
+301
+00:24:54,991 --> 00:25:00,699
+Das Entscheidende passiert vorher: Die Unterlagen müssen aktuell sein, Veraltetes muss raus.
+
+302
+00:25:00,699 --> 00:25:06,160
+Und Zugriffsrechte müssen gelten, nicht jeder darf alles lesen, etwa Personalunterlagen.
+
+303
+00:25:06,160 --> 00:25:09,448
+Fang mit einem Bereich an, zum Beispiel Einarbeitung.
+
+304
+00:25:09,448 --> 00:25:12,427
+Dort merkst du schnell, welche Antworten fehlen.
+
+305
+00:25:13,633 --> 00:25:16,807
+Jetzt baust du deinen eigenen Ablauf, halte an.
+
+306
+00:25:16,807 --> 00:25:20,858
+Nimm die Aufgabe, die du ganz am Anfang aufgeschrieben hast.
+
+307
+00:25:20,858 --> 00:25:22,479
+Zerlege sie in Schritte.
+
+308
+00:25:22,479 --> 00:25:27,273
+Schreib hinter jeden Schritt: Mensch, Assistent oder normales Programm.
+
+309
+00:25:27,273 --> 00:25:31,527
+Markier mit einem roten Punkt, wo geprüft und freigegeben wird.
+
+310
+00:25:31,527 --> 00:25:36,456
+Dann test den Ablauf einmal mit einem erfundenen Fall und stopp die Zeit.
+
+311
+00:25:36,456 --> 00:25:39,292
+Hakt es irgendwo, ändere nur diese Stelle.
+
+312
+00:25:39,292 --> 00:25:43,613
+Wenn du magst, zeig deine Skizze jemandem, der die Arbeit kennt.
+
+313
+00:25:47,033 --> 00:25:52,319
+Ein Online-Handel mit immer mehr Anfragen setzt einen Chatbot für Standardfragen ein.
+
+314
+00:25:52,319 --> 00:25:57,854
+Überleg, was darunter fällt: Wo ist mein Paket, wie sende ich zurück, welche Größe passt.
+
+315
+00:25:57,854 --> 00:26:03,514
+Dafür braucht der Bot Zugriff auf verlässliche Daten, sonst erfindet er einen Lieferstatus.
+
+316
+00:26:03,514 --> 00:26:11,349
+Alles mit Ärger, Geld oder Ausnahmen geht an Menschen, samt bisherigem Gesprächsverlauf, damit niemand alles wiederholen muss.
+
+317
+00:26:11,349 --> 00:26:16,573
+Gemessen werden gelöste Anfragen und Zufriedenheit, nicht nur abgewimmelte Kontakte.
+
+318
+00:26:17,800 --> 00:26:21,070
+Die beste Lösung nützt nichts, wenn keiner mitmacht.
+
+319
+00:26:21,070 --> 00:26:26,919
+Sorgen sind verständlich: Werde ich überflüssig, mache ich etwas falsch, wird mir zugeschaut?
+
+320
+00:26:26,919 --> 00:26:28,177
+Sprich das offen an.
+
+321
+00:26:28,177 --> 00:26:35,849
+Beteilige die Leute an der Auswahl der Aufgabe, biete kurze Übungen mit eigenen Fällen an und lobe das Melden von Fehlern.
+
+322
+00:26:35,849 --> 00:26:41,698
+Zeig Fortschritte, etwa gesparte Zeit, die wieder dem Kunden oder dem Feierabend zugutekommt.
+
+323
+00:26:41,698 --> 00:26:45,094
+Und erlaub ausdrücklich, etwas nicht mit KI zu machen.
+
+324
+00:26:45,094 --> 00:26:48,050
+Vertrauen entsteht, wenn niemand gedrängt wird.
+
+325
+00:26:51,467 --> 00:26:56,697
+Zum Abschluss noch einmal der Schutz, weil er im Büroalltag am leichtesten verrutscht.
+
+326
+00:26:56,697 --> 00:26:59,798
+Geschäftskonto mit Vertrag, keine privaten Zugänge.
+
+327
+00:26:59,798 --> 00:27:01,501
+Nur eingeben, was nötig ist.
+
+328
+00:27:01,501 --> 00:27:04,603
+Zugriffe regeln und ab und zu prüfen, wer was darf.
+
+329
+00:27:04,603 --> 00:27:07,522
+Und eine Person, die man ohne Scheu fragen kann.
+
+330
+00:27:07,522 --> 00:27:12,752
+Schreib deine drei wichtigsten Regeln auf eine Karte und leg sie neben den Bildschirm.
+
+331
+00:27:12,752 --> 00:27:19,077
+Im nächsten Modul geht es um Excel und Daten, dort wird aus deinen sauberen Listen endlich eine Antwort.

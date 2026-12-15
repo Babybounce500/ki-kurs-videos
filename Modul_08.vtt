@@ -1,0 +1,1381 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.562
+Heute baust du etwas, das man anklicken kann: deine eigene Webseite.
+
+2
+00:00:04.562 --> 00:00:08.418
+Vielleicht denkst du, dafür muss man Informatik studiert haben.
+
+3
+00:00:08.418 --> 00:00:09.336
+Muss man nicht.
+
+4
+00:00:09.336 --> 00:00:17.232
+Du beschreibst, was du willst, die KI schreibt den Code, und du lernst, genug davon zu verstehen, um ihn zu prüfen und zu ändern.
+
+5
+00:00:17.232 --> 00:00:19.864
+Mach dieses Modul unbedingt am Rechner mit.
+
+6
+00:00:19.864 --> 00:00:22.007
+Zuschauen allein bringt hier wenig.
+
+7
+00:00:22.007 --> 00:00:27.087
+Halte nach jedem Schritt an und probier ihn aus, auch wenn es beim ersten Mal hakt.
+
+8
+00:00:27.087 --> 00:00:28.434
+Gerade dann lernst du.
+
+9
+00:00:28.434 --> 00:00:32.228
+Öffne jetzt das Arbeitsheft und daneben deinen KI-Assistenten.
+
+10
+00:00:32.228 --> 00:00:39.635
+Du bearbeitest dieses Modul zusammen mit der KI: Kopier den Lern-Coach für Modul 8 hinein, oder nimm die Übungen einzeln.
+
+11
+00:00:39.635 --> 00:00:42.940
+Bei jeder Übung hältst du das Video an und machst mit.
+
+12
+00:00:46.367 --> 00:00:48.520
+HTML ist das Gerüst jeder Seite.
+
+13
+00:00:48.520 --> 00:00:53.903
+Stell dir ein Haus vor: HTML sind Wände, Dach und Türöffnungen, noch ohne Farbe.
+
+14
+00:00:53.903 --> 00:00:59.421
+Es sagt dem Browser, das hier ist eine Überschrift, das ein Absatz, das ein Knopf.
+
+15
+00:00:59.421 --> 00:01:06.217
+Die Zeichen in spitzen Klammern heißen Tags und kommen meist paarweise, einer öffnet, einer schließt.
+
+16
+00:01:06.217 --> 00:01:08.707
+Mehr Theorie brauchst du jetzt nicht.
+
+17
+00:01:08.707 --> 00:01:14.494
+Ruf irgendeine Seite auf, drück Strg und U und schau dir an, wie das in echt aussieht.
+
+18
+00:01:14.494 --> 00:01:16.917
+Keine Sorge, deins wird viel kürzer.
+
+19
+00:01:18.133 --> 00:01:19.670
+Jetzt lässt du schreiben.
+
+20
+00:01:19.670 --> 00:01:23.909
+Nimm den Auftrag von der Folie und gib ihn in deinen Assistenten ein.
+
+21
+00:01:23.909 --> 00:01:28.026
+Du bekommst ein kurzes Stück Code zurück: Überschrift, Text, Knopf.
+
+22
+00:01:28.026 --> 00:01:35.339
+Bitte direkt danach: „Erklär mir jede Zeile in einem Satz.“ Das ist der Unterschied zwischen Abschreiben und Verstehen.
+
+23
+00:01:35.339 --> 00:01:39.701
+Und dann ändere selbst eine Kleinigkeit im Text, bevor du weitermachst.
+
+24
+00:01:39.701 --> 00:01:45.723
+In dem Moment, in dem deine eigenen Worte im Browser stehen, fühlt es sich nach deinem Projekt an.
+
+25
+00:01:46.933 --> 00:01:50.292
+So kommt der Code vom Chat auf deinen Rechner.
+
+26
+00:01:50.292 --> 00:01:55.548
+Markieren, kopieren, in einen Editor einfügen, als index.html speichern.
+
+27
+00:01:55.548 --> 00:02:03.943
+Als Editor empfehle ich Visual Studio Code, der ist kostenlos und färbt den Code ein, sodass du Fehler eher siehst.
+
+28
+00:02:03.943 --> 00:02:06.353
+Der normale Texteditor geht auch.
+
+29
+00:02:06.353 --> 00:02:11.755
+Leg vorher einen eigenen Ordner für das Projekt an, etwa „meine-webseite“.
+
+30
+00:02:11.755 --> 00:02:15.186
+Alles, was zur Seite gehört, kommt dort hinein.
+
+31
+00:02:15.186 --> 00:02:19.493
+Das erspart dir später das Suchen und kaputte Bildverweise.
+
+32
+00:02:20.700 --> 00:02:23.505
+Speichern, Ordner öffnen, Doppelklick.
+
+33
+00:02:23.505 --> 00:02:25.940
+Deine Seite erscheint im Browser.
+
+34
+00:02:25.940 --> 00:02:28.745
+Zwei Stolpersteine treffen fast jeden.
+
+35
+00:02:28.745 --> 00:02:34.723
+Erstens heißt die Datei heimlich index.html.txt, weil Windows Endungen versteckt.
+
+36
+00:02:34.723 --> 00:02:38.561
+Schalte im Explorer die Dateinamenerweiterungen ein.
+
+37
+00:02:38.561 --> 00:02:42.842
+Zweitens siehst du eine alte Fassung: Hast du gespeichert?
+
+38
+00:02:42.842 --> 00:02:45.720
+Dann lade mit Strg, Umschalt und R neu.
+
+39
+00:02:45.720 --> 00:02:49.779
+Merk dir den Dreischritt: ändern, speichern, neu laden.
+
+40
+00:02:49.779 --> 00:02:52.510
+Den wirst du heute hundertmal machen.
+
+41
+00:02:53.733 --> 00:02:56.100
+Fehler gehören dazu, auch bei Profis.
+
+42
+00:02:56.100 --> 00:03:00.193
+Meist fehlt ein schließendes Zeichen oder ein Anführungszeichen.
+
+43
+00:03:00.193 --> 00:03:06.589
+Drück im Browser F12, dann öffnen sich die Entwicklerwerkzeuge, und in der Konsole stehen Meldungen.
+
+44
+00:03:06.589 --> 00:03:14.200
+Kopier die Meldung und den Code in den Assistenten und schreib dazu, was du erwartet hast und was stattdessen passiert.
+
+45
+00:03:14.200 --> 00:03:20.723
+Diese drei Angaben, Meldung, Erwartung, Wirklichkeit, führen viel schneller zum Ziel als „geht nicht“.
+
+46
+00:03:21.933 --> 00:03:26.818
+Erste Etappe geschafft: Du hast Code erzeugen lassen, gespeichert und im Browser gesehen.
+
+47
+00:03:26.818 --> 00:03:31.153
+Unterschätz das nicht, das ist der komplette Grundkreislauf der Webentwicklung.
+
+48
+00:03:31.153 --> 00:03:35.982
+Mach jetzt eine kurze Probe ohne Anleitung: Ändere die Überschrift, speichere, lade neu.
+
+49
+00:03:35.982 --> 00:03:37.958
+Klappt das aus dem Kopf, geh weiter.
+
+50
+00:03:37.958 --> 00:03:41.306
+Wenn nicht, schau dir die letzten drei Folien noch einmal an.
+
+51
+00:03:41.306 --> 00:03:44.653
+Als Nächstes holen wir die Seite von deinem Rechner ins Netz.
+
+52
+00:03:45.867 --> 00:03:48.517
+Im Moment sieht nur dein Computer die Seite.
+
+53
+00:03:48.517 --> 00:03:53.937
+Damit andere sie aufrufen können, muss sie auf einem Server liegen, das nennt man Hosting.
+
+54
+00:03:53.937 --> 00:03:59.538
+Für einfache Seiten ohne Datenbank gibt es kostenlose Angebote, eines davon ist GitHub Pages.
+
+55
+00:03:59.538 --> 00:04:02.851
+Überleg vorher kurz: Was soll diese erste Seite zeigen?
+
+56
+00:04:02.851 --> 00:04:10.138
+Nichts, was du nicht öffentlich sehen willst, keine privaten Telefonnummern, keine Fotos anderer Menschen ohne Erlaubnis.
+
+57
+00:04:10.138 --> 00:04:12.367
+Öffentlich heißt wirklich öffentlich.
+
+58
+00:04:13.600 --> 00:04:16.110
+GitHub ist ein Speicherort für Projekte.
+
+59
+00:04:16.110 --> 00:04:23.515
+Du legst ein Konto an, bestätigst die Mail und erstellst ein sogenanntes Repository, also einen Projektordner im Netz.
+
+60
+00:04:23.515 --> 00:04:27.280
+Schalte für dein Konto gleich die Zwei-Faktor-Anmeldung ein.
+
+61
+00:04:27.280 --> 00:04:32.049
+Beim kostenlosen Konto muss das Repository für GitHub Pages öffentlich sein.
+
+62
+00:04:32.049 --> 00:04:36.065
+Jeder kann dann auch deine Dateien lesen, samt früheren Ständen.
+
+63
+00:04:36.065 --> 00:04:40.960
+Wähl den Benutzernamen mit Bedacht, er taucht in der Adresse deiner Seite auf.
+
+64
+00:04:42.167 --> 00:04:49.427
+Im neuen Repository klickst du auf Dateien hinzufügen, dann hochladen, und ziehst deine index.html hinein.
+
+65
+00:04:49.427 --> 00:04:51.550
+Unten bestätigst du mit Commit.
+
+66
+00:04:51.550 --> 00:04:55.386
+Ein Commit ist ein gespeicherter Stand mit kurzer Notiz.
+
+67
+00:04:55.386 --> 00:05:00.660
+Schreib in die Notiz, was du getan hast, etwa „erste Version der Startseite“.
+
+68
+00:05:00.660 --> 00:05:03.262
+In drei Monaten bist du dankbar dafür.
+
+69
+00:05:03.262 --> 00:05:10.797
+Wichtig ist der genaue Dateiname, denn die index.html ist die Datei, die ein Server als Startseite ausliefert.
+
+70
+00:05:12.000 --> 00:05:16.156
+In den Einstellungen des Repositorys findest du den Bereich Pages.
+
+71
+00:05:16.156 --> 00:05:19.620
+Dort wählst du den Zweig, meist „main“, und speicherst.
+
+72
+00:05:19.620 --> 00:05:22.706
+Nach kurzer Zeit zeigt GitHub dir die Adresse an.
+
+73
+00:05:22.706 --> 00:05:24.910
+Die Menüs ändern sich gelegentlich.
+
+74
+00:05:24.910 --> 00:05:33.286
+Sieht es bei dir anders aus, mach ein Bildschirmfoto ohne persönliche Daten und frag den Assistenten, wo die Einstellung jetzt liegt.
+
+75
+00:05:33.286 --> 00:05:35.301
+Öffne die neue Adresse am Handy.
+
+76
+00:05:35.301 --> 00:05:37.820
+Das ist der schöne Moment dieses Moduls.
+
+77
+00:05:39.033 --> 00:05:42.121
+Änderst du etwas, muss die neue Datei wieder hoch.
+
+78
+00:05:42.121 --> 00:05:47.988
+Danach braucht es oft ein, zwei Minuten, und dein Browser zeigt manchmal noch die alte Fassung.
+
+79
+00:05:47.988 --> 00:05:53.360
+Also: warten, neu laden mit Strg, Umschalt und R, notfalls im privaten Fenster ansehen.
+
+80
+00:05:53.360 --> 00:05:58.856
+Bevor du suchst, was am Code falsch sei, prüf erst, ob überhaupt die neue Datei oben ist.
+
+81
+00:05:58.856 --> 00:06:02.623
+Das klingt banal und kostet in der Praxis die meisten Nerven.
+
+82
+00:06:03.833 --> 00:06:08.304
+Du hast ein Konto, ein Repository und eine Seite, die weltweit erreichbar ist.
+
+83
+00:06:08.304 --> 00:06:14.896
+Schick die Adresse an jemanden, dem du vertraust, und bitte um eine Rückmeldung: Was verstehst du in fünf Sekunden?
+
+84
+00:06:14.896 --> 00:06:17.189
+Diese Frage ist mehr wert als jedes Lob.
+
+85
+00:06:17.189 --> 00:06:21.832
+Bevor die Seite allerdings geschäftlich genutzt wird, fehlt noch etwas Wichtiges.
+
+86
+00:06:21.832 --> 00:06:25.443
+Darum geht es auf der nächsten Folie, bitte nicht überspringen.
+
+87
+00:06:26.667 --> 00:06:32.696
+Wer eine Seite geschäftlich betreibt, braucht in Deutschland ein Impressum und eine Datenschutzerklärung.
+
+88
+00:06:32.696 --> 00:06:39.873
+Was genau hinein muss, hängt von deinem Betrieb ab, dafür nutzt du einen verlässlichen Generator oder fragst rechtlichen Rat.
+
+89
+00:06:39.873 --> 00:06:46.534
+Schriften bindest du lokal ein, weil beim Nachladen von fremden Servern die Adresse deiner Besucher übertragen wird.
+
+90
+00:06:46.534 --> 00:06:51.702
+Und die sogenannte Viewport-Angabe sorgt dafür, dass das Handy die Seite richtig skaliert.
+
+91
+00:06:51.702 --> 00:06:53.367
+Bitte die KI, sie einzubauen.
+
+92
+00:06:54.600 --> 00:06:56.435
+Jetzt kommt Farbe ans Haus.
+
+93
+00:06:56.435 --> 00:07:00.920
+CSS bestimmt das Aussehen: Farben, Schriften, Abstände, Anordnung.
+
+94
+00:07:00.920 --> 00:07:06.289
+Die Trennung ist sinnvoll: HTML sagt, was etwas ist, CSS sagt, wie es aussieht.
+
+95
+00:07:06.289 --> 00:07:14.376
+Überleg dir vor dem ersten Auftrag zwei Farben und eine Stimmung, zum Beispiel „ruhig und handwerklich“ statt „modern“.
+
+96
+00:07:14.376 --> 00:07:20.220
+Je genauer du das beschreibst, desto weniger sieht deine Seite aus wie tausend andere.
+
+97
+00:07:21.433 --> 00:07:28.154
+Für den Anfang schreibst du das CSS direkt in deine HTML-Datei, in einen Abschnitt namens style im Kopfbereich.
+
+98
+00:07:28.154 --> 00:07:31.968
+Du brauchst keine zweite Datei und siehst sofort, was passiert.
+
+99
+00:07:31.968 --> 00:07:37.235
+Eine Regel besteht aus drei Teilen: wen sie betrifft, welche Eigenschaft, welcher Wert.
+
+100
+00:07:37.235 --> 00:07:40.444
+Ändere jetzt selbst die Hintergrundfarbe im Beispiel.
+
+101
+00:07:40.444 --> 00:07:44.803
+Nimm ruhig etwas Schrilles, nur um zu sehen, dass du die Kontrolle hast.
+
+102
+00:07:46.033 --> 00:07:50.841
+Nun lässt du die KI gestalten: dunkler Hintergrund, helle Schrift, blaue Knöpfe.
+
+103
+00:07:50.841 --> 00:07:56.311
+Häng deine bestehende Seite an den Auftrag an, damit die Regeln zu deinen Elementen passen.
+
+104
+00:07:56.311 --> 00:08:05.627
+Und verlange Lesbarkeit: „Achte auf ausreichenden Kontrast.“ Grau auf Dunkelblau sieht am großen Monitor edel aus und ist am Handy in der Sonne unsichtbar.
+
+105
+00:08:05.627 --> 00:08:09.593
+Schau dir das Ergebnis mit den Augen deiner älteren Kundschaft an.
+
+106
+00:08:10.800 --> 00:08:13.403
+Code einfügen, speichern, neu laden, anschauen.
+
+107
+00:08:13.403 --> 00:08:20.769
+Passiert nichts, liegt es häufig an einer fehlenden geschweiften Klammer oder daran, dass der Block außerhalb von style gelandet ist.
+
+108
+00:08:20.769 --> 00:08:26.307
+In den Entwicklerwerkzeugen kannst du ein Element anklicken und siehst, welche Regeln darauf wirken.
+
+109
+00:08:26.307 --> 00:08:28.799
+Durchgestrichene Zeilen wurden überschrieben.
+
+110
+00:08:28.799 --> 00:08:30.959
+So findest du Konflikte, ohne zu raten.
+
+111
+00:08:30.959 --> 00:08:34.780
+Bitte die KI um Hilfe und schick genau das Element und die Regel mit.
+
+112
+00:08:36.000 --> 00:08:38.577
+Feinschliff bei Farben, Schrift und Knöpfen.
+
+113
+00:08:38.577 --> 00:08:42.500
+Ändere immer nur eine Sache und lade neu, dann weißt du, was wirkt.
+
+114
+00:08:42.500 --> 00:08:53.099
+Bei Schriften gilt, was wir vorhin besprochen haben: Lade die Schriftdatei herunter, prüfe die Lizenz und liefere sie selbst aus, statt sie beim Besuch von fremden Servern zu holen.
+
+115
+00:08:53.099 --> 00:08:54.446
+Zwei Schriften reichen.
+
+116
+00:08:54.446 --> 00:09:01.180
+Und ein Knopf soll aussehen wie ein Knopf und sagen, was passiert: „Termin anfragen“ ist besser als „Hier klicken“.
+
+117
+00:09:02.400 --> 00:09:13.299
+Läuft alles, lass aufräumen: „Entferne doppelte Regeln und erkläre, was du geändert hast.“ Speichere vorher eine Kopie, denn beim Aufräumen kann etwas verschwinden, das du brauchst.
+
+118
+00:09:13.299 --> 00:09:16.250
+Danach vergleichst du beide Fassungen im Browser.
+
+119
+00:09:16.250 --> 00:09:18.719
+Sieht alles gleich aus, hast du gewonnen.
+
+120
+00:09:18.719 --> 00:09:21.489
+„Optimiert“ ist übrigens kein Qualitätssiegel.
+
+121
+00:09:21.489 --> 00:09:27.390
+Bei einer kleinen Seite zählt vor allem, dass du den Code noch verstehst und selbst ändern kannst.
+
+122
+00:09:28.600 --> 00:09:30.709
+Deine Seite hat jetzt ein Gesicht.
+
+123
+00:09:30.709 --> 00:09:34.060
+Du kannst CSS einsetzen, testen und Fehler eingrenzen.
+
+124
+00:09:34.060 --> 00:09:40.822
+Kleine Aufgabe, bevor es weitergeht: Ändere ohne KI drei Dinge, eine Farbe, eine Schriftgröße, einen Abstand.
+
+125
+00:09:40.822 --> 00:09:47.709
+Wenn dir das gelingt, bist du nicht mehr nur Besteller, sondern kannst nachbessern, wenn es schnell gehen muss.
+
+126
+00:09:47.709 --> 00:09:52.610
+Als Nächstes schauen wir ein Werkzeug an, das das Gestalten anders organisiert.
+
+127
+00:09:53.833 --> 00:09:55.943
+Tailwind ist ein Baukasten für CSS.
+
+128
+00:09:55.943 --> 00:10:04.082
+Statt eigene Regeln zu schreiben, hängst du kurze Klassennamen direkt an die Elemente, etwa für Hintergrund, Abstand oder Schriftgröße.
+
+129
+00:10:04.082 --> 00:10:09.086
+Das geht schnell und passt gut zur Arbeit mit KI, weil alles an einer Stelle steht.
+
+130
+00:10:09.086 --> 00:10:13.005
+Der Preis: Die Zeilen werden lang und sehen erst einmal wild aus.
+
+131
+00:10:13.005 --> 00:10:14.995
+Du musst Tailwind nicht benutzen.
+
+132
+00:10:14.995 --> 00:10:20.963
+Nimm es, wenn du schnell ausprobieren willst, und bleib bei einfachem CSS, wenn dir das klarer ist.
+
+133
+00:10:22.167 --> 00:10:27.498
+Zum Ausprobieren genügt eine einzige Zeile im Kopfbereich, die Tailwind von einem fremden Server lädt.
+
+134
+00:10:27.498 --> 00:10:29.484
+Achte darauf, sie exakt zu übernehmen.
+
+135
+00:10:29.484 --> 00:10:32.358
+Aber Vorsicht, diese Variante ist nur zum Üben gedacht.
+
+136
+00:10:32.358 --> 00:10:38.944
+Für eine echte Kundenseite ist sie nicht geeignet, zum einen technisch, zum anderen weil wieder Besucherdaten an Dritte gehen.
+
+137
+00:10:38.944 --> 00:10:43.752
+Wenn es ernst wird, lässt du die fertigen Stile einmal erzeugen und lieferst sie selbst aus.
+
+138
+00:10:43.752 --> 00:10:46.157
+Der Assistent führt dich durch diesen Schritt.
+
+139
+00:10:47.367 --> 00:10:51.292
+Bitte jetzt um einen Kopfbereich mit zentriertem Titel und Menü.
+
+140
+00:10:51.292 --> 00:10:57.671
+Lies im Ergebnis die Klassennamen: Viele erklären sich selbst, etwa für Textgröße, Mitte oder Fettdruck.
+
+141
+00:10:57.671 --> 00:11:00.185
+Ändere eine Zahl und schau, was sich tut.
+
+142
+00:11:00.185 --> 00:11:02.577
+So lernst du die Sprache durch Spielen.
+
+143
+00:11:02.577 --> 00:11:11.287
+Falls etwas völlig ohne Gestaltung erscheint, ist meist die Einbindung von der vorigen Folie fehlerhaft oder du hast keine Internetverbindung.
+
+144
+00:11:12.500 --> 00:11:19.081
+Ein Knopf, der reagiert, fühlt sich lebendig an: Schatten, leichte Vergrößerung beim Darüberfahren, weicher Übergang.
+
+145
+00:11:19.081 --> 00:11:21.162
+Das beschreibst du einfach in Worten.
+
+146
+00:11:21.162 --> 00:11:22.230
+Denk an zwei Dinge.
+
+147
+00:11:22.230 --> 00:11:27.236
+Am Handy gibt es kein Darüberfahren, der Knopf muss also auch ruhend klar erkennbar sein.
+
+148
+00:11:27.236 --> 00:11:31.060
+Und wer mit der Tastatur bedient, braucht eine sichtbare Markierung.
+
+149
+00:11:31.060 --> 00:11:32.860
+Bitte die KI ausdrücklich darum.
+
+150
+00:11:32.860 --> 00:11:35.560
+Das kostet eine Zeile und hilft echten Menschen.
+
+151
+00:11:36.767 --> 00:11:42.029
+Am großen Bildschirm drei Spalten, am Handy eine: Das ist ein Grundmuster moderner Seiten.
+
+152
+00:11:42.029 --> 00:11:49.982
+Die Logik bei Tailwind: Zuerst beschreibst du das kleine Gerät, dann mit einem Vorsatz, was ab einer bestimmten Breite anders sein soll.
+
+153
+00:11:49.982 --> 00:11:52.788
+Also erst eine Spalte, ab mittlerer Breite drei.
+
+154
+00:11:52.788 --> 00:11:56.765
+Probier es aus, indem du das Browserfenster langsam schmaler ziehst.
+
+155
+00:11:56.765 --> 00:11:59.747
+Du siehst den Moment, in dem die Kästen umspringen.
+
+156
+00:12:03.167 --> 00:12:07.609
+Du kannst nun Tailwind einbinden, Code übernehmen und Spalten umbrechen lassen.
+
+157
+00:12:07.609 --> 00:12:11.601
+Schau dir deine Seite am eigenen Telefon an und nicht nur im Simulator.
+
+158
+00:12:11.601 --> 00:12:18.235
+Zu kleine Schrift, abgeschnittene Bilder, Knöpfe, die man mit dem Daumen nicht trifft: Das merkst du erst in der Hand.
+
+159
+00:12:18.235 --> 00:12:20.203
+Notier dir drei Punkte, die stören.
+
+160
+00:12:20.203 --> 00:12:23.577
+Genau die nehmen wir im nächsten Abschnitt als Arbeitsliste.
+
+161
+00:12:24.800 --> 00:12:29.071
+Viele Besucher kommen über das Telefon, bei lokalen Betrieben oft die Mehrheit.
+
+162
+00:12:29.071 --> 00:12:34.423
+Prüf das für deine Seite später in deiner Statistik, statt dich auf allgemeine Zahlen zu verlassen.
+
+163
+00:12:34.423 --> 00:12:37.937
+Gut bedienbare mobile Seiten sind auch für Suchmaschinen wichtig.
+
+164
+00:12:37.937 --> 00:12:44.640
+Aber denk vor allem an den Menschen mit dem tropfenden Wasserhahn: Er will mit einem Daumen in Sekunden deine Nummer finden.
+
+165
+00:12:44.640 --> 00:12:46.100
+Daran misst sich die Seite.
+
+166
+00:12:47.333 --> 00:12:50.613
+Responsiv heißt, dass sich die Seite an den Platz anpasst.
+
+167
+00:12:50.613 --> 00:12:55.871
+Text bleibt lesbar, Bilder laufen nicht über den Rand, nichts muss seitlich geschoben werden.
+
+168
+00:12:55.871 --> 00:13:02.994
+Mach den Vorher-Nachher-Vergleich selbst: Fotografiere deine Seite jetzt am Handy, verbessere sie und fotografiere sie erneut.
+
+169
+00:13:02.994 --> 00:13:10.853
+Die beiden Bilder nebeneinander zeigen dir den Fortschritt, und sie sind eine ehrliche Arbeitsprobe, falls du das später für andere machst.
+
+170
+00:13:12.067 --> 00:13:16.473
+Gib der KI deine Seite mit dem Auftrag, sie für schmale Bildschirme anzupassen.
+
+171
+00:13:16.473 --> 00:13:21.660
+Die Haltepunkte, auf Englisch Breakpoints, sind die Breiten, ab denen eine andere Regel gilt.
+
+172
+00:13:21.660 --> 00:13:24.003
+Du musst die Werte nicht auswendig wissen.
+
+173
+00:13:24.003 --> 00:13:30.473
+Wichtig ist, danach alle Ansichten durchzugehen, denn eine Änderung für das Handy kann am Monitor etwas verschieben.
+
+174
+00:13:30.473 --> 00:13:34.657
+Lass dir auflisten, was geändert wurde, dann prüfst du gezielt statt blind.
+
+175
+00:13:35.867 --> 00:13:40.508
+In den Entwicklerwerkzeugen gibt es ein kleines Symbol mit Handy und Tablet.
+
+176
+00:13:40.508 --> 00:13:43.683
+Damit stellst du verschiedene Bildschirmgrößen nach.
+
+177
+00:13:43.683 --> 00:13:47.469
+Geh drei durch: ein kleines Telefon, ein Tablet, einen Laptop.
+
+178
+00:13:47.469 --> 00:13:53.271
+Teste nicht nur das Aussehen, sondern tu etwas: Menü öffnen, Knopf drücken, Formular ausfüllen.
+
+179
+00:13:53.271 --> 00:13:58.767
+Der Simulator ersetzt kein echtes Gerät, aber er findet die groben Fehler in zwei Minuten.
+
+180
+00:13:59.967 --> 00:14:04.143
+Auf dem Handy ist kein Platz für sechs Menüpunkte nebeneinander.
+
+181
+00:14:04.143 --> 00:14:07.798
+Die übliche Lösung ist das Symbol mit den drei Strichen.
+
+182
+00:14:07.798 --> 00:14:14.976
+Das Beispiel zeigt nur das Gerüst: Damit sich das Menü wirklich öffnet, braucht es ein paar Zeilen JavaScript.
+
+183
+00:14:14.976 --> 00:14:23.525
+Frag genau danach: „Mach den Knopf funktionsfähig und auch per Tastatur bedienbar.“ Und überleg, ob du überhaupt ein Menü brauchst.
+
+184
+00:14:23.525 --> 00:14:26.397
+Eine einseitige Webseite kommt oft ohne aus.
+
+185
+00:14:27.600 --> 00:14:33.397
+Deine Seite sieht nun auf verschiedenen Geräten ordentlich aus, und du weißt, wie man das prüft.
+
+186
+00:14:33.397 --> 00:14:40.281
+Bitte eine Person mit einem anderen Telefon, kurz draufzuschauen, ein anderes System zeigt manchmal andere Macken.
+
+187
+00:14:40.281 --> 00:14:45.836
+Gib ihr eine Aufgabe: „Finde heraus, wie du einen Termin anfragst.“ Schau zu und hilf nicht.
+
+188
+00:14:45.836 --> 00:14:47.647
+Wo sie zögert, verbesserst du.
+
+189
+00:14:47.647 --> 00:14:51.210
+Jetzt setzen wir alles zu einem richtigen Projekt zusammen.
+
+190
+00:14:52.433 --> 00:14:59.752
+Dein Projekt: eine vollständige Seite mit Kopf, großem Einstieg, Leistungen, Kontakt und Fußbereich.
+
+191
+00:14:59.752 --> 00:15:03.632
+Bevor du irgendetwas erzeugst, schreib die Texte auf.
+
+192
+00:15:03.632 --> 00:15:08.023
+Wer bist du, was bietest du, für wen, wie erreicht man dich.
+
+193
+00:15:08.023 --> 00:15:09.780
+Eine halbe Seite reicht.
+
+194
+00:15:09.780 --> 00:15:14.171
+Seiten scheitern selten am Code, sondern an leeren Floskeln.
+
+195
+00:15:14.171 --> 00:15:23.393
+„Wir reparieren Heizungen im Umkreis, meist noch in derselben Woche“ nur dann, wenn es stimmt, ist stärker als jede Animation.
+
+196
+00:15:24.600 --> 00:15:33.588
+Jetzt gibst du Struktur und Texte zusammen in einen Auftrag: Navigation, Einstieg, drei Spalten mit Leistungen, Fußbereich mit Impressum-Verweis.
+
+197
+00:15:33.588 --> 00:15:44.373
+Sag dazu: „Erfinde keine Kundenstimmen, Zahlen oder Auszeichnungen.“ Sonst füllt die KI gern mit erfundenem Lob, und das auf deiner Seite zu veröffentlichen wäre irreführend.
+
+198
+00:15:44.373 --> 00:15:47.534
+Lies den Text auf der fertigen Seite Wort für Wort.
+
+199
+00:15:47.534 --> 00:15:49.270
+Er steht unter deinem Namen.
+
+200
+00:15:50.500 --> 00:15:54.455
+Code in den Editor, speichern, im Browser öffnen, Konsole prüfen.
+
+201
+00:15:54.455 --> 00:16:07.292
+Wenn etwas nicht stimmt, repariere abschnittsweise: „Ändere nur den Einstiegsbereich, der Rest bleibt.“ Ohne diesen Satz baut dir der Assistent gern die ganze Seite neu, und Dinge, die schon gut waren, sind weg.
+
+202
+00:16:07.292 --> 00:16:12.403
+Leg nach jedem funktionierenden Stand eine Kopie an oder, noch besser, einen Commit.
+
+203
+00:16:12.403 --> 00:16:14.350
+Dann kannst du jederzeit zurück.
+
+204
+00:16:15.567 --> 00:16:22.584
+Die zusammengesetzte Seite noch einmal am Handy prüfen, denn neue Abschnitte bringen neue Probleme.
+
+205
+00:16:22.584 --> 00:16:28.112
+Typisch sind zu enge Abstände und Überschriften, die über drei Zeilen brechen.
+
+206
+00:16:28.112 --> 00:16:40.233
+Gib der KI deine Beobachtung konkret: „Auf schmalem Bildschirm klebt der Text am Rand und die Überschrift ist zu groß.“ Das führt schneller zum Ziel als „mach es schöner“.
+
+207
+00:16:40.233 --> 00:16:43.777
+Prüfe anschließend auch wieder die breite Ansicht.
+
+208
+00:16:45.000 --> 00:16:46.929
+Zeit zum Veröffentlichen.
+
+209
+00:16:46.929 --> 00:16:53.255
+Du kennst den Weg: Datei ins Repository, ein, zwei Minuten warten, Adresse öffnen.
+
+210
+00:16:53.255 --> 00:16:55.415
+Vorher eine kurze Kontrolle.
+
+211
+00:16:55.415 --> 00:16:57.884
+Stehen noch Platzhalter im Text?
+
+212
+00:16:57.884 --> 00:17:01.279
+Stimmt die Telefonnummer, ruf sie einmal an.
+
+213
+00:17:01.279 --> 00:17:03.439
+Funktionieren alle Verweise?
+
+214
+00:17:03.439 --> 00:17:06.525
+Sind Impressum und Datenschutz verlinkt?
+
+215
+00:17:06.525 --> 00:17:09.148
+Hast du für jedes Bild die Rechte?
+
+216
+00:17:09.148 --> 00:17:14.240
+Fünf Fragen, fünf Minuten, und du gehst mit ruhigem Gefühl online.
+
+217
+00:17:15.467 --> 00:17:19.346
+Du hast eine Webseite gebaut und veröffentlicht.
+
+218
+00:17:19.346 --> 00:17:23.954
+Das konntest du zu Beginn dieses Moduls vielleicht nicht.
+
+219
+00:17:23.954 --> 00:17:32.279
+Schreib dir auf, was noch besser werden soll, aber lass die Seite online, perfekt wird sie ohnehin nie.
+
+220
+00:17:32.279 --> 00:17:39.877
+Ab hier folgen Vertiefungen: Schnittstellen, Hosting mit eigener Adresse und etwas JavaScript.
+
+221
+00:17:39.877 --> 00:17:44.888
+Du kannst sie jetzt anschauen oder dann, wenn du sie brauchst.
+
+222
+00:17:44.888 --> 00:17:46.667
+Mach ruhig eine Pause.
+
+223
+00:17:47.900 --> 00:17:53.192
+Eine API ist eine Schnittstelle, über die Programme miteinander reden.
+
+224
+00:17:53.192 --> 00:18:06.801
+Vergleich es mit dem Schalter in einer Behörde: Du reichst einen Antrag in einer festen Form ein und bekommst eine Antwort in fester Form, ohne zu wissen, wie es dahinter aussieht.
+
+225
+00:18:06.801 --> 00:18:12.924
+So holt eine Seite etwa Wetterdaten oder Öffnungszeiten von einem anderen Dienst.
+
+226
+00:18:12.924 --> 00:18:16.780
+Du musst den Dienst nicht nachbauen, du fragst ihn.
+
+227
+00:18:18.000 --> 00:18:23.976
+Der Nutzen: Funktionen, die du nie selbst programmieren würdest, holst du dir dazu.
+
+228
+00:18:23.976 --> 00:18:26.281
+Karte, Terminbuchung, Bezahlung.
+
+229
+00:18:26.281 --> 00:18:35.425
+Jede Anbindung bringt aber auch Abhängigkeit mit: Der Anbieter kann Preise ändern, ausfallen oder die Schnittstelle abschalten.
+
+230
+00:18:35.425 --> 00:18:39.673
+Frag bei jeder Idee: Braucht meine Kundschaft das wirklich?
+
+231
+00:18:39.673 --> 00:18:47.450
+Ein Link zur Karte ist oft besser als eine eingebettete Karte, weil er nichts nachlädt und nichts überträgt.
+
+232
+00:18:48.667 --> 00:18:54.514
+Beispiele sind Karten, Beiträge aus sozialen Netzwerken und Wetterdaten.
+
+233
+00:18:54.514 --> 00:19:05.317
+Die Bedingungen und Kosten dieser Schnittstellen unterscheiden sich stark und ändern sich, manche früher kostenlose sind heute teuer.
+
+234
+00:19:05.317 --> 00:19:09.378
+Schau vor dem Bauen in die aktuelle Dokumentation.
+
+235
+00:19:09.378 --> 00:19:18.718
+Und prüf den Datenschutz: Bei eingebetteten Karten und Beiträgen erfährt der Anbieter oft, wer deine Seite besucht.
+
+236
+00:19:18.718 --> 00:19:21.967
+Dafür kann eine Einwilligung nötig sein.
+
+237
+00:19:23.167 --> 00:19:26.900
+Im Browser spricht JavaScript mit den Schnittstellen.
+
+238
+00:19:26.900 --> 00:19:32.325
+Der Befehl dafür heißt fetch: Er schickt eine Anfrage und wartet auf Antwort.
+
+239
+00:19:32.325 --> 00:19:36.622
+Asynchron bedeutet, die Seite bleibt währenddessen bedienbar.
+
+240
+00:19:36.622 --> 00:19:44.160
+Wie beim Bestellen im Café: Du bekommst eine Nummer und kannst dich unterhalten, bis der Kaffee fertig ist.
+
+241
+00:19:44.160 --> 00:19:51.417
+Zum Üben nimmst du eine freie Testschnittstelle ohne Schlüssel und lässt dir anzeigen, was zurückkommt.
+
+242
+00:19:52.633 --> 00:20:01.088
+Die KI ist eine gute Begleiterin beim Anbinden: Sie erklärt die Dokumentation, schreibt den Aufruf und baut die Fehlerbehandlung.
+
+243
+00:20:01.088 --> 00:20:07.446
+Eine Warnung: Sie nennt manchmal Adressen oder Parameter, die es nicht gibt oder nicht mehr gibt.
+
+244
+00:20:07.446 --> 00:20:12.362
+Gib ihr deshalb den passenden Ausschnitt der offiziellen Dokumentation mit.
+
+245
+00:20:12.362 --> 00:20:22.193
+Und bitte ausdrücklich: „Was passiert, wenn der Dienst nicht antwortet?“ Deine Seite soll dann eine freundliche Meldung zeigen und nicht leer bleiben.
+
+246
+00:20:23.400 --> 00:20:27.709
+Sehr wichtig: Ein Schlüssel für eine Schnittstelle ist wie eine Kreditkarte.
+
+247
+00:20:27.709 --> 00:20:31.167
+Steht er im Code, der im Browser läuft, kann ihn jeder lesen.
+
+248
+00:20:31.167 --> 00:20:34.228
+Bei GitHub Pages gibt es keinen geschützten Ort dafür.
+
+249
+00:20:34.228 --> 00:20:39.557
+Dienste, die einen geheimen Schlüssel verlangen, brauchen ein Stück Programm auf einem Server.
+
+250
+00:20:39.557 --> 00:20:44.376
+Prüfe außerdem alle Eingaben von außen und nutze immer die verschlüsselte Verbindung.
+
+251
+00:20:44.376 --> 00:20:46.870
+Im Zweifel fragst du jemanden mit Erfahrung.
+
+252
+00:20:48.100 --> 00:20:55.658
+Kurz gebündelt: Eine API liefert Daten oder Funktionen, JavaScript holt sie ab, die KI hilft beim Schreiben und Suchen.
+
+253
+00:20:55.658 --> 00:20:59.405
+Deine Aufgaben bleiben Auswahl, Sicherheit und Datenschutz.
+
+254
+00:20:59.405 --> 00:21:06.646
+Kleine Übung, wenn du magst: Lass dir von einer freien Testschnittstelle einen Beispieltext auf deine Seite holen.
+
+255
+00:21:06.646 --> 00:21:13.950
+Und bau den Fehlerfall gleich mit ein, indem du die Adresse absichtlich falsch schreibst und schaust, was passiert.
+
+256
+00:21:17.367 --> 00:21:23.926
+Webhosting heißt: Deine Dateien liegen auf einem Rechner, der immer läuft und sie an Besucher ausliefert.
+
+257
+00:21:23.926 --> 00:21:26.550
+Das hast du mit GitHub Pages schon erlebt.
+
+258
+00:21:26.550 --> 00:21:37.544
+Für die Wahl eines Anbieters zählen Verlässlichkeit, Standort der Daten, ein Vertrag zur Datenverarbeitung, Unterstützung in deiner Sprache und die Kosten nach dem ersten Jahr.
+
+259
+00:21:37.544 --> 00:21:42.417
+Lockangebote werden im zweiten Jahr gern teurer, also lies das Kleingedruckte.
+
+260
+00:21:43.633 --> 00:21:47.885
+Es gibt geteilte Server, virtuelle Server und eigene Maschinen.
+
+261
+00:21:47.885 --> 00:21:53.148
+Wie beim Wohnen: Zimmer in der Wohngemeinschaft, eigene Wohnung, eigenes Haus.
+
+262
+00:21:53.148 --> 00:21:57.400
+Für eine Betriebsseite genügt fast immer die einfache Variante.
+
+263
+00:21:57.400 --> 00:22:05.227
+Mehr Kontrolle heißt mehr Arbeit, denn bei einem eigenen Server bist du für Updates und Sicherheit selbst zuständig.
+
+264
+00:22:05.227 --> 00:22:10.693
+Wer das nicht leisten kann oder will, sollte es lassen, ohne schlechtes Gewissen.
+
+265
+00:22:11.900 --> 00:22:18.895
+Kostenlose Angebote wie GitHub Pages, Netlify oder Firebase eignen sich gut zum Lernen und für kleine Seiten.
+
+266
+00:22:18.895 --> 00:22:28.009
+Prüf vor geschäftlicher Nutzung die Bedingungen, denn nicht jedes Gratisangebot erlaubt jeden Zweck, und Grenzen beim Verkehr gibt es überall.
+
+267
+00:22:28.009 --> 00:22:30.640
+Sichere deine Dateien zusätzlich bei dir.
+
+268
+00:22:30.640 --> 00:22:35.710
+Dann kannst du an einem Nachmittag umziehen, falls sich die Konditionen ändern.
+
+269
+00:22:36.933 --> 00:22:39.594
+Die Domain ist deine Anschrift im Netz.
+
+270
+00:22:39.594 --> 00:22:47.166
+Das Namenssystem, kurz DNS, funktioniert wie ein Telefonbuch: Es übersetzt den Namen in die Nummer des Servers.
+
+271
+00:22:47.166 --> 00:22:51.123
+Du mietest die Domain bei einem Registrar, meist jährlich.
+
+272
+00:22:51.123 --> 00:22:59.582
+Achte darauf, dass sie auf dich eingetragen ist und du selbst Zugang hast, nicht nur der Bekannte, der die Seite gebaut hat.
+
+273
+00:22:59.582 --> 00:23:02.993
+Das wird erst beim Streit wichtig, dann aber sehr.
+
+274
+00:23:04.200 --> 00:23:10.124
+Ein guter Name ist kurz, passt zum Angebot und lässt sich am Telefon sagen, ohne zu buchstabieren.
+
+275
+00:23:10.124 --> 00:23:13.752
+Mach den Test: Nenne ihn jemandem und lass ihn aufschreiben.
+
+276
+00:23:13.752 --> 00:23:21.792
+Vor der Registrierung prüfst du nicht nur, ob die Adresse frei ist, sondern auch, ob der Name fremde Marken oder Firmennamen berührt.
+
+277
+00:23:21.792 --> 00:23:24.089
+Eine freie Domain ist keine Erlaubnis.
+
+278
+00:23:24.089 --> 00:23:26.870
+Im Zweifel recherchierst du im Markenregister.
+
+279
+00:23:28.100 --> 00:23:32.856
+Damit dein Name auf deine Seite zeigt, stellst du beim Registrar Einträge ein.
+
+280
+00:23:32.856 --> 00:23:38.284
+Der A-Eintrag verweist auf eine Server-Nummer, der CNAME-Eintrag auf einen anderen Namen.
+
+281
+00:23:38.284 --> 00:23:42.064
+Die richtigen Werte nennt dir dein Hoster, übernimm sie genau.
+
+282
+00:23:42.064 --> 00:23:44.321
+Änderungen brauchen manchmal Stunden.
+
+283
+00:23:44.321 --> 00:23:48.528
+Und Vorsicht: An denselben Einstellungen hängt oft auch deine E-Mail.
+
+284
+00:23:48.528 --> 00:23:51.760
+Fotografiere den alten Stand, bevor du etwas änderst.
+
+285
+00:23:52.967 --> 00:23:57.503
+Bei Hosting und Domain kann die KI beraten, erklären und Fehler eingrenzen.
+
+286
+00:23:57.503 --> 00:24:05.002
+Frag etwa: „Meine Domain zeigt eine Fehlermeldung, hier sind meine Einträge, was passt nicht?“ Entferne vorher Zugangsdaten.
+
+287
+00:24:05.002 --> 00:24:12.320
+Empfehlungen für Anbieter nimmst du als Ausgangsliste, nicht als Urteil, denn Preise und Leistungen können veraltet sein.
+
+288
+00:24:12.320 --> 00:24:15.707
+Die aktuellen Bedingungen liest du beim Anbieter selbst.
+
+289
+00:24:16.933 --> 00:24:18.299
+Drei Schutzmaßnahmen.
+
+290
+00:24:18.299 --> 00:24:25.845
+Verschlüsselung, erkennbar am Schloss im Browser, ist heute Pflichtprogramm und bei den meisten Anbietern inklusive.
+
+291
+00:24:25.845 --> 00:24:33.716
+Sicherungen: automatisch und zusätzlich eine Kopie bei dir, und teste einmal, ob du sie wirklich wiederherstellen kannst.
+
+292
+00:24:33.716 --> 00:24:40.156
+Und Updates, falls du ein System mit Erweiterungen betreibst, dort passieren die meisten Einbrüche.
+
+293
+00:24:40.156 --> 00:24:42.693
+Trag dir dafür einen festen Termin ein.
+
+294
+00:24:43.900 --> 00:24:50.505
+Du weißt jetzt, was Hosting und Domain sind, welche Einstiegsmöglichkeiten es gibt und wo die KI helfen kann.
+
+295
+00:24:50.505 --> 00:25:01.532
+Leg dir ein Blatt an mit Domain, Registrar, Hoster, Verlängerungsdatum und dem Ort, wo die Zugangsdaten sicher liegen, am besten in einem Passwortmanager, nicht auf dem Blatt selbst.
+
+296
+00:25:01.532 --> 00:25:07.410
+Dieses eine Blatt rettet dich, wenn in zwei Jahren plötzlich die Seite nicht mehr erreichbar ist.
+
+297
+00:25:08.633 --> 00:25:13.183
+JavaScript bringt Bewegung ins Haus: Lichtschalter, Klingel, Türöffner.
+
+298
+00:25:13.183 --> 00:25:18.566
+Es reagiert auf Klicks, prüft Eingaben, ändert Inhalte, ohne die Seite neu zu laden.
+
+299
+00:25:18.566 --> 00:25:21.386
+Es läuft vor allem im Browser des Besuchers.
+
+300
+00:25:21.386 --> 00:25:28.179
+Deshalb gilt: Alles dort ist sichtbar und veränderbar, verlass dich für Sicherheit also nie allein darauf.
+
+301
+00:25:28.179 --> 00:25:33.433
+Deinen ersten Kontakt hattest du schon, beim Knopf mit der Meldung ganz am Anfang.
+
+302
+00:25:34.667 --> 00:25:35.815
+Drei Grundbegriffe.
+
+303
+00:25:35.815 --> 00:25:39.500
+Eine Variable ist eine beschriftete Schachtel für einen Wert.
+
+304
+00:25:39.500 --> 00:25:44.032
+Eine Funktion ist ein Rezept mit Namen, das man immer wieder aufrufen kann.
+
+305
+00:25:44.032 --> 00:25:50.557
+Und das DOM ist das Inhaltsverzeichnis der geöffneten Seite, über das JavaScript Elemente findet und ändert.
+
+306
+00:25:50.557 --> 00:25:57.747
+Probier es: Lass dir einen Knopf bauen, der die Öffnungszeiten ein- und ausblendet, mit einem Kommentar zu jeder Zeile.
+
+307
+00:26:01.167 --> 00:26:05.641
+React, Angular und Vue sind große Baukästen für umfangreiche Anwendungen.
+
+308
+00:26:05.641 --> 00:26:07.480
+Gut zu kennen, dem Namen nach.
+
+309
+00:26:07.480 --> 00:26:09.993
+Für deine Seite brauchst du keinen davon.
+
+310
+00:26:09.993 --> 00:26:13.610
+Ein Gerüstbau für ein Vogelhaus kostet mehr, als er bringt.
+
+311
+00:26:13.610 --> 00:26:20.168
+Wenn dir jemand für eine einfache Firmenseite ein großes Framework anbietet, frag, welches Problem es löst.
+
+312
+00:26:20.168 --> 00:26:24.827
+Erst wenn viele Daten und Ansichten zusammenspielen, lohnt sich der Aufwand.
+
+313
+00:26:26.033 --> 00:26:29.932
+Die KI schreibt JavaScript, findet Fehler und räumt auf.
+
+314
+00:26:29.932 --> 00:26:32.508
+Dein sicherster Weg: kleine Schritte.
+
+315
+00:26:32.508 --> 00:26:35.920
+Eine Funktion, testen, sichern, dann die nächste.
+
+316
+00:26:35.920 --> 00:26:41.072
+Bitte um Erklärungen in deinem Tempo, gern mit Vergleich aus deinem Beruf.
+
+317
+00:26:41.072 --> 00:26:48.451
+Und wenn nach drei Versuchen derselbe Fehler bleibt, beginne ein neues Gespräch mit sauberer Beschreibung.
+
+318
+00:26:48.451 --> 00:26:51.793
+Festgefahrene Verläufe drehen sich oft im Kreis.
+
+319
+00:26:53.000 --> 00:26:56.039
+Eingaben von außen sind grundsätzlich verdächtig.
+
+320
+00:26:56.039 --> 00:27:03.049
+Beim sogenannten Cross-Site-Scripting schmuggelt jemand eigenen Code in deine Seite, etwa über ein Kommentarfeld.
+
+321
+00:27:03.049 --> 00:27:07.329
+Schutz: Eingaben prüfen und als reinen Text anzeigen, nicht als Code.
+
+322
+00:27:07.329 --> 00:27:12.415
+Die Prüfung im Browser ist nur Komfort, die echte Kontrolle gehört auf den Server.
+
+323
+00:27:12.415 --> 00:27:18.060
+Sobald deine Seite Daten von Besuchern annimmt, lass jemanden mit Erfahrung darüberschauen.
+
+324
+00:27:19.267 --> 00:27:24.348
+Das war der JavaScript-Überblick: Grundbegriffe, große Baukästen, KI als Hilfe.
+
+325
+00:27:24.348 --> 00:27:26.599
+Du musst kein Programmierer werden.
+
+326
+00:27:26.599 --> 00:27:33.546
+Es reicht, wenn du einen kleinen Baustein einsetzen kannst und merkst, wann die Sache zu groß für dich wird.
+
+327
+00:27:33.546 --> 00:27:36.183
+Diese zweite Fähigkeit ist echtes Können.
+
+328
+00:27:36.183 --> 00:27:42.487
+Zum Abschluss des Moduls schauen wir noch auf eine Arbeitsweise, die sich gerade stark verbreitet.
+
+329
+00:27:43.700 --> 00:27:51.658
+Coding-Agenten wie Claude Code, Codex, Copilot, Cursor oder der Agent von Replit arbeiten direkt in deinem Projekt.
+
+330
+00:27:51.658 --> 00:27:54.495
+Sie lesen Dateien, ändern sie und testen.
+
+331
+00:27:54.495 --> 00:27:57.056
+Du wirst vom Tipper zum Auftraggeber.
+
+332
+00:27:57.056 --> 00:28:04.322
+Formuliere das Ziel und die Grenzen, lass dir zuerst einen Plan zeigen und prüfe das Ergebnis im Browser.
+
+333
+00:28:04.322 --> 00:28:09.650
+„Läuft“ aus dem Mund des Agenten ist eine Behauptung, bis du es gesehen hast.
+
+334
+00:28:10.867 --> 00:28:12.514
+Git ist dein Sicherheitsnetz.
+
+335
+00:28:12.514 --> 00:28:16.092
+Vor jeder größeren Änderung speicherst du den Stand als Commit.
+
+336
+00:28:16.092 --> 00:28:20.635
+Danach kannst du ansehen, was genau verändert wurde, und bei Bedarf zurückgehen.
+
+337
+00:28:20.635 --> 00:28:24.440
+Gerade wenn ein Agent viele Dateien anfasst, ist das unverzichtbar.
+
+338
+00:28:24.440 --> 00:28:30.347
+Sag ihm: „Leg zuerst einen Commit an.“ Und lies die Änderungen wenigstens quer, bevor du sie übernimmst.
+
+339
+00:28:30.347 --> 00:28:33.357
+Fünf Minuten Lesen ersparen manchen verlorenen Abend.
+
+340
+00:28:34.567 --> 00:28:36.652
+Die letzte Regel merk dir besonders.
+
+341
+00:28:36.652 --> 00:28:42.908
+Passwörter und Schlüssel gehören nie in Code, der im Browser landet, und nie in ein öffentliches Repository.
+
+342
+00:28:42.908 --> 00:28:46.674
+Löschen allein hilft nicht, denn frühere Stände bleiben abrufbar.
+
+343
+00:28:46.674 --> 00:28:51.771
+Ist ein Schlüssel draußen, sperrst du ihn sofort beim Anbieter und erzeugst einen neuen.
+
+344
+00:28:51.771 --> 00:28:53.046
+Damit endet das Bauen.
+
+345
+00:28:53.046 --> 00:28:57.217
+Im nächsten Modul geht es um die Regeln, die beim Einsatz von KI gelten.
