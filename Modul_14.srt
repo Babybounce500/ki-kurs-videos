@@ -1,0 +1,539 @@
+1
+00:00:00,400 --> 00:00:01,198
+Willkommen.
+
+2
+00:00:01,198 --> 00:00:13,096
+Dieses Handbuch zeigt dir OpenAI in drei Bereichen: ChatGPT für Büro und Alltag, Codex für Code-Arbeit in VS Code und im Terminal, und die API für eigene Programme.
+
+3
+00:00:13,096 --> 00:00:18,320
+Zu jedem Thema findest du Nutzen, Anwendungen, Risiken und ein Beispiel.
+
+4
+00:00:19,533 --> 00:00:21,837
+Lies nicht nur, sondern mach mit.
+
+5
+00:00:21,837 --> 00:00:27,562
+Kopiere die Prompts, ersetze die eckigen Klammern und prüfe jedes Ergebnis selbst.
+
+6
+00:00:27,562 --> 00:00:30,773
+Am Ende jedes Bereichs wartet ein Abnahmetest.
+
+7
+00:00:32,000 --> 00:00:34,576
+OpenAI ist der Anbieter hinter ChatGPT.
+
+8
+00:00:34,576 --> 00:00:37,483
+Für deine Arbeit sind drei Angebote wichtig.
+
+9
+00:00:37,483 --> 00:00:43,230
+Ein Agent ist dabei eine KI, die nicht nur antwortet, sondern Schritte selbst ausführt.
+
+10
+00:00:44,433 --> 00:00:50,800
+Das ist der häufigste Irrtum: Ein ChatGPT-Abo enthält kein API-Guthaben für deine eigenen Programme.
+
+11
+00:00:50,800 --> 00:00:55,193
+Umgekehrt sagen API-Preise nichts darüber, wie viel dein Abo leistet.
+
+12
+00:00:56,400 --> 00:01:02,710
+Sei ehrlich zu dir: Wenn du garantiert richtige Ergebnisse ohne Prüfung brauchst, passt kein Sprachmodell.
+
+13
+00:01:03,933 --> 00:01:06,496
+Sechs Gründe, warum sich der Einstieg lohnt.
+
+14
+00:01:06,496 --> 00:01:09,583
+Jeder hat eine Voraussetzung, die du kennen solltest.
+
+15
+00:01:10,800 --> 00:01:13,194
+Das ist der Weg durch dieses Handbuch.
+
+16
+00:01:13,194 --> 00:01:15,650
+Jede Stufe baut auf der vorherigen auf.
+
+17
+00:01:16,867 --> 00:01:20,884
+Acht Fälle zeigen Möglichkeiten, keine erzielten Ergebnisse.
+
+18
+00:01:20,884 --> 00:01:23,697
+Prüfe jeden mit deinen eigenen Beispielen.
+
+19
+00:01:24,900 --> 00:01:27,407
+Die Frage nach dem Vorschlag ist wichtig.
+
+20
+00:01:27,407 --> 00:01:30,587
+Sonst wird aus einer Idee schnell eine Entscheidung.
+
+21
+00:01:30,587 --> 00:01:33,400
+Du prüfst Namen, Termine und nächste Schritte.
+
+22
+00:01:34,633 --> 00:01:37,336
+Feste Spalten machen Lücken sichtbar.
+
+23
+00:01:37,336 --> 00:01:42,375
+Prüfe jede Zahl gegen das Original, vor allem Laufzeiten und Fristen.
+
+24
+00:01:42,375 --> 00:01:45,223
+Die Kaufentscheidung triffst du selbst.
+
+25
+00:01:46,433 --> 00:01:49,501
+Beide Fälle beginnen mit Lesen und Planen.
+
+26
+00:01:49,501 --> 00:01:52,423
+Geändert wird erst nach deiner Freigabe.
+
+27
+00:01:53,633 --> 00:01:56,198
+Vier Fälle aus dem Programmieralltag.
+
+28
+00:01:56,198 --> 00:02:01,743
+Bei personenbezogenen Daten gilt immer: erst Rechtsgrundlage und Vertrag klären.
+
+29
+00:02:02,967 --> 00:02:05,977
+In jedem Fall bleibt die Verantwortung bei dir.
+
+30
+00:02:05,977 --> 00:02:08,667
+Die KI liefert den Entwurf, du gibst frei.
+
+31
+00:02:09,900 --> 00:02:14,817
+Teil drei: ChatGPT als Assistent für Büro und Alltag.
+
+32
+00:02:14,817 --> 00:02:19,920
+Pläne, Aufgaben, Planung, Sites und der Umzug von GPTs.
+
+33
+00:02:21,133 --> 00:02:23,118
+Preise laut Codex-Preisseite.
+
+34
+00:02:23,118 --> 00:02:25,582
+Steuern und Limits können abweichen.
+
+35
+00:02:25,582 --> 00:02:28,252
+Vor dem Kauf auf der Preisseite prüfen.
+
+36
+00:02:28,252 --> 00:02:32,153
+Den Stand deiner Nutzung siehst du unter Settings, Usage.
+
+37
+00:02:33,367 --> 00:02:36,837
+ChatGPT erstellt aus Unterlagen Berichte und Folien.
+
+38
+00:02:36,837 --> 00:02:42,177
+Entscheidend ist, dass Zahlen mit Fundstelle kommen und Offenes sichtbar bleibt.
+
+39
+00:02:43,400 --> 00:02:46,064
+Der Abschnitt Offen ist der wichtigste Teil.
+
+40
+00:02:46,064 --> 00:02:48,850
+Er zeigt dir, was die KI nicht belegen konnte.
+
+41
+00:02:50,067 --> 00:02:53,410
+Zeitgesteuerte Aufgaben verwaltest du unter Scheduled.
+
+42
+00:02:53,410 --> 00:02:56,877
+Mit Sites veröffentlichst du eine beschriebene Webseite.
+
+43
+00:02:58,100 --> 00:03:00,144
+OpenAI stellt Custom GPTs um.
+
+44
+00:03:00,144 --> 00:03:03,174
+Nach der Einstellung laufen sie nicht mehr.
+
+45
+00:03:03,174 --> 00:03:06,980
+Wer welche nutzt oder verkauft, sollte jetzt umziehen.
+
+46
+00:03:08,200 --> 00:03:10,855
+Ein migriertes GPT ist schreibgeschützt.
+
+47
+00:03:10,855 --> 00:03:15,170
+Teste den Ersatz mit echten Beispielen, bevor du ihn weitergibst.
+
+48
+00:03:16,400 --> 00:03:20,399
+Teil vier: Codex arbeitet als Agent direkt in deinem Projekt.
+
+49
+00:03:20,399 --> 00:03:22,890
+Du siehst jede Änderung als Vergleich.
+
+50
+00:03:24,100 --> 00:03:27,148
+Sichere vor und nach jeder Aufgabe einen Git-Stand.
+
+51
+00:03:27,148 --> 00:03:29,060
+Dann kommst du jederzeit zurück.
+
+52
+00:03:30,267 --> 00:03:34,817
+Die Wahl der Anmeldung entscheidet über Funktionen, Abrechnung und Datenregeln.
+
+53
+00:03:36,033 --> 00:03:38,412
+Vier Einstellungen, die du kennen solltest.
+
+54
+00:03:38,412 --> 00:03:40,293
+Die letzte gilt nur unter Windows.
+
+55
+00:03:41,500 --> 00:03:43,755
+Gib Codex genau das, was er braucht.
+
+56
+00:03:43,755 --> 00:03:48,140
+Markiere Text oder nimm die ganze Datei und lies danach den Vergleich.
+
+57
+00:03:49,367 --> 00:03:51,607
+Diese Befehle tippst du im Eingabefeld.
+
+58
+00:03:52,833 --> 00:03:55,772
+Ziel, Kontext, Grenzen, Fertig-wenn.
+
+59
+00:03:55,772 --> 00:04:01,323
+Die letzte Zeile sorgt dafür, dass Codex erst plant und dann ändert.
+
+60
+00:04:02,533 --> 00:04:05,819
+Codex liest AGENTS.md, bevor er arbeitet.
+
+61
+00:04:05,819 --> 00:04:11,188
+Näher am Arbeitsordner gewinnt, zusammen gilt ein Limit von 32 KiB.
+
+62
+00:04:11,188 --> 00:04:14,233
+Streiche im Entwurf, was nicht stimmt.
+
+63
+00:04:15,467 --> 00:04:18,424
+Die Sandbox legt fest, was technisch möglich ist.
+
+64
+00:04:18,424 --> 00:04:22,287
+Die Freigaberegel legt fest, wann Codex dich vorher fragen muss.
+
+65
+00:04:23,500 --> 00:04:28,762
+Der alte Wert untrusted wird nicht mehr unterstützt und kann verhindern, dass Codex startet.
+
+66
+00:04:28,762 --> 00:04:31,850
+Bei on-request laufen erlaubte Befehle ohne Rückfrage.
+
+67
+00:04:33,067 --> 00:04:40,137
+Passiert zweimal derselbe Fehler, bitte Codex um eine Rückschau und ergänze die AGENTS.md.
+
+68
+00:04:41,367 --> 00:04:44,058
+Ein KI-Review ersetzt kein menschliches.
+
+69
+00:04:44,058 --> 00:04:46,212
+Prüfe jeden Befund am Vergleich.
+
+70
+00:04:46,212 --> 00:04:50,317
+In der Cloud arbeitet jede Aufgabe in eigenem Arbeitsbereich.
+
+71
+00:04:51,533 --> 00:04:55,799
+Ohne Oberfläche läuft codex exec, standardmäßig nur lesend.
+
+72
+00:04:55,799 --> 00:04:59,703
+Die alte Option full-auto wird nicht mehr unterstützt.
+
+73
+00:05:00,933 --> 00:05:05,452
+Die Beschreibung entscheidet, wann ein Skill passt.
+
+74
+00:05:05,452 --> 00:05:09,704
+Aufruf mit /skills oder $name, in ChatGPT mit @.
+
+75
+00:05:09,704 --> 00:05:13,513
+Hooks laufen an festen Stellen eines Laufs.
+
+76
+00:05:14,733 --> 00:05:15,415
+Jetzt du.
+
+77
+00:05:15,415 --> 00:05:19,123
+Arbeite mit anonymisierten oder erfundenen Daten.
+
+78
+00:05:22,533 --> 00:05:26,162
+Teil fünf: OpenAI in deinem eigenen Programm.
+
+79
+00:05:26,162 --> 00:05:30,113
+Alle Beispiele in Python, über die Responses API.
+
+80
+00:05:31,333 --> 00:05:35,109
+Gpt-6.2-sol ist der gute Startpunkt für den Alltag.
+
+81
+00:05:35,109 --> 00:05:38,663
+Teste an eigenen Beispielen, bevor du wechselst.
+
+82
+00:05:39,867 --> 00:05:44,703
+Die Ausgabe kostet bei allen vier Modellen das Fünffache der Eingabe.
+
+83
+00:05:44,703 --> 00:05:48,067
+Je stärker das Modell, desto teurer jedes Token.
+
+84
+00:05:49,300 --> 00:05:53,405
+Für neue Projekte ist die Responses API der Weg.
+
+85
+00:05:53,405 --> 00:05:58,279
+Die alte Assistants API wurde am 26.08.2026 abgeschaltet.
+
+86
+00:05:58,279 --> 00:06:00,930
+Setze gleich ein Ausgabenlimit.
+
+87
+00:06:02,133 --> 00:06:06,915
+Jede Anfrage steht für sich: Für ein Gespräch schickst du den Verlauf mit.
+
+88
+00:06:06,915 --> 00:06:08,983
+Streaming zeigt den Text sofort.
+
+89
+00:06:10,200 --> 00:06:14,908
+Die Form ist damit vorgegeben, der Inhalt kann trotzdem falsch sein.
+
+90
+00:06:14,908 --> 00:06:15,600
+Prüfe ihn.
+
+91
+00:06:16,833 --> 00:06:20,367
+Du führst die Funktion aus, nicht das Modell.
+
+92
+00:06:20,367 --> 00:06:22,173
+Prüfe die Werte vorher.
+
+93
+00:06:22,173 --> 00:06:27,513
+Bezahlen, Senden und Löschen nur nach Freigabe durch einen Menschen.
+
+94
+00:06:28,733 --> 00:06:30,416
+Die Websuche kostet extra.
+
+95
+00:06:30,416 --> 00:06:33,393
+Fremde Webseiten können Anweisungen enthalten.
+
+96
+00:06:33,393 --> 00:06:37,923
+Gib deshalb der gleichen Anfrage keine Werkzeuge, die etwas verändern.
+
+97
+00:06:39,133 --> 00:06:42,883
+Die Responses API nimmt Dateien als input_file an.
+
+98
+00:06:42,883 --> 00:06:46,633
+Bei Word oder PowerPoint gehen Diagramme verloren.
+
+99
+00:06:46,633 --> 00:06:49,183
+Speichere sie dann vorher als PDF.
+
+100
+00:06:50,400 --> 00:06:53,109
+Antworten nur aus den Dokumenten.
+
+101
+00:06:53,109 --> 00:06:56,968
+Steht es dort nicht, soll das Modell das sagen.
+
+102
+00:06:56,968 --> 00:07:01,320
+Kosten: Speicher je GB und Tag plus jeder Suchaufruf.
+
+103
+00:07:02,533 --> 00:07:05,426
+Das Modell gpt-transcribe schreibt Aufnahmen ab.
+
+104
+00:07:05,426 --> 00:07:09,403
+Vor jeder Aufnahme brauchst du die Einwilligung aller Beteiligten.
+
+105
+00:07:10,633 --> 00:07:13,765
+Bilder erzeugst du mit den GPT-Image-Modellen.
+
+106
+00:07:13,765 --> 00:07:16,693
+Embeddings dienen der Suche nach Bedeutung.
+
+107
+00:07:17,900 --> 00:07:21,050
+Für alles, was nicht sofort fertig sein muss.
+
+108
+00:07:21,050 --> 00:07:22,240
+Frist 24 Stunden.
+
+109
+00:07:22,240 --> 00:07:25,880
+Fertige Ergebnisse bleiben auch bei Ablauf abrufbar.
+
+110
+00:07:27,100 --> 00:07:29,752
+Ein 429 ist nicht gleich ein 429.
+
+111
+00:07:29,752 --> 00:07:33,930
+Bei aufgebrauchtem Guthaben hilft Wiederholen nicht.
+
+112
+00:07:35,133 --> 00:07:37,464
+Das Handbuch nennt diese Regeln.
+
+113
+00:07:37,464 --> 00:07:43,873
+Personenbezogene Daten brauchen vorher Rechtsgrundlage und Auftragsverarbeitungsvertrag.
+
+114
+00:07:45,100 --> 00:07:48,910
+Arbeite mit erfundenen Daten und deinem eigenen Testprojekt.
+
+115
+00:07:50,133 --> 00:07:52,686
+Mit Fehlerbehandlung und store=False.
+
+116
+00:07:52,686 --> 00:07:55,584
+Der nächste Schritt ist nur ein Vorschlag.
+
+117
+00:07:55,584 --> 00:07:58,413
+Dringende Fälle prüfst du per Stichprobe.
+
+118
+00:07:59,633 --> 00:08:02,609
+So sieht der Vier-Teile-Prompt in der Praxis aus.
+
+119
+00:08:02,609 --> 00:08:05,523
+Er schließt Änderungen an bestehenden Tests aus.
+
+120
+00:08:06,733 --> 00:08:09,713
+Die Risiken sind lösbar, wenn du sie vorher kennst.
+
+121
+00:08:10,933 --> 00:08:14,733
+Rechtliches bewertest du nicht mit der KI, sondern mit Fachberatung.
+
+122
+00:08:15,967 --> 00:08:18,858
+Dein altes Material kann in die Falle führen.
+
+123
+00:08:18,858 --> 00:08:23,227
+Prüfe vor jedem Kurs und jedem Kundenprojekt die Seite Deprecations.
+
+124
+00:08:24,433 --> 00:08:27,390
+Was nicht sofort fertig sein muss, schickst du gesammelt.
+
+125
+00:08:27,390 --> 00:08:28,583
+Das halbiert den Preis.
+
+126
+00:08:29,800 --> 00:08:31,949
+Die Werkzeuge haben eigene Preise.
+
+127
+00:08:31,949 --> 00:08:34,350
+Rechne sie bei jedem Vorhaben mit ein.
+
+128
+00:08:35,567 --> 00:08:36,296
+Vier Hebel.
+
+129
+00:08:36,296 --> 00:08:40,008
+Beim Ausgabenlimit gilt: Reine Warnungen stoppen nichts.
+
+130
+00:08:40,008 --> 00:08:45,377
+Die Durchsetzung wirkt nicht sofort, der Betrag kann leicht überschritten werden.
+
+131
+00:08:46,600 --> 00:08:49,810
+Sechs Gewohnheiten, die dir am meisten Ärger ersparen.
+
+132
+00:08:51,033 --> 00:08:57,903
+Für eigene Anwendungen: Moderation-API, laut Doku kostenlos, und die Eingabelänge begrenzen.
+
+133
+00:08:59,133 --> 00:09:00,594
+Verbinde jetzt die Teile.
+
+134
+00:09:00,594 --> 00:09:02,873
+Jeder Punkt hat eine prüfbare Handlung.
+
+135
+00:09:04,100 --> 00:09:08,200
+Mit diesem Prompt machst du die KI zu deinem Prüfer für jeden Abschnitt.

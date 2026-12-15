@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.151
+Willkommen.
+
+2
+00:00:01.151 --> 00:00:07.497
+Dieses Handbuch zeigt dir Claude in drei Teilen: Chat und Workspace, Claude Code und die API.
+
+3
+00:00:07.497 --> 00:00:13.570
+Zu jedem Thema findest du den Nutzen, typische Anwendungen, die Risiken und ein Beispiel.
+
+4
+00:00:14.800 --> 00:00:16.864
+Lies nicht nur, sondern mach mit.
+
+5
+00:00:16.864 --> 00:00:22.430
+Kopiere die Prompts, ersetze die eckigen Klammern und prüfe dein Ergebnis am Abnahmetest.
+
+6
+00:00:23.633 --> 00:00:26.121
+Die erste Entscheidung ist das Werkzeug.
+
+7
+00:00:26.121 --> 00:00:28.483
+Frag dich, was am Ende entstehen soll.
+
+8
+00:00:29.700 --> 00:00:31.957
+Claude ist kein Ersatz für Prüfung.
+
+9
+00:00:31.957 --> 00:00:35.310
+Wo niemand das Ergebnis prüfen kann, passt es nicht.
+
+10
+00:00:36.533 --> 00:00:40.256
+Die Fälle zeigen Möglichkeiten, keine erzielten Ergebnisse.
+
+11
+00:00:40.256 --> 00:00:42.653
+Bei jedem steht, was der Mensch prüft.
+
+12
+00:00:43.867 --> 00:00:47.817
+Versand und rechtliche Bewertung bleiben bei dir und bei Fachleuten.
+
+13
+00:00:49.033 --> 00:00:51.673
+Erst einmal von Hand laufen lassen, dann planen.
+
+14
+00:00:52.900 --> 00:00:56.950
+Behauptungen an den Dateien nachprüfen, Stichproben bei Massenarbeit.
+
+15
+00:00:58.167 --> 00:01:00.937
+Claude muss offen sagen, wenn etwas fehlt.
+
+16
+00:01:00.937 --> 00:01:04.037
+Anweisungen in fremden Texten lösen nichts aus.
+
+17
+00:01:05.267 --> 00:01:07.428
+Das ist der Weg durch dieses Handbuch.
+
+18
+00:01:07.428 --> 00:01:09.647
+Jede Stufe baut auf der vorherigen auf.
+
+19
+00:01:10.867 --> 00:01:14.070
+Teil A: Claude als Arbeitsplatz.
+
+20
+00:01:14.070 --> 00:01:20.277
+Gespräche, Artifacts, Projekte, Skills, Connectors und Cowork.
+
+21
+00:01:21.500 --> 00:01:25.298
+Wichtig: Ein Chat-Abo enthält nicht automatisch API-Nutzung.
+
+22
+00:01:25.298 --> 00:01:28.970
+Die API wird über die Claude Console getrennt abgerechnet.
+
+23
+00:01:30.200 --> 00:01:31.754
+Preise laut Hilfeseiten.
+
+24
+00:01:31.754 --> 00:01:36.610
+API-Guthaben musst du beanspruchen, neue Abonnenten erst nach sieben Tagen.
+
+25
+00:01:37.833 --> 00:01:41.873
+Inkognito-Chats gibt es in allen Plänen für vertrauliche Einzelfragen.
+
+26
+00:01:43.100 --> 00:01:46.090
+Wer sparsam fragt, kommt länger mit dem Limit aus.
+
+27
+00:01:47.300 --> 00:01:51.000
+Claude kann Dinge erfinden, auch Zitate, die echt wirken.
+
+28
+00:01:52.233 --> 00:01:54.400
+Claude kennt deine Situation nicht.
+
+29
+00:01:54.400 --> 00:01:58.423
+Je besser du sie beschreibst, desto weniger musst du nachbessern.
+
+30
+00:01:59.633 --> 00:02:02.934
+Diesen Prompt kannst du für fast jede Aufgabe nehmen.
+
+31
+00:02:02.934 --> 00:02:07.543
+Der letzte Satz ist der wichtigste: Claude soll nachfragen statt erfinden.
+
+32
+00:02:08.767 --> 00:02:13.737
+Im Chat beginnst du mit Aufgaben, deren Ergebnis du selbst beurteilen kannst.
+
+33
+00:02:14.967 --> 00:02:20.567
+Die größte Gefahr ist nicht eine schlechte Antwort, sondern eine falsche, die gut klingt.
+
+34
+00:02:21.800 --> 00:02:25.335
+Nach der ersten Antwort lohnt sich eine zweite Runde.
+
+35
+00:02:25.335 --> 00:02:28.270
+Sie ersetzt aber nicht deine eigene Prüfung.
+
+36
+00:02:29.500 --> 00:02:32.769
+Größere Ergebnisse zeigt Claude neben dem Gespräch.
+
+37
+00:02:32.769 --> 00:02:36.680
+Sag genau, was sich ändern soll, dann bleibt der Rest stehen.
+
+38
+00:02:37.900 --> 00:02:40.509
+Ein Projekt ist ein eigener Arbeitsbereich.
+
+39
+00:02:40.509 --> 00:02:44.210
+Alle Gespräche darin sehen dieselben Anweisungen und Dateien.
+
+40
+00:02:45.433 --> 00:02:50.412
+Zwei Sätze sind entscheidend: Fehlt etwas, soll Claude es offen sagen.
+
+41
+00:02:50.412 --> 00:02:53.683
+Und es liefert Entwürfe, es verschickt nichts.
+
+42
+00:02:54.900 --> 00:02:57.215
+Die neuen Projekte sind eine Beta.
+
+43
+00:02:57.215 --> 00:03:05.930
+In berechtigten Team-Organisationen werden sie ab dem siebzehnten Dezember standardmäßig aktiviert, wenn niemand das abschaltet.
+
+44
+00:03:07.133 --> 00:03:12.463
+Laut Hilfeseite steht die neue Projektversion nicht allen Organisationen zur Verfügung.
+
+45
+00:03:13.667 --> 00:03:17.786
+In bezahlten Plänen kann Claude frühere Gespräche durchsuchen.
+
+46
+00:03:17.786 --> 00:03:20.577
+Sieh regelmäßig nach, was gespeichert ist.
+
+47
+00:03:21.800 --> 00:03:28.380
+Die Faustregel: Wenn du dieselbe Anleitung zum dritten Mal einfügst, mach einen Skill daraus.
+
+48
+00:03:29.600 --> 00:03:31.400
+Lass Claude dich befragen.
+
+49
+00:03:31.400 --> 00:03:36.660
+Und bestehe auf Testfällen, sonst weißt du nicht, ob der Skill funktioniert.
+
+50
+00:03:37.867 --> 00:03:40.886
+Ein Skill vervielfältigt, was darin steht.
+
+51
+00:03:40.886 --> 00:03:42.037
+Auch die Fehler.
+
+52
+00:03:43.267 --> 00:03:46.429
+Connectors verbinden Claude mit deinen Diensten.
+
+53
+00:03:46.429 --> 00:03:48.867
+Claude erbt die Rechte deines Kontos.
+
+54
+00:03:50.100 --> 00:03:57.820
+Besonders wichtig: Steht in einer E-Mail oder Webseite eine Aufforderung, ist das Material und kein Auftrag.
+
+55
+00:03:59.033 --> 00:04:01.079
+Mit diesem Prompt liest Claude nur.
+
+56
+00:04:01.079 --> 00:04:03.593
+Die Fundstellen machen die Antwort prüfbar.
+
+57
+00:04:04.800 --> 00:04:09.115
+Cowork bringt die Arbeitsweise von Claude Code zur Büroarbeit.
+
+58
+00:04:09.115 --> 00:04:13.430
+Du beschreibst das Ergebnis, Claude plant und liefert Dateien.
+
+59
+00:04:14.633 --> 00:04:16.999
+Die prüfbaren Kriterien sind der Kern.
+
+60
+00:04:16.999 --> 00:04:19.613
+Ohne sie weiß niemand, wann es fertig ist.
+
+61
+00:04:20.833 --> 00:04:24.373
+Plane eine Aufgabe erst, wenn du einen Lauf von Hand gelesen hast.
+
+62
+00:04:25.600 --> 00:04:29.365
+Schreib-Werkzeuge bergen mehr Risiko als Lese-Werkzeuge.
+
+63
+00:04:29.365 --> 00:04:33.130
+Zahlungen, Versand und Löschen nur nach eigener Prüfung.
+
+64
+00:04:34.333 --> 00:04:40.419
+Laut Anthropic werden Inhalte aus Team, Enterprise und API standardmäßig nicht zum Training genutzt.
+
+65
+00:04:40.419 --> 00:04:43.583
+Bei Einzelplänen prüfst du die Einstellungen selbst.
+
+66
+00:04:44.800 --> 00:04:46.797
+Laut Doku zu Claude Code.
+
+67
+00:04:46.797 --> 00:04:52.230
+Die Einstellung findest du unter claude.ai/settings bei Datenschutz.
+
+68
+00:04:53.433 --> 00:04:54.046
+Jetzt du.
+
+69
+00:04:54.046 --> 00:04:56.293
+Arbeite nur mit erfundenen Daten.
+
+70
+00:04:59.700 --> 00:05:03.180
+Teil B: Claude arbeitet direkt in deinem Projektordner.
+
+71
+00:05:04.400 --> 00:05:10.172
+Claude Code läuft im Terminal, in VS Code und JetBrains, als Desktop-App und im Web.
+
+72
+00:05:10.172 --> 00:05:15.120
+Du brauchst Pro oder höher, ein Console-Konto oder einen Cloud-Anbieter.
+
+73
+00:05:16.333 --> 00:05:17.803
+Vier typische Einsätze.
+
+74
+00:05:17.803 --> 00:05:20.423
+Beginne mit dem ersten: Er ändert nichts.
+
+75
+00:05:21.633 --> 00:05:24.374
+Nach der Installation ein neues Terminal öffnen.
+
+76
+00:05:24.374 --> 00:05:26.943
+Unter Windows wird Git for Windows empfohlen.
+
+77
+00:05:28.167 --> 00:05:31.574
+Die Erweiterung bringt Claude Code selbst mit.
+
+78
+00:05:31.574 --> 00:05:34.685
+Voraussetzung ist VS Code 1.94 oder neuer.
+
+79
+00:05:34.685 --> 00:05:36.537
+Sie läuft auch in Cursor.
+
+80
+00:05:37.767 --> 00:05:45.447
+Die geführte Tour startest du mit Strg+Umschalt+P und Claude Code: Open Walkthrough.
+
+81
+00:05:46.667 --> 00:05:52.240
+Wer lieber im Terminal arbeitet, öffnet es mit Strg+Backtick und startet claude.
+
+82
+00:05:52.240 --> 00:05:55.027
+Dafür muss Claude Code installiert sein.
+
+83
+00:05:56.233 --> 00:05:59.363
+Je genauer der Kontext, desto besser das Ergebnis.
+
+84
+00:06:00.567 --> 00:06:02.855
+Starte mit einer Frage, die nichts verändert.
+
+85
+00:06:02.855 --> 00:06:06.007
+So lernst du das Projekt und das Werkzeug gleichzeitig kennen.
+
+86
+00:06:07.233 --> 00:06:11.633
+Sag auch, was nicht passieren soll und woran man erkennt, dass es fertig ist.
+
+87
+00:06:12.867 --> 00:06:16.082
+Claude liest, ändert, führt aus und prüft.
+
+88
+00:06:16.082 --> 00:06:19.987
+Ein klarer Test sagt, wann die Schleife enden darf.
+
+89
+00:06:21.200 --> 00:06:24.508
+In neueren Versionen kann Auto der Startmodus sein.
+
+90
+00:06:24.508 --> 00:06:25.870
+Prüfe das beim Start.
+
+91
+00:06:27.100 --> 00:06:29.900
+Verbotsregeln wirken in jedem Modus.
+
+92
+00:06:31.133 --> 00:06:33.599
+Die Datei gilt für alle im Projekt.
+
+93
+00:06:33.599 --> 00:06:37.473
+Persönliche Abweichungen stehen in settings.local.json.
+
+94
+00:06:38.700 --> 00:06:40.443
+Schau dir jede Änderung an.
+
+95
+00:06:40.443 --> 00:06:45.800
+Shell-Befehle tauchen in der Sitzungsübersicht nicht auf, prüfe zusätzlich mit Git.
+
+96
+00:06:47.033 --> 00:06:50.441
+/rewind oder zweimal Esc bei leerem Eingabefeld.
+
+97
+00:06:50.441 --> 00:06:52.783
+Für alles andere brauchst du Git.
+
+98
+00:06:54.000 --> 00:06:59.052
+Die Sandbox ist laut Doku keine Sicherheitsgrenze gegen böswillige Repositorys.
+
+99
+00:06:59.052 --> 00:07:01.930
+Dafür nimm Container oder virtuelle Maschine.
+
+100
+00:07:03.133 --> 00:07:06.450
+Eine Regel in CLAUDE punkt md ist eine Bitte.
+
+101
+00:07:06.450 --> 00:07:10.503
+Was nie passieren darf, braucht eine technische Sperre.
+
+102
+00:07:11.733 --> 00:07:13.543
+Jede Sitzung beginnt leer.
+
+103
+00:07:13.543 --> 00:07:17.164
+Was Claude immer wissen soll, steht in dieser Datei.
+
+104
+00:07:17.164 --> 00:07:19.043
+Kurz wirkt besser als lang.
+
+105
+00:07:20.267 --> 00:07:22.627
+Die Befehle, die du am häufigsten brauchst.
+
+106
+00:07:23.833 --> 00:07:24.755
+Zum Nachschlagen.
+
+107
+00:07:24.755 --> 00:07:27.193
+Du musst sie nicht alle am ersten Tag kennen.
+
+108
+00:07:28.400 --> 00:07:31.121
+Du brauchst nicht alle am ersten Tag.
+
+109
+00:07:31.121 --> 00:07:33.180
+Fang mit CLAUDE punkt md an.
+
+110
+00:07:34.400 --> 00:07:36.326
+Ein Skill ist eine Anleitung.
+
+111
+00:07:36.326 --> 00:07:42.370
+Ein Subagent ist ein Helfer mit eigenem Kontext und verbraucht zusätzlich von deinem Limit.
+
+112
+00:07:43.600 --> 00:07:46.932
+Der Hook braucht die Programme jq und Prettier.
+
+113
+00:07:46.932 --> 00:07:50.760
+Verbinde nur MCP-Server, deren Betreiber du vertraust.
+
+114
+00:07:51.967 --> 00:07:54.257
+Erlaube nur die nötigen Werkzeuge.
+
+115
+00:07:54.257 --> 00:08:02.207
+In -p-Sitzungen gibt es keinen Vertrauensdialog für den Ordner: nur in Verzeichnissen starten, deren Inhalt du kennst.
+
+116
+00:08:03.433 --> 00:08:07.333
+Im Terminal ist die Fehlermeldung oft ausführlicher als im Chatfeld.
+
+117
+00:08:08.567 --> 00:08:10.957
+Sechs Gewohnheiten, die sich auszahlen.
+
+118
+00:08:12.167 --> 00:08:14.497
+Arbeite in einem neuen Ordner mit Git.
+
+119
+00:08:15.700 --> 00:08:19.551
+Teil C: Claude in deiner eigenen Anwendung.
+
+120
+00:08:19.551 --> 00:08:21.790
+Alle Beispiele in Python.
+
+121
+00:08:23.000 --> 00:08:25.447
+Alles läuft über die Messages API.
+
+122
+00:08:25.447 --> 00:08:30.270
+Sie ist zustandslos: Du schickst den Verlauf bei jeder Anfrage mit.
+
+123
+00:08:31.500 --> 00:08:38.669
+Am einfachsten meldest du dich mit ant auth login an, dann brauchst du keinen Schlüssel.
+
+124
+00:08:38.669 --> 00:08:40.950
+Prüfe stop_reason und usage.
+
+125
+00:08:42.167 --> 00:08:46.317
+Bei allen vier Modellen kostet die Ausgabe das Fünffache der Eingabe.
+
+126
+00:08:47.533 --> 00:08:49.699
+Opus 5.5 ist die Standardwahl.
+
+127
+00:08:49.699 --> 00:08:53.163
+Teste an eigenen Beispielen, bevor du wechselst.
+
+128
+00:08:54.367 --> 00:08:59.067
+Die Ausgabe ist nur ein Fünftel der Token, aber mehr als die Hälfte der Kosten.
+
+129
+00:09:00.300 --> 00:09:03.428
+Was nicht sofort fertig sein muss, schickst du gesammelt.
+
+130
+00:09:03.428 --> 00:09:04.690
+Das halbiert den Preis.
+
+131
+00:09:05.900 --> 00:09:07.450
+Die API ist zustandslos.
+
+132
+00:09:07.450 --> 00:09:12.100
+Lege immer den kompletten Inhalt der Antwort zurück, nicht nur den Text.
+
+133
+00:09:13.333 --> 00:09:17.183
+Mit effort steuerst du Gründlichkeit, Kosten und Dauer.
+
+134
+00:09:17.183 --> 00:09:19.283
+Bei langen Antworten streamen.
+
+135
+00:09:20.500 --> 00:09:23.533
+Structured Outputs liefern geprüfte Daten.
+
+136
+00:09:23.533 --> 00:09:29.020
+Beim Tool Use ruft Claude deine Funktion auf; der Tool Runner ist eine Beta.
+
+137
+00:09:30.233 --> 00:09:33.514
+Caching vergleicht den Anfang Zeichen für Zeichen.
+
+138
+00:09:33.514 --> 00:09:36.073
+Ein Datum ganz vorne macht ihn wertlos.
+
+139
+00:09:37.300 --> 00:09:45.090
+Setze cache_control direkt an den festen Teil, etwa das Handbuch in system, wenn ständig neue Fragen kommen.
+
+140
+00:09:45.090 --> 00:09:49.490
+Bleibt cache_read_input_tokens bei 0, greift der Cache nicht.
+
+141
+00:09:50.700 --> 00:09:54.515
+Die Ergebnisse kommen in beliebiger Reihenfolge.
+
+142
+00:09:54.515 --> 00:09:56.900
+Zuordnen immer über custom_id.
+
+143
+00:09:58.133 --> 00:10:02.513
+Die Zählung ist kostenlos, unterliegt aber eigenen Anfragelimits.
+
+144
+00:10:03.733 --> 00:10:05.741
+Lies nie blind den Inhalt.
+
+145
+00:10:05.741 --> 00:10:07.593
+Erst stop_reason prüfen.
+
+146
+00:10:08.800 --> 00:10:15.148
+Das SDK wiederholt vorübergehende Fehler selbst, eine eigene Schleife ist meist unnötig.
+
+147
+00:10:15.148 --> 00:10:20.270
+Das Ersatzmodell bei Filter-Fehlalarmen ist eine Beta der direkten API.
+
+148
+00:10:21.500 --> 00:10:30.670
+budget_tokens, temperature, top_p, top_k und vorausgefüllte Antworten führen bei den aktuellen Modellen zu Fehler vierhundert.
+
+149
+00:10:31.900 --> 00:10:34.510
+Fang mit der einfachsten Stufe an, die reicht.
+
+150
+00:10:35.733 --> 00:10:37.873
+Nutze nur erfundene Daten.
+
+151
+00:10:39.100 --> 00:10:46.100
+Fünf Beispiele zum Abschluss: Kosten rechnen, auf einen Batch warten und drei Prompts, die du kopieren kannst.
+
+152
+00:10:47.333 --> 00:10:51.027
+PREIS_EIN und PREIS_AUS trägst du aus der Preisliste ein.
+
+153
+00:10:51.027 --> 00:10:55.303
+Ist stop_reason nicht end_turn, gibt das Skript einen Hinweis aus.
+
+154
+00:10:56.533 --> 00:10:59.016
+Die Belegpflicht macht die Antwort prüfbar.
+
+155
+00:10:59.016 --> 00:11:00.633
+Entscheiden musst du selbst.
+
+156
+00:11:01.867 --> 00:11:04.395
+Claude beschreibt zuerst und fragt nach.
+
+157
+00:11:04.395 --> 00:11:06.987
+Dann nennt es drei Zeilen zum Nachprüfen.
+
+158
+00:11:08.200 --> 00:11:11.990
+Der Prompt ändert nichts und verlangt, dass Claude Lücken benennt.
+
+159
+00:11:13.200 --> 00:11:19.630
+Zum Schluss: alle Risiken im Überblick, die Kosten im Griff und die wichtigsten Gewohnheiten.
+
+160
+00:11:20.833 --> 00:11:23.633
+Die Verantwortung für das Ergebnis bleibt bei dir.
+
+161
+00:11:24.867 --> 00:11:28.257
+Bei Einzelplänen die Datenschutz-Einstellungen selbst prüfen.
+
+162
+00:11:29.467 --> 00:11:33.267
+Alte Beispiele aus dem Netz schlagen bei neuen Modellen oft fehl.
+
+163
+00:11:34.500 --> 00:11:40.654
+Die Planpreise stehen im Teil A, die Modellpreise im Teil C.
+
+164
+00:11:40.654 --> 00:11:49.270
+Haiku 5.5 kostet bei Rechenbeispielen 0,45 $ sofort und 0,23 $ (gerundet) als Batch.
+
+165
+00:11:50.500 --> 00:11:52.770
+Kleine Gewohnheiten, die den Verbrauch senken.
+
+166
+00:11:54.000 --> 00:11:56.470
+Sieben Gewohnheiten aus dem Handbuch.
+
+167
+00:11:57.700 --> 00:12:01.460
+Diese Übungen verbinden die Teile A, B und C.
+
+168
+00:12:04.867 --> 00:12:08.427
+Jede Gegenmaßnahme muss konkret und prüfbar sein.
+
+169
+00:12:09.633 --> 00:12:11.722
+Fremde Zahlen helfen dir nicht.
+
+170
+00:12:11.722 --> 00:12:13.473
+Miss zehn eigene Aufgaben.
+
+171
+00:12:14.700 --> 00:12:18.570
+Mit diesem Prompt machst du Claude zu deinem Prüfer für jedes Kapitel.

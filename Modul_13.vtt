@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.029
+In diesem Abschnitt arbeitest du mit Claude Code direkt in Visual Studio Code.
+
+2
+00:00:05.029 --> 00:00:11.260
+Du richtest die Erweiterung ein, gibst gezielt Kontext mit und behältst die Kontrolle über jede Änderung.
+
+3
+00:00:12.467 --> 00:00:14.601
+Claude Code ist kein reiner Chat.
+
+4
+00:00:14.601 --> 00:00:20.228
+Es liest deine Dateien, ändert sie, führt Befehle aus und prüft, was dabei herauskommt.
+
+5
+00:00:20.228 --> 00:00:26.437
+Dafür brauchst du eine aktuelle VS-Code-Version und einen bezahlten Plan oder ein Console-Konto.
+
+6
+00:00:27.667 --> 00:00:32.702
+Die Erweiterung bringt Claude Code selbst mit, ein Terminal-Programm brauchst du dafür nicht.
+
+7
+00:00:32.702 --> 00:00:36.547
+Meldest du dich mit dem Console-Konto an, zahlst du nach API-Verbrauch.
+
+8
+00:00:37.767 --> 00:00:40.738
+Je genauer der Kontext, desto besser das Ergebnis.
+
+9
+00:00:40.738 --> 00:00:44.778
+Claude sieht standardmäßig die geöffnete Datei und deine Markierung.
+
+10
+00:00:44.778 --> 00:00:48.997
+Deshalb gehören Schlüssel und Kundendaten nicht in ein offenes Fenster.
+
+11
+00:00:50.200 --> 00:00:53.115
+Schau dir jede Änderung an, bevor du zustimmst.
+
+12
+00:00:53.115 --> 00:00:57.395
+Befehle, die Dateien verändern, tauchen nicht in jeder Übersicht auf.
+
+13
+00:00:57.395 --> 00:01:00.620
+Ein Git-Stand davor und danach ist deine Sicherheit.
+
+14
+00:01:01.833 --> 00:01:04.671
+Der Modus bestimmt, wie oft Claude nachfragt.
+
+15
+00:01:04.671 --> 00:01:07.887
+In neueren Versionen kann Auto der Startmodus sein.
+
+16
+00:01:07.887 --> 00:01:11.733
+Prüfe das, bevor du an fremdem oder sensiblem Code arbeitest.
+
+17
+00:01:12.967 --> 00:01:14.995
+Jede Sitzung beginnt leer.
+
+18
+00:01:14.995 --> 00:01:20.065
+Was Claude immer wissen soll, steht in der Datei CLAUDE punkt md.
+
+19
+00:01:20.065 --> 00:01:24.277
+Wichtig: Eine Regel dort ist eine Bitte, keine Sperre.
+
+20
+00:01:25.500 --> 00:01:27.393
+Sag nicht nur, was du willst.
+
+21
+00:01:27.393 --> 00:01:32.810
+Sag auch, was nicht passieren soll und woran ihr beide erkennt, dass es fertig ist.
+
+22
+00:01:34.033 --> 00:01:36.599
+Die meisten Probleme sind schnell behoben.
+
+23
+00:01:36.599 --> 00:01:40.753
+Im Terminal ist die Fehlermeldung oft ausführlicher als im Chatfeld.
+
+24
+00:01:41.967 --> 00:01:43.149
+Jetzt bist du dran.
+
+25
+00:01:43.149 --> 00:01:47.319
+Arbeite in einem Übungsordner mit Git, nicht in echten Kundendaten.
+
+26
+00:01:47.319 --> 00:01:53.107
+Geschafft hast du es, wenn du erklären kannst, was geändert wurde und wie du es zurücknimmst.
+
+27
+00:01:56.533 --> 00:01:59.789
+Hier siehst du die Preise je Million Token.
+
+28
+00:01:59.789 --> 00:02:05.013
+Bei allen vier Modellen kostet die Ausgabe das Fünffache der Eingabe.
+
+29
+00:02:06.233 --> 00:02:12.009
+Die Ausgabe ist nur ein Fünftel der Token, aber mehr als die Hälfte der Kosten.
+
+30
+00:02:12.009 --> 00:02:15.153
+Kurze, gezielte Antworten sparen also Geld.
+
+31
+00:02:16.367 --> 00:02:20.476
+Was nicht sofort fertig sein muss, schickst du gesammelt als Batch.
+
+32
+00:02:20.476 --> 00:02:21.887
+Das halbiert den Preis.
+
+33
+00:02:23.100 --> 00:02:25.583
+Diese vier Zahlen helfen dir beim Planen.
+
+34
+00:02:25.583 --> 00:02:29.700
+Preise und Versionen ändern sich, prüfe sie vor einem Kundenprojekt.
+
+35
+00:02:30.933 --> 00:02:33.859
+Claude liest, ändert, führt aus und prüft.
+
+36
+00:02:33.859 --> 00:02:39.363
+Deshalb ist ein klarer Test so wertvoll: Er sagt, wann die Schleife enden darf.
+
+37
+00:02:40.567 --> 00:02:43.590
+Um Claude Code herum liegen sechs Bausteine.
+
+38
+00:02:43.590 --> 00:02:46.133
+Du brauchst nicht alle am ersten Tag.
+
+39
+00:02:46.133 --> 00:02:48.057
+Fang mit CLAUDE punkt md an.
+
+40
+00:02:49.267 --> 00:02:54.897
+Was nie passieren darf, gehört nicht in eine Bitte, sondern in eine Berechtigungsregel oder einen Hook.
+
+41
+00:02:56.100 --> 00:02:59.178
+Links formatiert ein Hook jede geänderte Datei.
+
+42
+00:02:59.178 --> 00:03:01.864
+Er braucht die Programme jq und Prettier.
+
+43
+00:03:01.864 --> 00:03:04.680
+Rechts schließt du einen Dienst per MCP an.
+
+44
+00:03:05.900 --> 00:03:08.044
+Ein Skill ist eine Anleitung.
+
+45
+00:03:08.044 --> 00:03:11.594
+Ein Subagent ist ein Helfer mit eigenem Kontext.
+
+46
+00:03:11.594 --> 00:03:13.960
+Beide sind einfache Textdateien.
+
+47
+00:03:15.167 --> 00:03:17.978
+Fremde Produktivitätszahlen helfen dir nicht.
+
+48
+00:03:17.978 --> 00:03:22.227
+Miss zehn eigene Aufgaben, dann weißt du, ob sich der Einsatz lohnt.
