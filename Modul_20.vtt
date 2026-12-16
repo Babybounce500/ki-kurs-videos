@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.134
+Willkommen.
+
+2
+00:00:01.134 --> 00:00:13.213
+Dieses Handbuch zeigt dir Microsoft Foundry und Azure OpenAI: Modelle bereitstellen, in eigene Programme einbauen, Zugriff sicher regeln, Kosten im Blick behalten und Agenten bauen.
+
+3
+00:00:13.213 --> 00:00:17.150
+Zu jedem Thema findest du Nutzen, Risiken und ein Beispiel.
+
+4
+00:00:18.367 --> 00:00:20.418
+Lies nicht nur, sondern mach mit.
+
+5
+00:00:20.418 --> 00:00:25.517
+Kopiere die Prompts, ersetze die eckigen Klammern und prüfe jedes Ergebnis selbst.
+
+6
+00:00:26.733 --> 00:00:32.150
+Microsoft Foundry ist die Plattform von Microsoft, um KI-Modelle und Agenten zu betreiben.
+
+7
+00:00:32.150 --> 00:00:38.348
+Der Schwerpunkt liegt auf Unternehmen: Zugriffsrechte, Inhaltsfilter und Netzwerkregeln sind eingebaut.
+
+8
+00:00:38.348 --> 00:00:43.403
+Ob das für dich nötig ist, entscheidest du nach deinem Bedarf, nicht nach dem Namen.
+
+9
+00:00:44.633 --> 00:00:46.587
+Hier siehst du, was du wofür nimmst.
+
+10
+00:00:46.587 --> 00:00:48.486
+Zum Ausprobieren reicht das Portal.
+
+11
+00:00:48.486 --> 00:00:52.773
+Für eigene Programme nutzt du die Schnittstelle mit einem Bereitstellungsnamen.
+
+12
+00:00:54.000 --> 00:01:01.270
+Foundry passt, wenn du mit mehreren Personen arbeitest, Rechte sauber vergeben musst oder schon ein Azure-Konto hast.
+
+13
+00:01:02.500 --> 00:01:06.928
+Für einen schnellen Einstieg allein ist Foundry oft mehr, als du brauchst.
+
+14
+00:01:06.928 --> 00:01:09.740
+Plane auch Zeit für Einrichtung und Rechte ein.
+
+15
+00:01:10.967 --> 00:01:13.817
+Der Nutzen liegt bei Kontrolle und Auswahl.
+
+16
+00:01:13.817 --> 00:01:16.137
+Die Kehrseite ist mehr Einrichtung.
+
+17
+00:01:17.367 --> 00:01:23.867
+Der Weg ist immer derselbe: Konto, Projekt, Modell bereitstellen, dann aufrufen.
+
+18
+00:01:25.100 --> 00:01:27.556
+Teil eins: Konto und Projekt.
+
+19
+00:01:27.556 --> 00:01:31.620
+Hier legst du die Grundlage und vergibst Rechte.
+
+20
+00:01:32.833 --> 00:01:35.440
+Im Foundry-Portal legst du ein Projekt an.
+
+21
+00:01:35.440 --> 00:01:39.225
+Es bündelt deine Bereitstellungen, Agenten und Einstellungen.
+
+22
+00:01:39.225 --> 00:01:43.693
+Du brauchst ein Azure-Abonnement und Rechte, um Ressourcen zu erstellen.
+
+23
+00:01:44.900 --> 00:01:47.114
+Rollen steuern, wer was darf.
+
+24
+00:01:47.114 --> 00:01:49.786
+Die Namen wurden zuletzt angepasst.
+
+25
+00:01:49.786 --> 00:01:53.450
+Nimm für Übungen die kleinste Rolle, die reicht.
+
+26
+00:01:56.867 --> 00:01:58.962
+Gib niemandem mehr Rechte als nötig.
+
+27
+00:01:58.962 --> 00:02:02.047
+Das ist die wichtigste Regel in der ganzen Plattform.
+
+28
+00:02:03.267 --> 00:02:10.037
+Ein paar Begriffe musst du kennen: Ressource, Projekt, Bereitstellung und Endpunkt.
+
+29
+00:02:11.267 --> 00:02:13.983
+Teil zwei: Du stellst ein Modell bereit.
+
+30
+00:02:13.983 --> 00:02:16.157
+Erst dann kannst du es aufrufen.
+
+31
+00:02:17.367 --> 00:02:22.010
+Du rufst in deinem Code nicht das Modell selbst auf, sondern deine Bereitstellung.
+
+32
+00:02:22.010 --> 00:02:23.256
+Den Namen vergibst du.
+
+33
+00:02:23.256 --> 00:02:27.957
+Ein häufiger Fehler ist, die Modell-ID statt des Bereitstellungsnamens einzutragen.
+
+34
+00:02:29.167 --> 00:02:30.477
+Es gibt mehrere Typen.
+
+35
+00:02:30.477 --> 00:02:34.109
+Für den Einstieg empfiehlt die Dokumentation Global Standard.
+
+36
+00:02:34.109 --> 00:02:39.647
+Wo deine Daten verarbeitet werden, hängt vom Typ ab, prüfe das, wenn es für dich wichtig ist.
+
+37
+00:02:40.867 --> 00:02:43.783
+Beginne einfach und wechsle nur mit Grund.
+
+38
+00:02:43.783 --> 00:02:47.047
+Ein Wechsel ist Aufwand und kann Kosten ändern.
+
+39
+00:02:48.267 --> 00:02:50.580
+Jede Bereitstellung hat ein Kontingent.
+
+40
+00:02:50.580 --> 00:02:55.504
+Es wird zunehmend je Abonnement geführt und kann mit der Nutzung in Stufen steigen.
+
+41
+00:02:55.504 --> 00:02:57.047
+Mehr kannst du beantragen.
+
+42
+00:02:58.267 --> 00:03:00.897
+Modelle werden nicht ewig angeboten.
+
+43
+00:03:00.897 --> 00:03:05.645
+Es gibt Vorschau, allgemein verfügbar, veraltet und abgeschaltet.
+
+44
+00:03:05.645 --> 00:03:11.417
+Wird ein Modell abgeschaltet, antwortet die Schnittstelle mit einem Fehler 410.
+
+45
+00:03:12.633 --> 00:03:15.593
+Plane den Wechsel, bevor ein Modell abgeschaltet wird.
+
+46
+00:03:16.800 --> 00:03:19.600
+Teil drei: Du rufst dein Modell aus Python auf.
+
+47
+00:03:20.833 --> 00:03:22.039
+Es gibt zwei Wege.
+
+48
+00:03:22.039 --> 00:03:26.927
+Ein API-Schlüssel ist einfach, aber ein Geheimnis, das du schützen musst.
+
+49
+00:03:26.927 --> 00:03:30.543
+Microsoft Entra ID ist für den echten Betrieb gedacht.
+
+50
+00:03:31.767 --> 00:03:33.782
+So sieht eine erste Anfrage aus.
+
+51
+00:03:33.782 --> 00:03:41.465
+Du baust die Adresse aus Ressource und Projekt, holst dir ein Token und trägst deinen Bereitstellungsnamen als Modell ein.
+
+52
+00:03:41.465 --> 00:03:44.047
+Wichtig: Es steht kein Schlüssel im Code.
+
+53
+00:03:45.267 --> 00:03:48.367
+Die meisten Startfehler haben dieselben Ursachen.
+
+54
+00:03:49.600 --> 00:03:53.339
+Für neue Programme zeigt die Dokumentation die Responses API.
+
+55
+00:03:53.339 --> 00:03:56.404
+Ältere Beispiele nutzen oft noch Chat Completions.
+
+56
+00:03:56.404 --> 00:04:00.450
+Beides kann funktionieren, mische es aber nicht in einem Programm.
+
+57
+00:04:01.667 --> 00:04:04.776
+Zum schnellen Üben darfst du einen Schlüssel nutzen.
+
+58
+00:04:04.776 --> 00:04:07.825
+Lege ihn als Umgebungsvariable ab, nie in den Code.
+
+59
+00:04:07.825 --> 00:04:10.337
+Für den Betrieb wechselst du auf Entra ID.
+
+60
+00:04:11.567 --> 00:04:17.369
+Laut Dokumentation werden deine Eingaben und Ausgaben nicht genutzt, um Modelle zu trainieren.
+
+61
+00:04:17.369 --> 00:04:21.937
+Ob das für dich ausreicht, klärst du mit Vertrag und Auftragsverarbeitung.
+
+62
+00:04:23.167 --> 00:04:24.397
+Teil vier: Agenten.
+
+63
+00:04:24.397 --> 00:04:27.377
+Sie führen mehrere Schritte selbstständig aus.
+
+64
+00:04:28.600 --> 00:04:32.032
+Ein Agent ist ein Modell mit Anweisungen und Werkzeugen.
+
+65
+00:04:32.032 --> 00:04:35.097
+Er entscheidet selbst, welche Schritte nötig sind.
+
+66
+00:04:35.097 --> 00:04:38.590
+Das bringt Tempo, aber du brauchst Grenzen und Kontrolle.
+
+67
+00:04:39.800 --> 00:04:42.674
+Foundry kennt unterschiedliche Agententypen.
+
+68
+00:04:42.674 --> 00:04:46.070
+Beginne mit dem einfachsten, der deine Aufgabe löst.
+
+69
+00:04:47.300 --> 00:04:49.990
+Starte klein und mit harmlosen Daten.
+
+70
+00:04:51.200 --> 00:04:55.271
+Mit diesem Prompt lässt du dir die Anweisung für einen Agenten entwerfen.
+
+71
+00:04:55.271 --> 00:04:57.390
+Du prüfst und kürzt sie danach selbst.
+
+72
+00:04:58.600 --> 00:05:01.530
+Die Verantwortung für das Ergebnis bleibt bei dir.
+
+73
+00:05:02.733 --> 00:05:04.925
+Teil fünf: Sicherheit und Kosten.
+
+74
+00:05:04.925 --> 00:05:09.243
+Hier entscheidet sich, ob du dein Projekt ruhig betreiben kannst.
+
+75
+00:05:10.467 --> 00:05:13.697
+Guardrails sind benannte Sammlungen von Kontrollen.
+
+76
+00:05:13.697 --> 00:05:17.118
+Sie prüfen Eingabe und Ausgabe auf schädliche Inhalte.
+
+77
+00:05:17.118 --> 00:05:23.707
+Für Agenten gibt es zusätzlich Prüfpunkte bei Werkzeugaufrufen, diese Funktion ist noch in der Vorschau.
+
+78
+00:05:24.933 --> 00:05:27.871
+Filter sind eine Schutzschicht, kein Freibrief.
+
+79
+00:05:27.871 --> 00:05:31.183
+Sie ersetzen weder Prüfung noch rechtliche Bewertung.
+
+80
+00:05:32.400 --> 00:05:34.373
+Die Abrechnung läuft nach Verbrauch.
+
+81
+00:05:34.373 --> 00:05:38.318
+Foundry bietet Kostenkontrollen, die sich noch in der Vorschau befinden.
+
+82
+00:05:38.318 --> 00:05:44.290
+Wird ein Budget überschritten, antwortet die Schnittstelle mit einem Fehler 429 und einem besonderen Hinweis.
+
+83
+00:05:45.500 --> 00:05:48.520
+Setze Grenzen, bevor du loslegst, nicht danach.
+
+84
+00:05:49.733 --> 00:05:53.668
+Im Unternehmen kommen Netzwerkgrenzen und Azure Policy dazu.
+
+85
+00:05:53.668 --> 00:05:57.603
+Für Einsteiger ist das selten nötig, für Firmen oft Pflicht.
+
+86
+00:05:58.833 --> 00:06:02.833
+Teil sechs: Der ganze Ablauf in Fällen, die du nachbauen kannst.
+
+87
+00:06:04.067 --> 00:06:05.642
+Vier Fälle zum Nachbauen.
+
+88
+00:06:05.642 --> 00:06:08.037
+Jeder braucht eine Prüfung durch dich.
+
+89
+00:06:09.267 --> 00:06:11.907
+Ein Agent mit genau einem lesenden Werkzeug.
+
+90
+00:06:11.907 --> 00:06:14.667
+So lernst du die Grenzen kennen, ohne Schaden.
+
+91
+00:06:15.900 --> 00:06:19.008
+Dieses Diagramm ist ein Rechenmuster, keine Preisliste.
+
+92
+00:06:19.008 --> 00:06:22.850
+Trage die Preise deines Modells aus deiner Azure-Preisübersicht ein.
+
+93
+00:06:24.067 --> 00:06:26.235
+Diese Zahlen kommen aus der Dokumentation.
+
+94
+00:06:26.235 --> 00:06:28.507
+Prüfe immer, ob sich der Stand geändert hat.
+
+95
+00:06:29.733 --> 00:06:32.343
+Gehe diese Liste vor jedem Livegang durch.
+
+96
+00:06:33.567 --> 00:06:36.287
+Die häufigsten Fehlerbilder und ihre Ursache.
+
+97
+00:06:37.500 --> 00:06:38.910
+Jetzt verbindest du die Teile.
+
+98
+00:06:40.133 --> 00:06:44.403
+Mit diesem Prompt machst du die KI zu deinem Prüfer für jedes Kapitel.
+
+99
+00:06:45.633 --> 00:06:52.944
+Zum Schluss das Wichtigste: Rechte klein halten, Schlüssel schützen, Kosten begrenzen und alles selbst prüfen.
+
+100
+00:06:52.944 --> 00:06:55.403
+Dann kannst du Foundry sicher nutzen.
